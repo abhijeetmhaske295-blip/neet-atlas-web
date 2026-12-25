@@ -1,0 +1,77 @@
+{
+  "slug": "electrostatics",
+  "subject": "physics",
+  "title": "Electrostatics & Capacitance",
+  "classLevel": 12,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "1. Electric Charge & Coulomb's Law",
+      "body": "Like charges repel and unlike charges attract along the line joining them. Net force on any charge is the vector sum of individual forces (superposition). Charge is quantized ($q = \\pm ne$, $e = 1.6 \\times 10^{-19}\\text{ C}$), conserved, and relativistically invariant. Force formula: $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}$ (stationary point charges in vacuum). Mini example: if both charges double and distance halves, $F' = \\frac{4}{1/4}F = 16F$.",
+      "keyPoint": "Trap: $F_{\\text{med}} = F_0 / K$ applies only when the dielectric completely fills the space between charges, not for a thin partial slab."
+    },
+    {
+      "heading": "2. Electric Field & Field Lines",
+      "body": "Electric field is force per unit positive test charge: $\\vec{E} = \\vec{F}/q_0$. For a point charge, $E = kQ/r^2$ radially outward for positive and inward for negative charges (units: N/C or V/m). Field lines never intersect, never form closed loops in electrostatics, and meet conductors perpendicularly. Mini example: midway between two equal $+Q$ charges separated by $d$, fields cancel so $E_{\\text{net}} = 0$.",
+      "keyPoint": "Trap: Zero electric field does NOT imply zero electric potential ($V = 4kQ/d$ at that midpoint)."
+    },
+    {
+      "heading": "3. Electric Dipole (Field, Torque & Energy)",
+      "body": "Two equal and opposite charges $\\pm q$ separated by $2a$ have dipole moment $p = q(2a)$ directed from negative to positive charge (unit: C·m). For $r \\gg a$, $E_{\\text{axial}} = 2kp/r^3$ and $E_{\\text{eq}} = kp/r^3$ (antiparallel to $\\vec{p}$). Torque is $\\tau = pE\\sin\\theta$ and energy is $U = -pE\\cos\\theta$. Stable equilibrium occurs at $\\theta = 0^\\circ$ ($U = -pE$), unstable at $180^\\circ$ ($U = +pE$). Mini example: work done rotating from $0^\\circ$ to $180^\\circ$ is $W = 2pE$.",
+      "keyPoint": "Trap: Dipole field decays as $1/r^3$ (not $1/r^2$), and $E_{\\text{axial}} = 2E_{\\text{eq}}$ at equal large distance."
+    },
+    {
+      "heading": "4. Electric Flux & Gauss's Law",
+      "body": "Gauss's law states $\\Phi_E = \\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{enc}}/\\varepsilon_0$ (unit: N·m²/C or V·m). Net flux depends solely on enclosed charge, never on shape, size, or outside charges. Mini example: charge $q$ at the center of a cube sends $q/(6\\varepsilon_0)$ through each face; at a corner, total flux through the cube is $q/(8\\varepsilon_0)$ and $q/(24\\varepsilon_0)$ through each of the 3 non-adjacent faces.",
+      "keyPoint": "Trap: Outside charges still affect $\\vec{E}$ at points on the Gaussian surface, even though their net flux contribution is zero."
+    },
+    {
+      "heading": "5. Electric Potential & Equipotential Surfaces",
+      "body": "Potential $V = kQ/r$ (unit: Volt = J/C) is a signed scalar; always plug the sign of each charge into $V$ and pair potential energy $U = kq_1q_2/r$. Field relates to potential via $E = -dV/dr$. Moving any charge along an equipotential surface costs zero work ($W_{\\text{ext}} = q(V_B - V_A) = 0$). Mini example: on a dipole's equatorial line, $V = 0$ everywhere even though $E \\neq 0$.",
+      "keyPoint": "Trap: Always keep charge signs in scalar $V$ and $U$ formulas."
+    },
+    {
+      "heading": "6. Capacitors & Combinations",
+      "body": "Capacitance $C = Q/V$ (unit: Farad). Parallel-plate vacuum capacitor: $C_0 = \\varepsilon_0 A/d$. With a partial dielectric slab of thickness $t$ and constant $K$: $C = \\frac{\\varepsilon_0 A}{d - t + t/K}$. In series (same $Q$), $1/C_{\\text{eq}} = \\sum 1/C_i$; in parallel (same $V$), $C_{\\text{eq}} = \\sum C_i$. Mini example: two identical capacitors $C$ give $C/2$ in series and $2C$ in parallel ($C_p/C_s = 4$).",
+      "keyPoint": "Trap: Capacitor series/parallel rules are the exact opposite of resistor rules."
+    },
+    {
+      "heading": "7. Energy Stored & Dielectric Insertion",
+      "body": "Stored energy is $U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV$ (unit: J) and energy density is $u_E = \\frac{1}{2}\\varepsilon_0 E^2$ (J/m³). Energy lost when sharing charge between $(C_1, V_1)$ and $(C_2, V_2)$ is $\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2$. Mini example: filling an isolated capacitor with $K = 4$ keeps $Q$ fixed, dropping energy to $U_0/4$.",
+      "keyPoint": "Trap: Always check if the battery stays connected ($V$ fixed -> $U = \\frac{1}{2}CV^2$) or is disconnected ($Q$ fixed -> $U = Q^2/2C$)."
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      { "label": "Coulomb's Law", "tex": "F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}", "note": "Point charges in vacuum (N)" },
+      { "label": "Electric Field (Point)", "tex": "E = \\frac{kQ}{r^2}", "note": "N/C or V/m" },
+      { "label": "Dipole Field (Axial / Eq.)", "tex": "E_{\\text{ax}} = \\frac{2kp}{r^3},\\quad E_{\\text{eq}} = \\frac{kp}{r^3}", "note": "Short dipole, r >> a" },
+      { "label": "Line / Sheet Field", "tex": "E_{\\text{line}} = \\frac{\\lambda}{2\\pi\\varepsilon_0 r},\\quad E_{\\text{sheet}} = \\frac{\\sigma}{2\\varepsilon_0}", "note": "Infinite symmetry" },
+      { "label": "Conductor Surface Field", "tex": "E = \\frac{\\sigma}{\\varepsilon_0}", "note": "Just outside conductor" },
+      { "label": "Gauss's Law", "tex": "\\Phi_E = \\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q_{\\text{enc}}}{\\varepsilon_0}", "note": "Closed surface (V·m)" },
+      { "label": "Potential-Field Link", "tex": "E = -\\frac{dV}{dr}", "note": "Signed scalar V (Volt)" },
+      { "label": "Capacitor (Partial Slab)", "tex": "C = \\frac{\\varepsilon_0 A}{d - t + t/K}", "note": "Slab thickness t <= d (F)" },
+      { "label": "Energy & Density", "tex": "U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C},\\quad u_E = \\frac{1}{2}\\varepsilon_0 E^2", "note": "J and J/m³" }
+    ],
+    "quickTable": {
+      "headers": ["Case", "Hollow Shell (r < R)", "Solid Non-Conducting (r < R)"],
+      "rows": [
+        ["Electric Field E", "0", "kQr / R³"],
+        ["Potential V", "kQ / R (constant)", "kQ(3R² - r²) / (2R³)"],
+        ["Battery Disconnected (K)", "Q fixed, V -> V/K", "U -> U/K"],
+        ["Battery Connected (K)", "V fixed, Q -> KQ", "U -> KU"]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Class 12 Physics - Part I",
+    "chapterLabel": "Chapters 1 & 2 (Electric Charges & Fields, Electrostatic Potential & Capacitance)",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Electric field line properties and dipole torque/potential energy graphs",
+      "Hollow shell vs solid sphere E-r and V-r graphs",
+      "Work done on equipotential surfaces and charge-sharing heat loss",
+      "Series/parallel dielectric slab combinations and earthing of concentric shells"
+    ]
+  }
+}

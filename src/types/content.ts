@@ -35,6 +35,11 @@ export const ChapterContentSchema = z.object({
       heading: z.string(),
       body: z.string(),
       keyPoint: z.string().optional(),
+  diagram: z.object({
+    src: z.string(),
+    alt: z.string(),
+    caption: z.string().optional(),
+  }).optional(),
     })
   ),
   cheatSheet: z.object({
