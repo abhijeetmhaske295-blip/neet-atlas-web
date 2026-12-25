@@ -3,13 +3,13 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Moon, Sun, BookOpen, HelpCircle, Bookmark, Home } from "lucide-react";
+import { Moon, Sun } from "lucide-react";
 
 const NAV_ITEMS = [
-  { href: "/", label: "Home", icon: Home },
-  { href: "/subjects", label: "Subjects", icon: BookOpen },
-  { href: "/practice", label: "Practice", icon: HelpCircle },
-  { href: "/notebook", label: "Notebook", icon: Bookmark },
+  { href: "/", label: "Index" },
+  { href: "/subjects", label: "Subjects" },
+  { href: "/practice", label: "Practice" },
+  { href: "/notebook", label: "Notebook" },
 ];
 
 export default function Navbar() {
@@ -35,53 +35,56 @@ export default function Navbar() {
     <header
       className="sticky top-0 z-40 border-b backdrop-blur-md"
       style={{
-        borderColor: "var(--border)",
-        backgroundColor: "color-mix(in srgb, var(--surface) 92%, transparent)",
+        borderColor: "var(--rule)",
+        backgroundColor: "color-mix(in srgb, var(--bg) 94%, transparent)",
       }}
     >
-      <div className="mx-auto flex h-15 max-w-6xl items-center justify-between gap-4 px-5">
-        <Link href="/" className="flex items-center gap-2.5 font-semibold tracking-tight">
-          <span
-            className="flex h-7 w-7 items-center justify-center rounded-md font-mono text-xs font-bold"
-            style={{ backgroundColor: "var(--ink)", color: "var(--surface)" }}
-          >
-            NA
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 px-6">
+        <Link href="/" className="flex items-baseline gap-2.5">
+          <span className="font-serif-display text-2xl font-semibold tracking-tight">
+            NEET Atlas
           </span>
-          <span>NEET Atlas</span>
+          <span
+            className="hidden font-mono text-[11px] sm:inline"
+            style={{ color: "var(--burgundy)" }}
+          >
+            Ed. 2026
+          </span>
         </Link>
 
-        <nav className="flex items-center gap-1 rounded-lg border p-1" style={{ borderColor: "var(--border)", backgroundColor: "var(--surface-alt)" }}>
-          {NAV_ITEMS.map(({ href, label, icon: Icon }) => {
-            const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
+        <nav className="flex items-center gap-6" aria-label="Main navigation">
+          {NAV_ITEMS.map(({ href, label }) => {
+            const active =
+              href === "/" ? pathname === "/" : pathname.startsWith(href);
             return (
               <Link
                 key={href}
                 href={href}
-                className="flex items-center gap-1.5 rounded-md px-3 py-1.5 text-sm font-medium transition-colors"
+                className="relative py-5 text-sm font-medium transition-colors"
                 style={{
-                  backgroundColor: active ? "var(--surface)" : "transparent",
                   color: active ? "var(--ink)" : "var(--ink-secondary)",
                 }}
               >
-                <Icon className="h-3.5 w-3.5" />
-                <span className="hidden sm:inline">{label}</span>
+                {label}
+                {active && (
+                  <span
+                    className="absolute bottom-0 left-0 right-0 h-[2px]"
+                    style={{ backgroundColor: "var(--burgundy)" }}
+                  />
+                )}
               </Link>
             );
           })}
-        </nav>
 
-        <button
-          onClick={toggleTheme}
-          aria-label="Toggle theme"
-          className="flex h-9 w-9 items-center justify-center rounded-lg border transition-colors"
-          style={{
-            borderColor: "var(--border)",
-            backgroundColor: "var(--surface)",
-            color: "var(--ink-secondary)",
-          }}
-        >
-          {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-        </button>
+          <button
+            onClick={toggleTheme}
+            aria-label="Toggle reading theme"
+            className="ml-2 p-1.5 transition-opacity hover:opacity-70"
+            style={{ color: "var(--ink-secondary)" }}
+          >
+            {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+          </button>
+        </nav>
       </div>
     </header>
   );
