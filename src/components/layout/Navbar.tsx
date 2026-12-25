@@ -9,6 +9,7 @@ const NAV_ITEMS = [
   { href: "/", label: "Index" },
   { href: "/subjects", label: "Subjects" },
   { href: "/practice", label: "Practice" },
+  { href: "/mock-tests", label: "Mocks" },
   { href: "/notebook", label: "Notebook" },
 ];
 
