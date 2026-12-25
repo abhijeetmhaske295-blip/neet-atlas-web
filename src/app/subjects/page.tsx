@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Link from "next/link";
 import { useState } from "react";
@@ -147,9 +147,7 @@ export default function SubjectsPage() {
               </span>
 
               <div>
-                <div className="font-serif-display text-xl font-medium tracking-tight group-hover:underline">
-                  {ch.title}
-                </div>
+                <div className="font-serif-display text-xl font-medium tracking-tight group-hover:underline">{ch.title}</div>{ch.description && <p className="mt-1 line-clamp-2 text-xs leading-relaxed" style={{ color: "var(--ink-muted)" }}>{ch.description}</p>}
                 <div
                   className="mt-0.5 text-xs sm:hidden"
                   style={{ color: "var(--ink-muted)" }}
