@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { Inter, Newsreader, JetBrains_Mono } from "next/font/google";
 import "katex/dist/katex.min.css";
@@ -29,7 +30,7 @@ export default function RootLayout({
       className={`${inter.variable} ${newsreader.variable} ${mono.variable}`}
     >
       <body className="flex min-h-screen flex-col font-sans">
-        <Navbar />
+        <Suspense fallback={<div className="h-16 border-b" style={{ borderColor: "var(--rule)" }} />}><Navbar /></Suspense>
         <main className="mx-auto w-full max-w-6xl flex-1 px-6 py-10">
           {children}
         </main>
