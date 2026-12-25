@@ -1,25 +1,24 @@
-﻿"use client";
+"use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Download, Check, Trash2, ArrowUpRight } from "lucide-react";
 import { QUESTIONS } from "@/lib/questions";
-import { loadNotebook, upsertEntry, type NotebookMap } from "@/lib/notebook";
+import { useNotebook, upsertEntry, type SavedEntry } from "@/lib/notebook";
 import { MathText } from "@/components/reader/MathText";
 
 type Tab = "all" | "mistakes" | "bookmarks" | "review";
 
 export default function NotebookPage() {
-  const [notebook, setNotebook] = useState<NotebookMap>({});
+  const notebook = useNotebook();
   const [tab, setTab] = useState<Tab>("all");
-
-  useEffect(() => {
-    setNotebook(loadNotebook());
-  }, []);
 
   const entries = Object.entries(notebook)
     .map(([id, meta]) => ({ q: QUESTIONS.find((x) => x.id === id), meta }))
-    .filter((item): item is { q: (typeof QUESTIONS)[number]; meta: NotebookMap[string] } => Boolean(item.q))
+    .filter(
+      (item): item is { q: (typeof QUESTIONS)[number]; meta: SavedEntry } =>
+        Boolean(item.q)
+    )
     .sort((a, b) => b.meta.updatedAt - a.meta.updatedAt);
 
   const filtered = entries.filter(({ meta }) => {
@@ -69,7 +68,6 @@ export default function NotebookPage() {
         </button>
       </div>
 
-      {/* Tabs */}
       <div className="flex flex-wrap gap-6 border-b" style={{ borderColor: "var(--rule)" }}>
         {(
           [
@@ -146,9 +144,7 @@ export default function NotebookPage() {
 
                 <div className="flex items-center gap-2">
                   <button
-                    onClick={() =>
-                      setNotebook(upsertEntry(q.id, { reviewed: !meta.reviewed }))
-                    }
+                    onClick={() => upsertEntry(q.id, { reviewed: !meta.reviewed })}
                     className="inline-flex items-center gap-1 border px-2.5 py-1 text-xs"
                     style={{
                       borderColor: meta.reviewed ? "var(--forest)" : "var(--rule)",
@@ -167,13 +163,7 @@ export default function NotebookPage() {
                   </Link>
                   <button
                     onClick={() =>
-                      setNotebook(
-                        upsertEntry(q.id, {
-                          bookmark: false,
-                          mistake: false,
-                          note: "",
-                        })
-                      )
+                      upsertEntry(q.id, { bookmark: false, mistake: false, note: "" })
                     }
                     className="p-1.5"
                     aria-label="Remove entry"
@@ -190,9 +180,7 @@ export default function NotebookPage() {
 
               <textarea
                 value={meta.note}
-                onChange={(e) =>
-                  setNotebook(upsertEntry(q.id, { note: e.target.value }))
-                }
+                onChange={(e) => upsertEntry(q.id, { note: e.target.value })}
                 placeholder="Write why you missed this (e.g., forgot sign convention, mixed up Diplotene vs Pachytene)..."
                 className="w-full border p-2.5 text-sm outline-none"
                 rows={2}

@@ -1,7 +1,7 @@
-﻿"use client";
+"use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Clock, Flag, RotateCcw, ArrowRight } from "lucide-react";
 import { QUESTIONS } from "@/lib/questions";
 import { analyzeMockAttempt, type MockAnalysis } from "@/lib/scoring";
@@ -24,8 +24,14 @@ export default function MockTestsPage() {
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [marked, setMarked] = useState<Record<string, boolean>>({});
   const [remainingSec, setRemainingSec] = useState(600);
-  const [elapsedSec, setElapsedSec] = useState(0);
   const [analysis, setAnalysis] = useState<MockAnalysis | null>(null);
+
+  const answersRef = useRef<Record<string, number>>({});
+  const elapsedRef = useRef(0);
+
+  useEffect(() => {
+    answersRef.current = answers;
+  }, [answers]);
 
   const examQuestions = useMemo(() => {
     return subjectFilter === "all"
@@ -33,53 +39,57 @@ export default function MockTestsPage() {
       : QUESTIONS.filter((q) => q.subject === subjectFilter);
   }, [subjectFilter]);
 
+  const finishExam = useCallback(
+    (finalElapsed?: number) => {
+      const used = finalElapsed ?? elapsedRef.current;
+      const result = analyzeMockAttempt(examQuestions, answersRef.current, used);
+      setAnalysis(result);
+      setPhase("result");
+      try {
+        const prev = JSON.parse(
+          localStorage.getItem("neet_atlas_mock_history_v1") ?? "[]"
+        );
+        prev.unshift({
+          date: new Date().toISOString(),
+          subject: subjectFilter,
+          score: result.score,
+          maxScore: result.maxScore,
+          accuracy: result.accuracy,
+        });
+        localStorage.setItem(
+          "neet_atlas_mock_history_v1",
+          JSON.stringify(prev.slice(0, 10))
+        );
+      } catch {}
+    },
+    [examQuestions, subjectFilter]
+  );
+
   useEffect(() => {
     if (phase !== "running") return;
     const id = window.setInterval(() => {
-      setElapsedSec((e) => e + 1);
+      elapsedRef.current += 1;
       setRemainingSec((r) => {
         if (r <= 1) {
           window.clearInterval(id);
-          finishExam(elapsedSec + 1);
+          finishExam(elapsedRef.current);
           return 0;
         }
         return r - 1;
       });
     }, 1000);
     return () => window.clearInterval(id);
-  }, [phase]);
+  }, [phase, finishExam]);
 
   function startExam() {
+    answersRef.current = {};
+    elapsedRef.current = 0;
     setAnswers({});
     setMarked({});
     setCurrentIdx(0);
-    setElapsedSec(0);
     setRemainingSec(durationMin * 60);
     setAnalysis(null);
     setPhase("running");
-  }
-
-  function finishExam(finalElapsed?: number) {
-    const used = finalElapsed ?? elapsedSec;
-    const result = analyzeMockAttempt(examQuestions, answers, used);
-    setAnalysis(result);
-    setPhase("result");
-    try {
-      const prev = JSON.parse(
-        localStorage.getItem("neet_atlas_mock_history_v1") ?? "[]"
-      );
-      prev.unshift({
-        date: new Date().toISOString(),
-        subject: subjectFilter,
-        score: result.score,
-        maxScore: result.maxScore,
-        accuracy: result.accuracy,
-      });
-      localStorage.setItem(
-        "neet_atlas_mock_history_v1",
-        JSON.stringify(prev.slice(0, 10))
-      );
-    } catch {}
   }
 
   if (phase === "setup") {
@@ -87,7 +97,7 @@ export default function MockTestsPage() {
       <div className="mx-auto max-w-2xl space-y-8">
         <div className="border-b pb-5" style={{ borderColor: "var(--rule-strong)" }}>
           <p className="font-mono text-xs" style={{ color: "var(--burgundy)" }}>
-            NEET Marking Scheme (+4 / −1 / 0)
+            NEET Marking Scheme (+4 / -1 / 0)
           </p>
           <h1 className="font-serif-display mt-1 text-4xl font-semibold tracking-tight">
             Timed Mock Exam
@@ -172,11 +182,10 @@ export default function MockTestsPage() {
           </button>
         </div>
 
-        {/* KPI Row */}
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-5">
           {[
             { label: "Correct (+4)", value: analysis.correct, color: "var(--forest)" },
-            { label: "Wrong (−1)", value: analysis.wrong, color: "var(--burgundy)" },
+            { label: "Wrong (-1)", value: analysis.wrong, color: "var(--burgundy)" },
             { label: "Unattempted", value: analysis.unattempted, color: "var(--ink-muted)" },
             { label: "Accuracy", value: `${analysis.accuracy}%`, color: "var(--ink)" },
             { label: "Avg Time / Q", value: `${analysis.avgTimeSec}s`, color: "var(--ink)" },
@@ -192,7 +201,6 @@ export default function MockTestsPage() {
           ))}
         </div>
 
-        {/* Subject Breakdown */}
         <div className="space-y-3 border p-5" style={{ borderColor: "var(--rule)", backgroundColor: "var(--surface)" }}>
           <h2 className="font-serif-display text-2xl font-semibold">Subject Breakdown</h2>
           <div className="space-y-3 pt-1">
@@ -201,7 +209,7 @@ export default function MockTestsPage() {
                 <div className="flex items-center justify-between text-sm">
                   <span className="font-medium capitalize">{s.subject}</span>
                   <span className="font-mono text-xs" style={{ color: "var(--ink-secondary)" }}>
-                    {s.score}/{s.maxScore} pts · {s.accuracy}% accuracy ({s.correct}C / {s.wrong}W / {s.unattempted}U)
+                    {s.score}/{s.maxScore} pts | {s.accuracy}% accuracy ({s.correct}C / {s.wrong}W / {s.unattempted}U)
                   </span>
                 </div>
                 <div className="h-2 w-full" style={{ backgroundColor: "var(--surface-tint)" }}>
@@ -218,7 +226,6 @@ export default function MockTestsPage() {
           </div>
         </div>
 
-        {/* Weak Chapters */}
         {analysis.weakChapters.length > 0 && (
           <div className="space-y-3 border p-5" style={{ borderColor: "var(--rule)", backgroundColor: "var(--surface)" }}>
             <h2 className="font-serif-display text-2xl font-semibold">Chapters to Revise</h2>
@@ -244,7 +251,6 @@ export default function MockTestsPage() {
     );
   }
 
-  // RUNNING EXAM VIEW
   const q = examQuestions[currentIdx];
   const currentPick = q ? answers[q.id] : undefined;
   const isMarked = q ? !!marked[q.id] : false;
@@ -279,7 +285,7 @@ export default function MockTestsPage() {
       <div className="grid gap-6 lg:grid-cols-[1fr_240px]">
         <div className="space-y-5 border p-6" style={{ borderColor: "var(--rule)", backgroundColor: "var(--surface)" }}>
           <div className="font-mono text-xs capitalize" style={{ color: "var(--ink-muted)" }}>
-            {q.subject} · {q.difficulty}
+            {q.subject} | {q.difficulty}
           </div>
           <div className="text-[17px] font-medium leading-relaxed">
             <MathText text={q.stem} />
@@ -321,9 +327,7 @@ export default function MockTestsPage() {
                 Clear
               </button>
               <button
-                onClick={() =>
-                  setMarked((m) => ({ ...m, [q.id]: !m[q.id] }))
-                }
+                onClick={() => setMarked((m) => ({ ...m, [q.id]: !m[q.id] }))}
                 className="inline-flex items-center gap-1 border px-3 py-1.5 text-xs"
                 style={{
                   borderColor: isMarked ? "var(--burgundy)" : "var(--rule)",
@@ -355,7 +359,6 @@ export default function MockTestsPage() {
           </div>
         </div>
 
-        {/* OMR Palette */}
         <aside className="space-y-3 border p-4" style={{ borderColor: "var(--rule)", backgroundColor: "var(--surface)" }}>
           <p className="font-mono text-xs uppercase" style={{ color: "var(--ink-muted)" }}>
             OMR Palette

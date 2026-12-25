@@ -1,4 +1,8 @@
-﻿export interface SavedEntry {
+﻿"use client";
+
+import { useSyncExternalStore } from "react";
+
+export interface SavedEntry {
   bookmark: boolean;
   mistake: boolean;
   reviewed: boolean;
@@ -9,23 +13,35 @@
 export type NotebookMap = Record<string, SavedEntry>;
 
 const KEY = "neet_atlas_notebook_v1";
+const EVENT = "neet-notebook-change";
+const EMPTY: NotebookMap = {};
+
+let cachedRaw: string | null = null;
+let cachedParsed: NotebookMap = EMPTY;
 
 export function loadNotebook(): NotebookMap {
-  if (typeof window === "undefined") return {};
+  if (typeof window === "undefined") return EMPTY;
   try {
     const raw = window.localStorage.getItem(KEY);
-    return raw ? (JSON.parse(raw) as NotebookMap) : {};
+    if (raw === cachedRaw) return cachedParsed;
+    cachedRaw = raw;
+    cachedParsed = raw ? (JSON.parse(raw) as NotebookMap) : EMPTY;
+    return cachedParsed;
   } catch {
-    return {};
+    return EMPTY;
   }
 }
 
 export function saveNotebook(map: NotebookMap): void {
   if (typeof window === "undefined") return;
   try {
-    window.localStorage.setItem(KEY, JSON.stringify(map));
+    const raw = JSON.stringify(map);
+    window.localStorage.setItem(KEY, raw);
+    cachedRaw = raw;
+    cachedParsed = map;
+    window.dispatchEvent(new Event(EVENT));
   } catch {
-    // ignore quota/private mode errors
+    // ignore quota errors
   }
 }
 
@@ -41,11 +57,7 @@ export function upsertEntry(
     note: "",
     updatedAt: Date.now(),
   };
-  const updated: SavedEntry = {
-    ...existing,
-    ...patch,
-    updatedAt: Date.now(),
-  };
+  const updated: SavedEntry = { ...existing, ...patch, updatedAt: Date.now() };
   const next = { ...current };
   if (!updated.bookmark && !updated.mistake && !updated.note.trim()) {
     delete next[questionId];
@@ -54,4 +66,17 @@ export function upsertEntry(
   }
   saveNotebook(next);
   return next;
+}
+
+function subscribe(cb: () => void) {
+  window.addEventListener(EVENT, cb);
+  window.addEventListener("storage", cb);
+  return () => {
+    window.removeEventListener(EVENT, cb);
+    window.removeEventListener("storage", cb);
+  };
+}
+
+export function useNotebook(): NotebookMap {
+  return useSyncExternalStore(subscribe, loadNotebook, () => EMPTY);
 }

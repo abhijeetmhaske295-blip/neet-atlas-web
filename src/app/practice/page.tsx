@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { Suspense, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
@@ -12,7 +12,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { QUESTIONS } from "@/lib/questions";
-import { loadNotebook, upsertEntry, type NotebookMap } from "@/lib/notebook";
+import { useNotebook, upsertEntry } from "@/lib/notebook";
 import { MathText } from "@/components/reader/MathText";
 
 function PracticeContent() {
@@ -25,7 +25,7 @@ function PracticeContent() {
   const [chapter, setChapter] = useState(initialChapter);
   const [difficulty, setDifficulty] = useState("All");
   const [importantOnly, setImportantOnly] = useState(false);
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState<number>(() => { const i = initialQ ? QUESTIONS.findIndex((q) => q.id === initialQ) : -1; return i >= 0 ? i : 0; });
 
   const [selectedOpt, setSelectedOpt] = useState<number | null>(null);
   const [checked, setChecked] = useState(false);
@@ -33,11 +33,7 @@ function PracticeContent() {
   const [showAnswer, setShowAnswer] = useState(false);
   const [showSteps, setShowSteps] = useState(false);
 
-  const [notebook, setNotebook] = useState<NotebookMap>({});
-
-  useEffect(() => {
-    setNotebook(loadNotebook());
-  }, []);
+  const notebook = useNotebook();
 
   const filtered = useMemo(() => {
     return QUESTIONS.filter((q) => {
@@ -49,11 +45,7 @@ function PracticeContent() {
     });
   }, [subject, chapter, difficulty, importantOnly]);
 
-  useEffect(() => {
-    if (!initialQ) return;
-    const found = filtered.findIndex((q) => q.id === initialQ);
-    if (found >= 0) setIndex(found);
-  }, [initialQ, filtered]);
+  
 
   const safeIndex = index < filtered.length ? index : 0;
   const current = filtered[safeIndex];
@@ -90,12 +82,12 @@ function PracticeContent() {
 
   function toggleBookmark() {
     if (!current) return;
-    setNotebook(upsertEntry(current.id, { bookmark: !saved?.bookmark }));
+    upsertEntry(current.id, { bookmark: !saved?.bookmark });
   }
 
   function toggleMistake() {
     if (!current) return;
-    setNotebook(upsertEntry(current.id, { mistake: !saved?.mistake }));
+    upsertEntry(current.id, { mistake: !saved?.mistake });
   }
 
   return (
@@ -111,7 +103,7 @@ function PracticeContent() {
           Spoiler-Safe Questions
         </h1>
         <p className="mt-1 text-sm" style={{ color: "var(--ink-secondary)" }}>
-          Filter Easy → Hard. Hint, Answer, and Step-by-Step Solution stay
+          Filter Easy ? Hard. Hint, Answer, and Step-by-Step Solution stay
           independent.
         </p>
       </div>
@@ -166,7 +158,7 @@ function PracticeContent() {
             color: importantOnly ? "var(--burgundy)" : "var(--ink-secondary)",
           }}
         >
-          {importantOnly ? "High-Yield Only ✓" : "High-Yield Only"}
+          {importantOnly ? "High-Yield Only ?" : "High-Yield Only"}
         </button>
 
         {chapter && (
@@ -421,7 +413,7 @@ function PracticeContent() {
             <ChevronLeft className="h-4 w-4" /> Previous
           </button>
           <span className="hidden font-mono text-xs sm:inline" style={{ color: "var(--ink-muted)" }}>
-            Keys: H Hint · A Answer · S Steps · ←/→
+            Keys: H Hint · A Answer · S Steps · ?/?
           </span>
           <button
             disabled={safeIndex >= filtered.length - 1}
