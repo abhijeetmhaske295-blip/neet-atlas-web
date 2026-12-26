@@ -1,3 +1,5 @@
+import emiChapter from "../../content/physics/emi-and-ac/chapter.json";
+import emiQuestions from "../../content/physics/emi-and-ac/questions.json";
 import magChapter from "../../content/physics/magnetic-effects-and-magnetism/chapter.json";
 import magQuestions from "../../content/physics/magnetic-effects-and-magnetism/questions.json";
 import electrostaticsChapter from "../../content/physics/electrostatics/chapter.json";
@@ -22,6 +24,7 @@ export const CONTENT_CHAPTERS_RAW: unknown[] = [
   atomsNucleiChapter,
   electronicDevicesChapter,
   magChapter,
+  emiChapter,
 ];
 
 export const CONTENT_QUESTIONS_RAW: unknown[] = [
@@ -32,4 +35,5 @@ export const CONTENT_QUESTIONS_RAW: unknown[] = [
   ...(Array.isArray(atomsNucleiQuestions) ? atomsNucleiQuestions : []),
   ...(Array.isArray(electronicDevicesQuestions) ? electronicDevicesQuestions : []),
   ...(Array.isArray(magQuestions) ? magQuestions : []),
+  ...(Array.isArray(emiQuestions) ? emiQuestions : []),
 ];

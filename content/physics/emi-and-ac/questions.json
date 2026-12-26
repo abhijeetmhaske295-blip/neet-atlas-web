@@ -1,0 +1,453 @@
+[
+  {
+    "id": "phy-emi-001",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Easy",
+    "conceptTag": "Motional EMF",
+    "status": "verified",
+    "stem": "A conducting rod of length $0.5\\text{ m}$ moves at $10\\text{ m/s}$ perpendicular to a uniform magnetic field of $0.2\\text{ T}$. The induced emf across its ends is:",
+    "options": ["$0.5\\text{ V}$", "$1.0\\text{ V}$", "$2.0\\text{ V}$", "$4.0\\text{ V}$"],
+    "correctIndex": 1,
+    "hint": "Use $\\varepsilon = B\\ell v$.",
+    "solutionSteps": [
+      "$\\varepsilon = 0.2 \\times 0.5 \\times 10 = 1.0\\text{ V}$."
+    ]
+  },
+  {
+    "id": "phy-emi-002",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Easy",
+    "conceptTag": "RMS & Peak Voltage",
+    "status": "verified",
+    "stem": "The peak value of a sinusoidal domestic AC supply rated at $220\\text{ V}$ RMS is closest to:",
+    "options": ["$156\\text{ V}$", "$220\\text{ V}$", "$311\\text{ V}$", "$440\\text{ V}$"],
+    "correctIndex": 2,
+    "hint": "Multiply RMS voltage by $\\sqrt{2}$.",
+    "solutionSteps": [
+      "$V_0 = 220\\sqrt{2} \\approx 311\\text{ V}$."
+    ]
+  },
+  {
+    "id": "phy-emi-003",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Easy",
+    "conceptTag": "LCR Impedance",
+    "status": "verified",
+    "stem": "A series LCR circuit has $R = 30\\,\\Omega$, $X_L = 80\\,\\Omega$, and $X_C = 40\\,\\Omega$. Its impedance $Z$ is:",
+    "options": ["$40\\,\\Omega$", "$50\\,\\Omega$", "$70\\,\\Omega$", "$150\\,\\Omega$"],
+    "correctIndex": 1,
+    "hint": "Apply $Z = \\sqrt{R^2 + (X_L - X_C)^2}$.",
+    "solutionSteps": [
+      "$Z = \\sqrt{30^2 + (80 - 40)^2} = \\sqrt{900 + 1600} = 50\\,\\Omega$."
+    ]
+  },
+  {
+    "id": "phy-emi-004",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Easy",
+    "conceptTag": "Ideal Transformer",
+    "status": "verified",
+    "stem": "A transformer has $1000$ primary turns and $50$ secondary turns. When $220\\text{ V}$ AC is applied to the primary, the secondary voltage is:",
+    "options": ["$5.5\\text{ V}$", "$11\\text{ V}$", "$22\\text{ V}$", "$4400\\text{ V}$"],
+    "correctIndex": 1,
+    "hint": "Use $V_s / V_p = N_s / N_p$.",
+    "solutionSteps": [
+      "$V_s = 220 \\times \\frac{50}{1000} = 11\\text{ V}$."
+    ]
+  },
+  {
+    "id": "phy-emi-005",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Easy",
+    "conceptTag": "Inductor Energy",
+    "status": "verified",
+    "stem": "The magnetic energy stored in a $2\\text{ H}$ inductor carrying a steady current of $4\\text{ A}$ is:",
+    "options": ["$4\\text{ J}$", "$8\\text{ J}$", "$16\\text{ J}$", "$32\\text{ J}$"],
+    "correctIndex": 2,
+    "hint": "Use $U = \\frac{1}{2}LI^2$.",
+    "solutionSteps": [
+      "$U = \\frac{1}{2} \\times 2 \\times 4^2 = 16\\text{ J}$."
+    ]
+  },
+  {
+    "id": "phy-emi-006",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Easy",
+    "conceptTag": "Self-Inductance",
+    "status": "verified",
+    "stem": "Current through a $10\\text{ H}$ inductor drops uniformly by $5\\text{ A}$ in $2\\text{ s}$. The magnitude of induced emf is:",
+    "options": ["$5\\text{ V}$", "$10\\text{ V}$", "$25\\text{ V}$", "$50\\text{ V}$"],
+    "correctIndex": 2,
+    "hint": "Use $|\\varepsilon| = L |\\Delta I / \\Delta t|$.",
+    "solutionSteps": [
+      "$|\\varepsilon| = 10 \\times \\frac{5}{2} = 25\\text{ V}$."
+    ]
+  },
+  {
+    "id": "phy-emi-007",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Easy",
+    "conceptTag": "Lenz Law",
+    "status": "verified",
+    "stem": "Lenz's law is a direct consequence of the law of conservation of:",
+    "options": ["Charge", "Linear momentum", "Energy", "Mass"],
+    "correctIndex": 2,
+    "hint": "Mechanical work must be done to overcome the opposing induced force.",
+    "solutionSteps": [
+      "Lenz's law ensures electrical energy comes from mechanical work done against opposition — conservation of energy."
+    ]
+  },
+  {
+    "id": "phy-emi-008",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Easy",
+    "conceptTag": "Pure Inductor Power",
+    "status": "verified",
+    "stem": "The average power consumed over a full cycle by a pure inductor connected to an AC source is:",
+    "options": ["$V_{\\text{rms}} I_{\\text{rms}}$", "$\\frac{1}{2}V_{\\text{rms}} I_{\\text{rms}}$", "$0$", "$\\infty$"],
+    "correctIndex": 2,
+    "hint": "Phase angle between $V$ and $I$ is $90^\\circ$.",
+    "solutionSteps": [
+      "$P = V_{\\text{rms}}I_{\\text{rms}}\\cos 90^\\circ = 0$ (wattless current)."
+    ]
+  },
+  {
+    "id": "phy-emi-009",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Easy",
+    "conceptTag": "Transformer Principle",
+    "status": "verified",
+    "stem": "Which quantity remains strictly UNCHANGED when AC passes through an ideal transformer?",
+    "options": ["Voltage", "Current", "Frequency", "None of these"],
+    "correctIndex": 2,
+    "hint": "Mutual induction mirrors the input oscillation rate.",
+    "solutionSteps": [
+      "A transformer alters voltage and current inversely while keeping frequency strictly unchanged."
+    ]
+  },
+  {
+    "id": "phy-emi-010",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Easy",
+    "conceptTag": "Eddy Currents",
+    "status": "verified",
+    "stem": "Transformer cores are laminated primarily to reduce:",
+    "options": ["Hysteresis loss", "Copper loss", "Eddy current loss", "Flux leakage"],
+    "correctIndex": 2,
+    "hint": "Thin insulated sheets break up large circulating current loops.",
+    "solutionSteps": [
+      "Laminating the core increases resistance to circulating eddy currents, sharply cutting $I^2R$ loss."
+    ]
+  },
+  {
+    "id": "phy-emi-011",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "Induced Charge",
+    "status": "verified",
+    "stem": "Magnetic flux through a $50$-turn coil of resistance $2\\,\\Omega$ changes by $0.4\\text{ Wb}$. The total charge circulated in the coil is:",
+    "options": ["$2\\text{ C}$", "$5\\text{ C}$", "$10\\text{ C}$", "$20\\text{ C}$"],
+    "correctIndex": 2,
+    "hint": "Use $q = N\\Delta\\phi / R$.",
+    "solutionSteps": [
+      "$q = \\frac{50 \\times 0.4}{2} = 10\\text{ C}$ (independent of time taken)."
+    ]
+  },
+  {
+    "id": "phy-emi-012",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "Power Factor",
+    "status": "verified",
+    "stem": "In the series LCR circuit with $R = 30\\,\\Omega$, $X_L = 80\\,\\Omega$, and $X_C = 40\\,\\Omega$, the power factor $\\cos\\phi$ is:",
+    "options": ["$0.4$", "$0.5$", "$0.6$", "$0.8$"],
+    "correctIndex": 2,
+    "hint": "Compute $Z = 50\\,\\Omega$, then $\\cos\\phi = R/Z$.",
+    "solutionSteps": [
+      "$\\cos\\phi = \\frac{R}{Z} = \\frac{30}{50} = 0.6$."
+    ]
+  },
+  {
+    "id": "phy-emi-013",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "Rotating Rod EMF",
+    "status": "verified",
+    "stem": "A $0.5\\text{ m}$ metal rod rotates about one end at $\\omega = 10\\text{ rad/s}$ perpendicular to a $0.4\\text{ T}$ magnetic field. The emf induced between its ends is:",
+    "options": ["$0.25\\text{ V}$", "$0.5\\text{ V}$", "$1.0\\text{ V}$", "$2.0\\text{ V}$"],
+    "correctIndex": 1,
+    "hint": "Use $\\varepsilon = \\frac{1}{2}B\\omega\\ell^2$.",
+    "solutionSteps": [
+      "$\\varepsilon = \\frac{1}{2} \\times 0.4 \\times 10 \\times (0.5)^2 = 0.5\\text{ V}$."
+    ]
+  },
+  {
+    "id": "phy-emi-014",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "Faraday Law",
+    "status": "verified",
+    "stem": "The flux through a $100$-turn coil changes by $0.02\\text{ Wb}$ in $0.1\\text{ s}$. The magnitude of induced emf is:",
+    "options": ["$2\\text{ V}$", "$10\\text{ V}$", "$20\\text{ V}$", "$200\\text{ V}$"],
+    "correctIndex": 2,
+    "hint": "Apply $|\\varepsilon| = N\\Delta\\phi/\\Delta t$.",
+    "solutionSteps": [
+      "$|\\varepsilon| = 100 \\times \\frac{0.02}{0.1} = 20\\text{ V}$."
+    ]
+  },
+  {
+    "id": "phy-emi-015",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "Inductive Reactance",
+    "status": "verified",
+    "stem": "A $0.5\\text{ H}$ inductor is driven by an AC source of angular frequency $\\omega = 100\\text{ rad/s}$. Its inductive reactance $X_L$ is:",
+    "options": ["$20\\,\\Omega$", "$50\\,\\Omega$", "$100\\,\\Omega$", "$200\\,\\Omega$"],
+    "correctIndex": 1,
+    "hint": "Use $X_L = \\omega L$.",
+    "solutionSteps": [
+      "$X_L = 100 \\times 0.5 = 50\\,\\Omega$."
+    ]
+  },
+  {
+    "id": "phy-emi-016",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "Capacitive Reactance",
+    "status": "verified",
+    "stem": "A $100\\,\\mu\\text{F}$ capacitor is connected to an AC source of angular frequency $\\omega = 100\\text{ rad/s}$. Its capacitive reactance $X_C$ is:",
+    "options": ["$10\\,\\Omega$", "$50\\,\\Omega$", "$100\\,\\Omega$", "$1000\\,\\Omega$"],
+    "correctIndex": 2,
+    "hint": "Use $X_C = \\frac{1}{\\omega C}$ with $C = 10^{-4}\\text{ F}$.",
+    "solutionSteps": [
+      "$X_C = \\frac{1}{100 \\times 10^{-4}} = 100\\,\\Omega$."
+    ]
+  },
+  {
+    "id": "phy-emi-017",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "Resonance Frequency",
+    "status": "verified",
+    "stem": "A series LCR circuit contains $L = 1\\text{ H}$ and $C = 1\\,\\mu\\text{F}$. Its resonant angular frequency $\\omega_0$ is:",
+    "options": ["$100\\text{ rad/s}$", "$500\\text{ rad/s}$", "$1000\\text{ rad/s}$", "$10^6\\text{ rad/s}$"],
+    "correctIndex": 2,
+    "hint": "Use $\\omega_0 = 1/\\sqrt{LC}$.",
+    "solutionSteps": [
+      "$\\omega_0 = \\frac{1}{\\sqrt{1 \\times 10^{-6}}} = 1000\\text{ rad/s}$."
+    ]
+  },
+  {
+    "id": "phy-emi-018",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "Quality Factor",
+    "status": "verified",
+    "stem": "A series LCR circuit has $R = 10\\,\\Omega$, $L = 1\\text{ H}$, and $C = 100\\,\\mu\\text{F}$. Its quality factor $Q$ at resonance is:",
+    "options": ["$1$", "$5$", "$10$", "$100$"],
+    "correctIndex": 2,
+    "hint": "Use $Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$.",
+    "solutionSteps": [
+      "$Q = \\frac{1}{10}\\sqrt{\\frac{1}{10^{-4}}} = \\frac{100}{10} = 10$."
+    ]
+  },
+  {
+    "id": "phy-emi-019",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "Mutual Inductance",
+    "status": "verified",
+    "stem": "Two coils of self-inductances $4\\text{ H}$ and $9\\text{ H}$ have coupling coefficient $k = 0.8$. Their mutual inductance $M$ is:",
+    "options": ["$2.4\\text{ H}$", "$4.8\\text{ H}$", "$6.0\\text{ H}$", "$7.2\\text{ H}$"],
+    "correctIndex": 1,
+    "hint": "Use $M = k\\sqrt{L_1 L_2}$.",
+    "solutionSteps": [
+      "$M = 0.8\\sqrt{4 \\times 9} = 0.8 \\times 6 = 4.8\\text{ H}$."
+    ]
+  },
+  {
+    "id": "phy-emi-020",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "Half-Cycle Average",
+    "status": "verified",
+    "stem": "For a sinusoidal current of peak value $I_0 = 10\\text{ A}$, its average value over a positive half-cycle is closest to:",
+    "options": ["$0\\text{ A}$", "$5.0\\text{ A}$", "$6.37\\text{ A}$", "$7.07\\text{ A}$"],
+    "correctIndex": 2,
+    "hint": "Use $I_{\\text{avg}} = 2I_0 / \\pi$.",
+    "solutionSteps": [
+      "$I_{\\text{avg}} = \\frac{2 \\times 10}{\\pi} \\approx 6.37\\text{ A}$."
+    ]
+  },
+  {
+    "id": "phy-emi-021",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "Phasor Voltage",
+    "status": "verified",
+    "stem": "In a series LCR circuit, the RMS voltages across R, L, and C are $60\\text{ V}$, $100\\text{ V}$, and $20\\text{ V}$ respectively. The RMS source voltage is:",
+    "options": ["$100\\text{ V}$", "$140\\text{ V}$", "$180\\text{ V}$", "$80\\text{ V}$"],
+    "correctIndex": 0,
+    "hint": "Add voltages as phasors: $V = \\sqrt{V_R^2 + (V_L - V_C)^2}$.",
+    "solutionSteps": [
+      "$V = \\sqrt{60^2 + (100 - 20)^2} = \\sqrt{3600 + 6400} = 100\\text{ V}$."
+    ]
+  },
+  {
+    "id": "phy-emi-022",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "AC Average Power",
+    "status": "verified",
+    "stem": "An AC circuit with $V_{\\text{rms}} = 200\\text{ V}$ and $I_{\\text{rms}} = 4\\text{ A}$ has current lagging voltage by $60^\\circ$. The average power dissipated is:",
+    "options": ["$200\\text{ W}$", "$400\\text{ W}$", "$693\\text{ W}$", "$800\\text{ W}$"],
+    "correctIndex": 1,
+    "hint": "Use $P = V_{\\text{rms}}I_{\\text{rms}}\\cos 60^\\circ$.",
+    "solutionSteps": [
+      "$P = 200 \\times 4 \\times 0.5 = 400\\text{ W}$."
+    ]
+  },
+  {
+    "id": "phy-emi-023",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "Ideal Transformer Current",
+    "status": "verified",
+    "stem": "An ideal step-up transformer raises $220\\text{ V}$ to $1100\\text{ V}$. If the primary draws $5\\text{ A}$, the secondary current is:",
+    "options": ["$0.5\\text{ A}$", "$1.0\\text{ A}$", "$5.0\\text{ A}$", "$25\\text{ A}$"],
+    "correctIndex": 1,
+    "hint": "Use $V_p I_p = V_s I_s$.",
+    "solutionSteps": [
+      "$I_s = \\frac{220 \\times 5}{1100} = 1.0\\text{ A}$."
+    ]
+  },
+  {
+    "id": "phy-emi-024",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Medium",
+    "conceptTag": "Frequency Scaling",
+    "status": "verified",
+    "stem": "If the frequency of an AC supply is doubled, the inductive reactance $X_L$ and capacitive reactance $X_C$ respectively:",
+    "options": ["Both double", "Both halve", "$X_L$ doubles, $X_C$ halves", "$X_L$ halves, $X_C$ doubles"],
+    "correctIndex": 2,
+    "hint": "$X_L \\propto f$ and $X_C \\propto 1/f$.",
+    "solutionSteps": [
+      "Doubling $f$ doubles $X_L = 2\\pi f L$ and halves $X_C = 1/(2\\pi f C)$."
+    ]
+  },
+  {
+    "id": "phy-emi-025",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Hard",
+    "conceptTag": "AC Generator Peak EMF",
+    "status": "verified",
+    "stem": "An AC generator coil of $100$ turns and area $0.2\\text{ m}^2$ rotates at $50\\text{ rad/s}$ in a $0.1\\text{ T}$ field. The peak emf generated is:",
+    "options": ["$20\\text{ V}$", "$50\\text{ V}$", "$100\\text{ V}$", "$200\\text{ V}$"],
+    "correctIndex": 2,
+    "hint": "Use $\\varepsilon_0 = NBA\\omega$.",
+    "solutionSteps": [
+      "$\\varepsilon_0 = 100 \\times 0.1 \\times 0.2 \\times 50 = 100\\text{ V}$."
+    ]
+  },
+  {
+    "id": "phy-emi-026",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Hard",
+    "conceptTag": "Transformer Efficiency",
+    "status": "verified",
+    "stem": "A transformer of $80\\%$ efficiency has $V_p = 200\\text{ V}$, $I_p = 5\\text{ A}$, and $V_s = 400\\text{ V}$. The secondary current is:",
+    "options": ["$1.5\\text{ A}$", "$2.0\\text{ A}$", "$2.5\\text{ A}$", "$3.2\\text{ A}$"],
+    "correctIndex": 1,
+    "hint": "Output power $= 0.8 \\times V_p I_p = V_s I_s$.",
+    "solutionSteps": [
+      "$P_{\\text{out}} = 0.8 \\times 200 \\times 5 = 800\\text{ W}$.",
+      "$I_s = \\frac{800}{400} = 2.0\\text{ A}$."
+    ]
+  },
+  {
+    "id": "phy-emi-027",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Hard",
+    "conceptTag": "Motional Drag Force",
+    "status": "verified",
+    "stem": "A $1\\text{ m}$ rod slides at $2\\text{ m/s}$ on frictionless rails of total resistance $4\\,\\Omega$ in a perpendicular $1\\text{ T}$ field. The external force needed to maintain constant speed is:",
+    "options": ["$0.25\\text{ N}$", "$0.5\\text{ N}$", "$1.0\\text{ N}$", "$2.0\\text{ N}$"],
+    "correctIndex": 1,
+    "hint": "Use $F = B^2 \\ell^2 v / R$.",
+    "solutionSteps": [
+      "$F = \\frac{1^2 \\times 1^2 \\times 2}{4} = 0.5\\text{ N}$."
+    ]
+  },
+  {
+    "id": "phy-emi-028",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Hard",
+    "conceptTag": "LCR Resonance Power",
+    "status": "verified",
+    "stem": "A series LCR circuit with $R = 20\\,\\Omega$ is connected to a $100\\text{ V}$ RMS AC source tuned exactly to resonance. The power dissipated is:",
+    "options": ["$200\\text{ W}$", "$400\\text{ W}$", "$500\\text{ W}$", "$1000\\text{ W}$"],
+    "correctIndex": 2,
+    "hint": "At resonance, $Z = R$ and $\\cos\\phi = 1$.",
+    "solutionSteps": [
+      "$I_{\\text{rms}} = \\frac{100}{20} = 5\\text{ A}$, so $P = V_{\\text{rms}} I_{\\text{rms}} = 500\\text{ W}$."
+    ]
+  },
+  {
+    "id": "phy-emi-029",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Hard",
+    "conceptTag": "Phase Angle",
+    "status": "verified",
+    "stem": "In a series LCR circuit with $R = 10\\,\\Omega$, $X_L = 20\\,\\Omega$, and $X_C = 10\\,\\Omega$, the phase difference between voltage and current is:",
+    "options": ["$0^\\circ$", "$30^\\circ$", "$45^\\circ$", "$60^\\circ$"],
+    "correctIndex": 2,
+    "hint": "Use $\\tan\\phi = (X_L - X_C)/R$.",
+    "solutionSteps": [
+      "$\\tan\\phi = \\frac{20 - 10}{10} = 1 \\implies \\phi = 45^\\circ$ (voltage leads current)."
+    ]
+  },
+  {
+    "id": "phy-emi-030",
+    "subject": "physics",
+    "chapterSlug": "emi-and-ac",
+    "difficulty": "Hard",
+    "conceptTag": "Flux Flip Charge",
+    "status": "verified",
+    "stem": "A coil of $N$ turns, area $A$, and resistance $R$ is flipped by $180^\\circ$ from being perpendicular to a uniform magnetic field $B$. The charge flowing through the coil is:",
+    "options": ["$NBA / R$", "$2NBA / R$", "$NBA / (2R)$", "$0$"],
+    "correctIndex": 1,
+    "hint": "Flux changes from $+BA$ to $-BA$, so $|\\Delta\\phi| = 2BA$.",
+    "solutionSteps": [
+      "$q = \\frac{N|\\Delta\\phi|}{R} = \\frac{2NBA}{R}$."
+    ]
+  }
+]
