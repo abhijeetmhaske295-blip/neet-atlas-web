@@ -1,0 +1,461 @@
+[
+  {
+    "id": "phy-opt-001",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Easy",
+    "conceptTag": "Concave Mirror",
+    "status": "verified",
+    "stem": "An object is placed $30\\text{ cm}$ in front of a concave mirror of focal length $10\\text{ cm}$. The image is formed at a distance of:",
+    "options": ["$10\\text{ cm}$ (virtual)", "$15\\text{ cm}$ (real)", "$20\\text{ cm}$ (real)", "$30\\text{ cm}$ (real)"],
+    "correctIndex": 1,
+    "hint": "Use $1/v + 1/u = 1/f$ with $f = -10\\text{ cm}$ and $u = -30\\text{ cm}$.",
+    "solutionSteps": [
+      "Substitute into mirror formula: $\\frac{1}{v} = \\frac{1}{-10} - \\frac{1}{-30} = \\frac{-3 + 1}{30} = -\\frac{1}{15}$.",
+      "Therefore $v = -15\\text{ cm}$, meaning a real, inverted image $15\\text{ cm}$ in front of the mirror."
+    ]
+  },
+  {
+    "id": "phy-opt-002",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Easy",
+    "conceptTag": "Lens Power",
+    "status": "verified",
+    "stem": "The power of a convex lens of focal length $20\\text{ cm}$ in air is:",
+    "options": ["$-5\\text{ D}$", "$+0.05\\text{ D}$", "$+5\\text{ D}$", "$+20\\text{ D}$"],
+    "correctIndex": 2,
+    "hint": "Convert focal length to metres before computing $P = 1/f$.",
+    "solutionSteps": [
+      "$f = +20\\text{ cm} = +0.20\\text{ m}$.",
+      "$P = \\frac{1}{0.20} = +5\\text{ D}$."
+    ]
+  },
+  {
+    "id": "phy-opt-003",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Easy",
+    "conceptTag": "Critical Angle",
+    "status": "verified",
+    "stem": "For light travelling from glass ($n = 1.5$) to air ($n = 1$), the critical angle is approximately:",
+    "options": ["$30^\\circ$", "$41.8^\\circ$", "$48.6^\\circ$", "$60^\\circ$"],
+    "correctIndex": 1,
+    "hint": "Use $\\sin C = n_2 / n_1 = 1 / 1.5 = 2/3$.",
+    "solutionSteps": [
+      "$\\sin C = \\frac{1}{1.5} = \\frac{2}{3}$.",
+      "$C = \\sin^{-1}(2/3) \\approx 41.8^\\circ$."
+    ]
+  },
+  {
+    "id": "phy-opt-004",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Easy",
+    "conceptTag": "YDSE Fringe Width",
+    "status": "verified",
+    "stem": "In Young's double slit experiment, $\\lambda = 600\\text{ nm}$, slit-to-screen distance $D = 1\\text{ m}$, and slit separation $d = 1\\text{ mm}$. The fringe width is:",
+    "options": ["$0.06\\text{ mm}$", "$0.3\\text{ mm}$", "$0.6\\text{ mm}$", "$6\\text{ mm}$"],
+    "correctIndex": 2,
+    "hint": "Apply $\\beta = \\lambda D / d$ in SI units.",
+    "solutionSteps": [
+      "$\\beta = \\frac{600 \\times 10^{-9} \\times 1}{1 \\times 10^{-3}} = 6 \\times 10^{-4}\\text{ m} = 0.6\\text{ mm}$."
+    ]
+  },
+  {
+    "id": "phy-opt-005",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Easy",
+    "conceptTag": "Apparent Depth",
+    "status": "verified",
+    "stem": "A coin lies at the bottom of a tank filled with water ($n = 4/3$) to a depth of $12\\text{ cm}$. Viewed nearly vertically from air, its apparent depth is:",
+    "options": ["$8\\text{ cm}$", "$9\\text{ cm}$", "$12\\text{ cm}$", "$16\\text{ cm}$"],
+    "correctIndex": 1,
+    "hint": "Divide real depth by refractive index $n$.",
+    "solutionSteps": [
+      "Apparent depth $= \\frac{12}{4/3} = 12 \\times \\frac{3}{4} = 9\\text{ cm}$."
+    ]
+  },
+  {
+    "id": "phy-opt-006",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Easy",
+    "conceptTag": "Lenses in Contact",
+    "status": "verified",
+    "stem": "Two thin lenses of powers $+4\\text{ D}$ and $-1.5\\text{ D}$ are kept in contact. The focal length of the combination is:",
+    "options": ["$+25\\text{ cm}$", "$+40\\text{ cm}$", "$+50\\text{ cm}$", "$-40\\text{ cm}$"],
+    "correctIndex": 1,
+    "hint": "Add powers algebraically, then invert for $f$ in metres.",
+    "solutionSteps": [
+      "$P = 4 + (-1.5) = +2.5\\text{ D}$.",
+      "$f = \\frac{1}{2.5} = 0.4\\text{ m} = +40\\text{ cm}$."
+    ]
+  },
+  {
+    "id": "phy-opt-007",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Easy",
+    "conceptTag": "Simple Microscope",
+    "status": "verified",
+    "stem": "A simple microscope uses a convex lens of focal length $5\\text{ cm}$. With the final image at the least distance of distinct vision ($D = 25\\text{ cm}$), its magnifying power is:",
+    "options": ["$5$", "$6$", "$20$", "$25$"],
+    "correctIndex": 1,
+    "hint": "Use $M = 1 + D/f$.",
+    "solutionSteps": [
+      "$M = 1 + \\frac{25}{5} = 1 + 5 = 6$."
+    ]
+  },
+  {
+    "id": "phy-opt-008",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Easy",
+    "conceptTag": "Telescope",
+    "status": "verified",
+    "stem": "An astronomical telescope has objective focal length $80\\text{ cm}$ and eyepiece focal length $4\\text{ cm}$. In normal adjustment, its magnifying power and tube length are:",
+    "options": ["$20$ and $84\\text{ cm}$", "$20$ and $76\\text{ cm}$", "$32$ and $84\\text{ cm}$", "$16$ and $80\\text{ cm}$"],
+    "correctIndex": 0,
+    "hint": "Use $M = f_0 / f_e$ and $L = f_0 + f_e$.",
+    "solutionSteps": [
+      "$M = 80/4 = 20$ and $L = 80 + 4 = 84\\text{ cm}$."
+    ]
+  },
+  {
+    "id": "phy-opt-009",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Easy",
+    "conceptTag": "Polarisation",
+    "status": "verified",
+    "stem": "Unpolarised light of intensity $I_0$ passes through a single ideal polaroid sheet. The transmitted intensity is:",
+    "options": ["$0$", "$I_0/4$", "$I_0/2$", "$I_0$"],
+    "correctIndex": 2,
+    "hint": "An ideal polaroid absorbs half of unpolarised incident light.",
+    "solutionSteps": [
+      "The average of $\\cos^2\\theta$ over all angles is $1/2$, so transmitted intensity is $I_0/2$."
+    ]
+  },
+  {
+    "id": "phy-opt-010",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Easy",
+    "conceptTag": "Thin Prism",
+    "status": "verified",
+    "stem": "A thin prism of refracting angle $6^\\circ$ is made of glass of refractive index $1.5$. The angle of deviation produced by it is:",
+    "options": ["$1.5^\\circ$", "$3^\\circ$", "$6^\\circ$", "$9^\\circ$"],
+    "correctIndex": 1,
+    "hint": "Use $\\delta = (n - 1)A$.",
+    "solutionSteps": [
+      "$\\delta = (1.5 - 1) \\times 6^\\circ = 3^\\circ$."
+    ]
+  },
+  {
+    "id": "phy-opt-011",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "Lens Maker Formula",
+    "status": "verified",
+    "stem": "An equiconvex lens made of glass ($n = 1.5$) has both radii of curvature equal to $20\\text{ cm}$. Its focal length in air is:",
+    "options": ["$10\\text{ cm}$", "$20\\text{ cm}$", "$30\\text{ cm}$", "$40\\text{ cm}$"],
+    "correctIndex": 1,
+    "hint": "For equiconvex lens, $R_1 = +20\\text{ cm}$ and $R_2 = -20\\text{ cm}$.",
+    "solutionSteps": [
+      "$\\frac{1}{f} = (1.5 - 1)\\left(\\frac{1}{20} - \\frac{1}{-20}\\right) = 0.5 \\times \\frac{2}{20} = \\frac{1}{20}$.",
+      "Thus $f = +20\\text{ cm}$."
+    ]
+  },
+  {
+    "id": "phy-opt-012",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "Lens in Water",
+    "status": "verified",
+    "stem": "A convex glass lens ($n_g = 1.5$) has focal length $20\\text{ cm}$ in air. When immersed completely in water ($n_w = 4/3$), its new focal length is:",
+    "options": ["$20\\text{ cm}$", "$40\\text{ cm}$", "$60\\text{ cm}$", "$80\\text{ cm}$"],
+    "correctIndex": 3,
+    "hint": "Compare $(n_g - 1)$ with $(n_g / n_w - 1)$.",
+    "solutionSteps": [
+      "$\\frac{f_w}{f_a} = \\frac{1.5 - 1}{\\frac{1.5}{4/3} - 1} = \\frac{0.5}{1.125 - 1} = \\frac{0.5}{0.125} = 4$.",
+      "Therefore $f_w = 4 \\times 20 = 80\\text{ cm}$."
+    ]
+  },
+  {
+    "id": "phy-opt-013",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "Interference",
+    "status": "verified",
+    "stem": "Two coherent light waves, each of intensity $I_0$, interfere with a phase difference of $60^\\circ$. The resultant intensity is:",
+    "options": ["$I_0$", "$2I_0$", "$3I_0$", "$4I_0$"],
+    "correctIndex": 2,
+    "hint": "Use $I = 4I_0 \\cos^2(\\phi / 2)$.",
+    "solutionSteps": [
+      "$I = 4I_0 \\cos^2(30^\\circ) = 4I_0 \\left(\\frac{\\sqrt{3}}{2}\\right)^2 = 3I_0$."
+    ]
+  },
+  {
+    "id": "phy-opt-014",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "Malus Law",
+    "status": "verified",
+    "stem": "Plane-polarised light of intensity $I_0$ strikes an analyser whose pass axis makes an angle of $60^\\circ$ with the polarisation direction. The transmitted intensity is:",
+    "options": ["$I_0/8$", "$I_0/4$", "$I_0/2$", "$3I_0/4$"],
+    "correctIndex": 1,
+    "hint": "Apply Malus' law $I = I_0 \\cos^2\\theta$ directly since the light is already polarised.",
+    "solutionSteps": [
+      "$I = I_0 \\cos^2(60^\\circ) = I_0 (1/2)^2 = I_0/4$."
+    ]
+  },
+  {
+    "id": "phy-opt-015",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "Three Polaroids",
+    "status": "verified",
+    "stem": "Unpolarised light of intensity $I_0$ passes through three ideal polaroids oriented at $0^\\circ$, $45^\\circ$, and $90^\\circ$. The final emerging intensity is:",
+    "options": ["$0$", "$I_0/8$", "$I_0/4$", "$I_0/2$"],
+    "correctIndex": 1,
+    "hint": "Apply $I_0/2$ at the first polaroid, then $\\cos^2(45^\\circ)$ twice.",
+    "solutionSteps": [
+      "After 1st: $I_0/2$. After 2nd: $(I_0/2)\\cos^2 45^\\circ = I_0/4$.",
+      "After 3rd: $(I_0/4)\\cos^2 45^\\circ = I_0/8$."
+    ]
+  },
+  {
+    "id": "phy-opt-016",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "Brewster Law",
+    "status": "verified",
+    "stem": "Unpolarised light in air falls on a glass surface of refractive index $\\sqrt{3}$. The Brewster angle of incidence is:",
+    "options": ["$30^\\circ$", "$45^\\circ$", "$60^\\circ$", "$75^\\circ$"],
+    "correctIndex": 2,
+    "hint": "Use $\\tan i_B = n$.",
+    "solutionSteps": [
+      "$\\tan i_B = \\sqrt{3} \\implies i_B = 60^\\circ$."
+    ]
+  },
+  {
+    "id": "phy-opt-017",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "Single Slit Diffraction",
+    "status": "verified",
+    "stem": "Light of wavelength $500\\text{ nm}$ illuminates a single slit of width $0.5\\text{ mm}$. On a screen $1\\text{ m}$ away, the linear width of the central maximum is:",
+    "options": ["$0.5\\text{ mm}$", "$1\\text{ mm}$", "$2\\text{ mm}$", "$4\\text{ mm}$"],
+    "correctIndex": 2,
+    "hint": "Central maximum width is $2\\lambda D / a$, not $\\lambda D / a$.",
+    "solutionSteps": [
+      "$W_0 = \\frac{2 \\times 500 \\times 10^{-9} \\times 1}{0.5 \\times 10^{-3}} = 2 \\times 10^{-3}\\text{ m} = 2\\text{ mm}$."
+    ]
+  },
+  {
+    "id": "phy-opt-018",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "YDSE in Medium",
+    "status": "verified",
+    "stem": "In a YDSE setup, fringe width in air is $0.8\\text{ mm}$. If the entire apparatus is immersed in water ($n = 4/3$), the new fringe width becomes:",
+    "options": ["$0.4\\text{ mm}$", "$0.6\\text{ mm}$", "$0.8\\text{ mm}$", "$1.07\\text{ mm}$"],
+    "correctIndex": 1,
+    "hint": "Wavelength shrinks by factor $n$, so $\\beta' = \\beta / n$.",
+    "solutionSteps": [
+      "$\\beta' = \\frac{0.8}{4/3} = 0.6\\text{ mm}$."
+    ]
+  },
+  {
+    "id": "phy-opt-019",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "Prism Minimum Deviation",
+    "status": "verified",
+    "stem": "An equilateral prism ($A = 60^\\circ$) produces a minimum deviation of $30^\\circ$. The refractive index of the prism material is:",
+    "options": ["$1.25$", "$\\sqrt{2}$", "$1.5$", "$\\sqrt{3}$"],
+    "correctIndex": 1,
+    "hint": "Apply $n = \\sin[(A+\\delta_m)/2] / \\sin(A/2)$.",
+    "solutionSteps": [
+      "$n = \\frac{\\sin[(60^\\circ + 30^\\circ)/2]}{\\sin(30^\\circ)} = \\frac{\\sin 45^\\circ}{\\sin 30^\\circ} = \\frac{1/\\sqrt{2}}{1/2} = \\sqrt{2}$."
+    ]
+  },
+  {
+    "id": "phy-opt-020",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "Convex Lens Image",
+    "status": "verified",
+    "stem": "An object is placed $30\\text{ cm}$ in front of a convex lens of focal length $15\\text{ cm}$. The image distance and magnification are:",
+    "options": ["$+15\\text{ cm},\\,-0.5$", "$+30\\text{ cm},\\,-1$", "$+30\\text{ cm},\\,+1$", "$-30\\text{ cm},\\,+1$"],
+    "correctIndex": 1,
+    "hint": "Object is at $2f$ — real, inverted, same-size image at $2f$.",
+    "solutionSteps": [
+      "$\\frac{1}{v} = \\frac{1}{15} + \\frac{1}{-30} = \\frac{1}{30} \\implies v = +30\\text{ cm}$.",
+      "$m = \\frac{v}{u} = \\frac{30}{-30} = -1$."
+    ]
+  },
+  {
+    "id": "phy-opt-021",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "Concave Lens",
+    "status": "verified",
+    "stem": "An object is placed $20\\text{ cm}$ from a concave lens of focal length $20\\text{ cm}$. The image is formed at:",
+    "options": ["$-10\\text{ cm}$ (virtual)", "$+10\\text{ cm}$ (real)", "$-20\\text{ cm}$ (virtual)", "Infinity"],
+    "correctIndex": 0,
+    "hint": "Use lens formula with $f = -20\\text{ cm}$ and $u = -20\\text{ cm}$.",
+    "solutionSteps": [
+      "$\\frac{1}{v} = \\frac{1}{-20} + \\frac{1}{-20} = -\\frac{1}{10} \\implies v = -10\\text{ cm}$ (virtual, erect)."
+    ]
+  },
+  {
+    "id": "phy-opt-022",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "Compound Microscope",
+    "status": "verified",
+    "stem": "A compound microscope has tube length $L = 20\\text{ cm}$, objective $f_0 = 1\\text{ cm}$, and eyepiece $f_e = 5\\text{ cm}$. For relaxed-eye viewing ($D = 25\\text{ cm}$), its approximate magnifying power is:",
+    "options": ["$25$", "$50$", "$100$", "$125$"],
+    "correctIndex": 2,
+    "hint": "Use $M \\approx (L / f_0)(D / f_e)$.",
+    "solutionSteps": [
+      "$M \\approx \\left(\\frac{20}{1}\\right)\\left(\\frac{25}{5}\\right) = 20 \\times 5 = 100$."
+    ]
+  },
+  {
+    "id": "phy-opt-023",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "Separated Lenses",
+    "status": "verified",
+    "stem": "Two convex lenses, each of power $+5\\text{ D}$, are placed coaxially $20\\text{ cm}$ apart in air. The equivalent power of the system is:",
+    "options": ["$2.5\\text{ D}$", "$5\\text{ D}$", "$7.5\\text{ D}$", "$10\\text{ D}$"],
+    "correctIndex": 1,
+    "hint": "Convert $d = 20\\text{ cm} = 0.2\\text{ m}$ in $P = P_1 + P_2 - dP_1P_2$.",
+    "solutionSteps": [
+      "$P = 5 + 5 - (0.2)(5)(5) = 10 - 5 = 5\\text{ D}$."
+    ]
+  },
+  {
+    "id": "phy-opt-024",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Medium",
+    "conceptTag": "Interference Ratio",
+    "status": "verified",
+    "stem": "Two coherent sources have intensity ratio $I_1 : I_2 = 9 : 1$. The ratio of maximum to minimum intensity in the interference pattern is:",
+    "options": ["$2 : 1$", "$3 : 1$", "$4 : 1$", "$9 : 1$"],
+    "correctIndex": 2,
+    "hint": "Use $\\frac{I_{\\max}}{I_{\\min}} = \\left(\\frac{\\sqrt{I_1} + \\sqrt{I_2}}{\\sqrt{I_1} - \\sqrt{I_2}}\\right)^2$.",
+    "solutionSteps": [
+      "$\\frac{I_{\\max}}{I_{\\min}} = \\left(\\frac{3 + 1}{3 - 1}\\right)^2 = \\frac{16}{4} = 4 : 1$."
+    ]
+  },
+  {
+    "id": "phy-opt-025",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Hard",
+    "conceptTag": "YDSE Thin Slab",
+    "status": "verified",
+    "stem": "A transparent sheet of thickness $6\\,\\mu\\text{m}$ and refractive index $1.5$ is placed in front of one slit of a YDSE using light of wavelength $600\\text{ nm}$. By how many fringes does the central maximum shift?",
+    "options": ["$2.5$", "$5$", "$10$", "$15$"],
+    "correctIndex": 1,
+    "hint": "Number of fringes shifted $= (n - 1)t / \\lambda$.",
+    "solutionSteps": [
+      "$N = \\frac{(1.5 - 1) \\times 6 \\times 10^{-6}}{600 \\times 10^{-9}} = \\frac{3 \\times 10^{-6}}{6 \\times 10^{-7}} = 5$ fringes toward the covered slit."
+    ]
+  },
+  {
+    "id": "phy-opt-026",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Hard",
+    "conceptTag": "Telescope Near Point",
+    "status": "verified",
+    "stem": "An astronomical telescope has $f_0 = 50\\text{ cm}$ and $f_e = 5\\text{ cm}$. When the final image is formed at $D = 25\\text{ cm}$, the magnifying power is:",
+    "options": ["$10$", "$12$", "$15$", "$20$"],
+    "correctIndex": 1,
+    "hint": "Use $M = \\frac{f_0}{f_e}\\left(1 + \\frac{f_e}{D}\\right)$.",
+    "solutionSteps": [
+      "$M = \\frac{50}{5}\\left(1 + \\frac{5}{25}\\right) = 10 \\times 1.2 = 12$."
+    ]
+  },
+  {
+    "id": "phy-opt-027",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Hard",
+    "conceptTag": "Mirror Magnification",
+    "status": "verified",
+    "stem": "A concave mirror of focal length $15\\text{ cm}$ produces a real image three times larger than the object. The object distance from the pole is:",
+    "options": ["$10\\text{ cm}$", "$20\\text{ cm}$", "$30\\text{ cm}$", "$45\\text{ cm}$"],
+    "correctIndex": 1,
+    "hint": "For a real magnified image, $m = -v/u = -3$, so $v = 3u$.",
+    "solutionSteps": [
+      "Substitute $v = 3u$ into $\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$: $\\frac{4}{3u} = \\frac{1}{-15}$.",
+      "$u = -20\\text{ cm}$ (i.e. $20\\text{ cm}$ in front of the mirror)."
+    ]
+  },
+  {
+    "id": "phy-opt-028",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Hard",
+    "conceptTag": "Spherical Refraction",
+    "status": "verified",
+    "stem": "A parallel beam of light in air ($n_1 = 1$) enters a convex glass surface ($n_2 = 1.5$) of radius of curvature $R = 10\\text{ cm}$. The image forms inside the glass at:",
+    "options": ["$15\\text{ cm}$", "$20\\text{ cm}$", "$30\\text{ cm}$", "$40\\text{ cm}$"],
+    "correctIndex": 2,
+    "hint": "Set $u = -\\infty$ in $\\frac{n_2}{v} - \\frac{n_1}{u} = \\frac{n_2 - n_1}{R}$.",
+    "solutionSteps": [
+      "$\\frac{1.5}{v} = \\frac{1.5 - 1}{10} = \\frac{0.5}{10} \\implies v = \\frac{15}{0.5} = +30\\text{ cm}$."
+    ]
+  },
+  {
+    "id": "phy-opt-029",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Hard",
+    "conceptTag": "Plano-Convex Lens",
+    "status": "verified",
+    "stem": "A plano-convex lens of glass ($n = 1.5$) has curved surface radius $20\\text{ cm}$. Its focal length in air is:",
+    "options": ["$10\\text{ cm}$", "$20\\text{ cm}$", "$40\\text{ cm}$", "$60\\text{ cm}$"],
+    "correctIndex": 2,
+    "hint": "One surface is flat ($R_2 = \\infty$), so $1/R_2 = 0$.",
+    "solutionSteps": [
+      "$\\frac{1}{f} = (1.5 - 1)\\left(\\frac{1}{20} - 0\\right) = \\frac{1}{40} \\implies f = +40\\text{ cm}$."
+    ]
+  },
+  {
+    "id": "phy-opt-030",
+    "subject": "physics",
+    "chapterSlug": "ray-wave-optics",
+    "difficulty": "Hard",
+    "conceptTag": "Wavefront Refraction",
+    "status": "verified",
+    "stem": "Monochromatic light of wavelength $600\\text{ nm}$ in air enters glass of refractive index $1.5$. Its wavelength inside glass is:",
+    "options": ["$300\\text{ nm}$", "$400\\text{ nm}$", "$600\\text{ nm}$", "$900\\text{ nm}$"],
+    "correctIndex": 1,
+    "hint": "Frequency stays unchanged; $\\lambda_{\\text{med}} = \\lambda_{\\text{air}} / n$.",
+    "solutionSteps": [
+      "$\\lambda_{\\text{glass}} = \\frac{600}{1.5} = 400\\text{ nm}$."
+    ]
+  }
+]
