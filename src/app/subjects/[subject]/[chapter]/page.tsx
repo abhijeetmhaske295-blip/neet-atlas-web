@@ -4,6 +4,7 @@ import { ArrowLeft } from "lucide-react";
 import { SUBJECTS } from "@/lib/subjects";
 import { getChapterContent } from "@/lib/chapters";
 import ChapterTabs from "@/components/reader/ChapterTabs";
+import { ConceptBench } from "@/components/ConceptBench";
 
 async function ChapterLoader({
   params,
@@ -52,6 +53,7 @@ async function ChapterLoader({
         </div>
       </div>
       <ChapterTabs chapter={content} />
+      <ConceptBench slug={chapter} />
     </div>
   );
 }

@@ -8,6 +8,7 @@ import { Moon, Sun } from "lucide-react";
 const NAV_ITEMS = [
   { href: "/", label: "Index" },
   { href: "/subjects", label: "Subjects" },
+  { href: "/lab", label: "Lab" },
   { href: "/practice", label: "Practice" },
   { href: "/mock-tests", label: "Mocks" },
   { href: "/notebook", label: "Notebook" },
