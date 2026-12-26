@@ -10,7 +10,7 @@
       "body": "Distances are measured from the pole along the optical axis; the direction of incident light is positive. Mirrors obey $\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$ with $f = R/2$ and lateral magnification $m = -\\frac{v}{u}$. Concave mirrors have negative $f$, convex mirrors have positive $f$ and always form virtual, erect, diminished images.",
       "keyPoint": "Mirror formula has a PLUS sign ($1/v + 1/u = 1/f$), while lens formula has a MINUS sign.",
       "diagram": {
-        "src": "/diagrams/ray-wave-optics/ray-mirror.webp",
+        "src": "/diagrams/physics/ray-wave-optics/ray-mirror.webp",
         "alt": "Ray diagram for image formation by a concave spherical mirror",
         "caption": "Concave mirror: f < 0; forms real inverted images for u < f."
       }
@@ -20,7 +20,7 @@
       "body": "Snell's law states $n_1 \\sin i = n_2 \\sin r$ where $n = c/v$. Under near-normal viewing, apparent depth equals $\\frac{\\text{real depth}}{n}$. Total internal reflection occurs only when light travels from a denser medium ($n_1$) to a rarer medium ($n_2$) with $i > C$, where $\\sin C = \\frac{n_2}{n_1}$.",
       "keyPoint": "For glass ($n = 1.5$) to air, critical angle is $\\sin^{-1}(2/3) \\approx 41.8^\\circ$.",
       "diagram": {
-        "src": "/diagrams/ray-wave-optics/ray-tir.webp",
+        "src": "/diagrams/physics/ray-wave-optics/ray-tir.webp",
         "alt": "Total internal reflection showing critical angle C and reflected ray",
         "caption": "TIR requires denser-to-rarer travel with angle of incidence i > C."
       }
@@ -30,7 +30,7 @@
       "body": "At a single spherical boundary, $\\frac{n_2}{v} - \\frac{n_1}{u} = \\frac{n_2 - n_1}{R}$. Thin lenses obey $\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$ with $m = \\frac{v}{u}$, and the lens maker's formula is $\\frac{1}{f} = (n - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$. Power is $P = \\frac{1}{f}$ (in metres, unit: dioptre).",
       "keyPoint": "Immersing a glass lens ($n = 1.5$) in water ($n = 4/3$) increases its focal length by $4\\times$.",
       "diagram": {
-        "src": "/diagrams/ray-wave-optics/ray-convex.webp",
+        "src": "/diagrams/physics/ray-wave-optics/ray-convex.webp",
         "alt": "Ray diagram for image formation by a convex lens",
         "caption": "Covering half a lens still gives a full image — only brightness drops."
       }
@@ -40,7 +40,7 @@
       "body": "A concave (diverging) lens has negative focal length and always produces a virtual, erect, diminished image on the same side as the object. Thin lenses in contact satisfy $P = P_1 + P_2$ (i.e. $\\frac{1}{f} = \\frac{1}{f_1} + \\frac{1}{f_2}$). Separated by distance $d$, effective power becomes $P = P_1 + P_2 - dP_1P_2$.",
       "keyPoint": "In a medium with the exact same refractive index as the lens, the lens becomes invisible with zero power.",
       "diagram": {
-        "src": "/diagrams/ray-wave-optics/ray-concave.webp",
+        "src": "/diagrams/physics/ray-wave-optics/ray-concave.webp",
         "alt": "Ray diagram for virtual image formation by a concave lens",
         "caption": "Concave lens: f < 0; always produces a virtual, erect, smaller image."
       }
@@ -50,7 +50,7 @@
       "body": "For a prism of angle $A$: $A = r_1 + r_2$ and deviation $\\delta = i + e - A$. At minimum deviation $\\delta_m$, the ray is symmetric ($i = e$, $r = A/2$) and $n = \\frac{\\sin[(A + \\delta_m)/2]}{\\sin(A/2)}$. For a thin prism, $\\delta = (n - 1)A$. In dispersion, violet deviates most and red least.",
       "keyPoint": "At minimum deviation, the refracted ray inside the prism runs parallel to the base of an isosceles prism.",
       "diagram": {
-        "src": "/diagrams/ray-wave-optics/ray-prism.webp",
+        "src": "/diagrams/physics/ray-wave-optics/ray-prism.webp",
         "alt": "Refraction of a light ray through a triangular prism showing angle A and deviation delta",
         "caption": "A = r₁ + r₂ and δ = i + e − A; symmetric path at δ_m."
       }
@@ -60,7 +60,7 @@
       "body": "With near point $D = 25\\text{ cm}$, a simple microscope gives $M = 1 + \\frac{D}{f}$ (image at $D$) or $M = \\frac{D}{f}$ (image at $\\infty$). A compound microscope gives magnitude $M = \\frac{v_0}{u_0}\\left(1 + \\frac{D}{f_e}\\right)$; for relaxed eye (image at $\\infty$), $M \\approx \\frac{L}{f_0}\\cdot\\frac{D}{f_e}$.",
       "keyPoint": "Both objective and eyepiece of a compound microscope have short focal lengths.",
       "diagram": {
-        "src": "/diagrams/ray-wave-optics/ray-microscope.webp",
+        "src": "/diagrams/physics/ray-wave-optics/ray-microscope.webp",
         "alt": "Ray diagram of a compound microscope with objective and eyepiece",
         "caption": "Compound microscope: objective forms real magnified image inside eyepiece focus."
       }
@@ -70,7 +70,7 @@
       "body": "In normal adjustment (final image at $\\infty$), an astronomical telescope has magnifying power $M = \\frac{f_0}{f_e}$ and tube length $L = f_0 + f_e$. When the final image is formed at near point $D$, $M = \\frac{f_0}{f_e}\\left(1 + \\frac{f_e}{D}\\right)$. Reflecting telescopes use parabolic mirrors to avoid chromatic aberration.",
       "keyPoint": "To maximize telescope magnification, make the objective focal length $f_0$ large and eyepiece $f_e$ small.",
       "diagram": {
-        "src": "/diagrams/ray-wave-optics/ray-telescope.webp",
+        "src": "/diagrams/physics/ray-wave-optics/ray-telescope.webp",
         "alt": "Ray diagram of an astronomical refracting telescope in normal adjustment",
         "caption": "Normal adjustment: M = f₀/fₑ and tube length L = f₀ + fₑ."
       }
@@ -80,7 +80,7 @@
       "body": "A wavefront is a locus of points oscillating in the same phase; rays are always perpendicular to wavefronts. Every point on a wavefront emits secondary wavelets whose forward envelope forms the new wavefront. When light enters a denser medium, its speed $v$ and wavelength $\\lambda$ decrease while frequency $\\nu$ remains unchanged.",
       "keyPoint": "Frequency NEVER changes during reflection or refraction — only speed and wavelength change.",
       "diagram": {
-        "src": "/diagrams/ray-wave-optics/wave-huygens.webp",
+        "src": "/diagrams/physics/ray-wave-optics/wave-huygens.webp",
         "alt": "Refraction of a plane wavefront using Huygens principle",
         "caption": "In a denser medium, λ and v shrink while frequency stays constant."
       }
@@ -90,7 +90,7 @@
       "body": "Coherent sources maintain a constant phase difference $\\phi = \\frac{2\\pi}{\\lambda}\\Delta x$. Resultant intensity is $I = I_1 + I_2 + 2\\sqrt{I_1 I_2}\\cos\\phi$; for equal sources, $I = 4I_0\\cos^2(\\phi/2)$. In YDSE, fringe width is $\\beta = \\frac{\\lambda D}{d}$ (in medium: $\\beta/n$). Placing a thin slab $(n, t)$ over one slit shifts the entire pattern by $\\frac{(n-1)tD}{d}$ toward that slit.",
       "keyPoint": "With white light in YDSE, the central fringe is always white and surrounded by coloured fringes.",
       "diagram": {
-        "src": "/diagrams/ray-wave-optics/wave-ydse.webp",
+        "src": "/diagrams/physics/ray-wave-optics/wave-ydse.webp",
         "alt": "Young's double slit experiment setup showing path difference and fringe spacing",
         "caption": "YDSE fringe width β = λD/d; bright at nλ, dark at (n + ½)λ."
       }
@@ -100,7 +100,7 @@
       "body": "For a single slit of width $a$, dark fringes (minima) occur at $a\\sin\\theta = n\\lambda$ ($n = 1, 2, 3, \\dots$), and faint secondary maxima lie near $(n + \\frac{1}{2})\\lambda$. The linear width of the central bright maximum is $W_0 = \\frac{2\\lambda D}{a}$, which is twice the width of any secondary maximum.",
       "keyPoint": "Do not confuse YDSE and diffraction: $n\\lambda$ gives MAXIMA in YDSE, but MINIMA in single-slit diffraction.",
       "diagram": {
-        "src": "/diagrams/ray-wave-optics/wave-diffraction.webp",
+        "src": "/diagrams/physics/ray-wave-optics/wave-diffraction.webp",
         "alt": "Intensity profile of single slit Fraunhofer diffraction pattern",
         "caption": "Central maximum width is 2λD/a — twice as wide as side maxima."
       }
@@ -110,7 +110,7 @@
       "body": "Only transverse waves can be polarised (proving light is transverse). When unpolarised light of intensity $I_0$ passes through an ideal polaroid, its intensity halves to $\\frac{I_0}{2}$. Passing plane-polarised light through an analyser at angle $\\theta$ to its pass axis follows Malus' law: $I = I_0 \\cos^2\\theta$.",
       "keyPoint": "Always apply $\\frac{I_0}{2}$ at the FIRST polaroid for unpolarised light before applying $\\cos^2\\theta$ at subsequent analysers.",
       "diagram": {
-        "src": "/diagrams/ray-wave-optics/wave-polaroid.webp",
+        "src": "/diagrams/physics/ray-wave-optics/wave-polaroid.webp",
         "alt": "Polariser and analyser sheets illustrating Malus law",
         "caption": "First polaroid halves unpolarised light; analyser multiplies by cos²θ."
       }
@@ -120,7 +120,7 @@
       "body": "When unpolarised light strikes a dielectric interface at Brewster's (polarising) angle $i_B$, the reflected light is completely plane-polarised perpendicular to the plane of incidence. Brewster's law states $\\tan i_B = n$ (for air to medium $n$). At this exact angle, the reflected and refracted rays are perpendicular ($i_B + r = 90^\\circ$).",
       "keyPoint": "At Brewster's angle, the angle between reflected and refracted rays is exactly $90^\\circ$.",
       "diagram": {
-        "src": "/diagrams/ray-wave-optics/wave-brewster.webp",
+        "src": "/diagrams/physics/ray-wave-optics/wave-brewster.webp",
         "alt": "Reflection and refraction at Brewster angle showing 90 degree separation",
         "caption": "At tan i_B = n, reflected and refracted rays meet at 90°."
       }
@@ -128,25 +128,94 @@
   ],
   "cheatSheet": {
     "formulas": [
-      { "label": "Mirror & Lens Formulas", "tex": "\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}\\; (\\text{mirror}),\\quad \\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}\\; (\\text{lens})", "note": "Different signs! m = −v/u vs v/u" },
-      { "label": "Lens Maker's Formula", "tex": "\\frac{1}{f} = (n - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)", "note": "Power P = 1/f (in m), unit D" },
-      { "label": "Lenses Separated by d", "tex": "P = P_1 + P_2 - dP_1P_2", "note": "Contact case: d = 0" },
-      { "label": "Critical Angle (TIR)", "tex": "\\sin C = \\frac{n_2}{n_1}", "note": "Denser (n₁) to rarer (n₂)" },
-      { "label": "Spherical Surface", "tex": "\\frac{n_2}{v} - \\frac{n_1}{u} = \\frac{n_2 - n_1}{R}", "note": "Incident light in medium n₁" },
-      { "label": "Prism Minimum Deviation", "tex": "n = \\frac{\\sin\\frac{A + \\delta_m}{2}}{\\sin\\frac{A}{2}},\\quad \\delta_{\\text{thin}} = (n - 1)A", "note": "A = r₁ + r₂, δ = i + e − A" },
-      { "label": "Microscope & Telescope", "tex": "M_{\\text{mic}} \\approx \\frac{L}{f_0}\\frac{D}{f_e},\\quad M_{\\text{tel}} = \\frac{f_0}{f_e}", "note": "D = 25 cm; L_tel = f₀ + fₑ" },
-      { "label": "Interference Intensity", "tex": "I = I_1 + I_2 + 2\\sqrt{I_1I_2}\\cos\\phi", "note": "Equal: I = 4I₀ cos²(φ/2)" },
-      { "label": "YDSE Fringe Width & Shift", "tex": "\\beta = \\frac{\\lambda D}{d},\\quad \\Delta y = \\frac{(n-1)tD}{d}", "note": "In medium n: β' = β/n" },
-      { "label": "Single Slit Central Max", "tex": "W_0 = \\frac{2\\lambda D}{a}", "note": "Minima at a sin θ = nλ" },
-      { "label": "Malus' & Brewster's Laws", "tex": "I = I_0\\cos^2\\theta,\\quad \\tan i_B = n", "note": "Unpolarised → I₀/2 first" }
+      {
+        "label": "Mirror & Lens Formulas",
+        "tex": "\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}\\; (\\text{mirror}),\\quad \\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}\\; (\\text{lens})",
+        "note": "Different signs! m = −v/u vs v/u"
+      },
+      {
+        "label": "Lens Maker's Formula",
+        "tex": "\\frac{1}{f} = (n - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)",
+        "note": "Power P = 1/f (in m), unit D"
+      },
+      {
+        "label": "Lenses Separated by d",
+        "tex": "P = P_1 + P_2 - dP_1P_2",
+        "note": "Contact case: d = 0"
+      },
+      {
+        "label": "Critical Angle (TIR)",
+        "tex": "\\sin C = \\frac{n_2}{n_1}",
+        "note": "Denser (n₁) to rarer (n₂)"
+      },
+      {
+        "label": "Spherical Surface",
+        "tex": "\\frac{n_2}{v} - \\frac{n_1}{u} = \\frac{n_2 - n_1}{R}",
+        "note": "Incident light in medium n₁"
+      },
+      {
+        "label": "Prism Minimum Deviation",
+        "tex": "n = \\frac{\\sin\\frac{A + \\delta_m}{2}}{\\sin\\frac{A}{2}},\\quad \\delta_{\\text{thin}} = (n - 1)A",
+        "note": "A = r₁ + r₂, δ = i + e − A"
+      },
+      {
+        "label": "Microscope & Telescope",
+        "tex": "M_{\\text{mic}} \\approx \\frac{L}{f_0}\\frac{D}{f_e},\\quad M_{\\text{tel}} = \\frac{f_0}{f_e}",
+        "note": "D = 25 cm; L_tel = f₀ + fₑ"
+      },
+      {
+        "label": "Interference Intensity",
+        "tex": "I = I_1 + I_2 + 2\\sqrt{I_1I_2}\\cos\\phi",
+        "note": "Equal: I = 4I₀ cos²(φ/2)"
+      },
+      {
+        "label": "YDSE Fringe Width & Shift",
+        "tex": "\\beta = \\frac{\\lambda D}{d},\\quad \\Delta y = \\frac{(n-1)tD}{d}",
+        "note": "In medium n: β' = β/n"
+      },
+      {
+        "label": "Single Slit Central Max",
+        "tex": "W_0 = \\frac{2\\lambda D}{a}",
+        "note": "Minima at a sin θ = nλ"
+      },
+      {
+        "label": "Malus' & Brewster's Laws",
+        "tex": "I = I_0\\cos^2\\theta,\\quad \\tan i_B = n",
+        "note": "Unpolarised → I₀/2 first"
+      }
     ],
     "quickTable": {
-      "headers": ["Phenomenon", "Bright / Max Condition", "Dark / Min Condition", "Key Feature"],
+      "headers": [
+        "Phenomenon",
+        "Bright / Max Condition",
+        "Dark / Min Condition",
+        "Key Feature"
+      ],
       "rows": [
-        ["YDSE Interference", "Δx = nλ", "Δx = (n + ½)λ", "Equal fringe width β = λD/d"],
-        ["Single Slit Diffraction", "Δx ≈ (n + ½)λ", "a sin θ = nλ", "Central max width = 2β"],
-        ["Mirror vs Lens", "Mirror: 1/v + 1/u = 1/f", "Lens: 1/v − 1/u = 1/f", "m_mirror = −v/u, m_lens = v/u"],
-        ["TIR vs Brewster", "TIR: sin C = n₂/n₁", "Brewster: tan i_B = n", "Brewster: r + i_B = 90°"]
+        [
+          "YDSE Interference",
+          "Δx = nλ",
+          "Δx = (n + ½)λ",
+          "Equal fringe width β = λD/d"
+        ],
+        [
+          "Single Slit Diffraction",
+          "Δx ≈ (n + ½)λ",
+          "a sin θ = nλ",
+          "Central max width = 2β"
+        ],
+        [
+          "Mirror vs Lens",
+          "Mirror: 1/v + 1/u = 1/f",
+          "Lens: 1/v − 1/u = 1/f",
+          "m_mirror = −v/u, m_lens = v/u"
+        ],
+        [
+          "TIR vs Brewster",
+          "TIR: sin C = n₂/n₁",
+          "Brewster: tan i_B = n",
+          "Brewster: r + i_B = 90°"
+        ]
       ]
     }
   },

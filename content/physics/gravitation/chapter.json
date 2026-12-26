@@ -10,7 +10,7 @@
       "body": "Newton's law gives $F = \\frac{Gm_1 m_2}{r^2}$ ($G = 6.67\\times 10^{-11}\\text{ N}\\cdot\\text{m}^2/\\text{kg}^2$), always attractive and medium-independent. **Kepler's laws**: (1) elliptical orbits with Sun at one focus; (2) equal areas swept in equal times ($dA/dt = L/2m$, angular momentum conserved, $v_p r_p = v_a r_a$); (3) $T^2 \\propto a^3$.",
       "keyPoint": "Always measure $r$ from the planet's CENTRE, not its surface.",
       "diagram": {
-        "src": "/diagrams/gravitation/grav-kepler.webp",
+        "src": "/diagrams/physics/gravitation/grav-kepler.webp",
         "alt": "Elliptical orbit showing Kepler's equal-area law and perihelion/aphelion",
         "caption": "Equal areas in equal times: fastest at perihelion, slowest at aphelion."
       }
@@ -20,7 +20,7 @@
       "body": "Surface gravity is $g = \\frac{GM}{R^2} = \\frac{4}{3}\\pi G\\rho R$. At height $h$: $g' = \\frac{g}{(1+h/R)^2}$ (for $h \\ll R$, $g(1 - 2h/R)$). At depth $d$: $g' = g(1 - d/R)$. With latitude $\\lambda$: $g' = g - R\\omega^2\\cos^2\\lambda$.",
       "keyPoint": "Gravity is ZERO at Earth's centre, yet gravitational potential is NON-zero and minimum there.",
       "diagram": {
-        "src": "/diagrams/gravitation/grav-g-graph.webp",
+        "src": "/diagrams/physics/gravitation/grav-g-graph.webp",
         "alt": "Graph of acceleration due to gravity g versus distance r from Earth's centre",
         "caption": "Linear increase inside (r < R); inverse-square decay outside (r > R)."
       }
@@ -30,7 +30,7 @@
       "body": "Potential $V = -\\frac{GM}{r}$; energy $U = -\\frac{GMm}{r}$. Raising mass $m$ to height $h$: $\\Delta U = \\frac{mgh}{1 + h/R}$. Escape speed $v_e = \\sqrt{2gR} \\approx 11.2\\text{ km/s}$ (independent of launch direction/mass). Orbital speed $v_o = \\sqrt{GM/r} = v_e/\\sqrt{2}$ (~$7.9\\text{ km/s}$ near surface, $T \\approx 84.6\\text{ min}$). Total satellite energy: $E = -K = U/2 = -\\frac{GMm}{2r}$. Geostationary satellite: $T = 24\\text{ h}$, equatorial, west to east, $h \\approx 36{,}000\\text{ km}$.",
       "keyPoint": "Moving a satellite to a higher orbit LOWERS its orbital speed while RAISING its total energy.",
       "diagram": {
-        "src": "/diagrams/gravitation/grav-orbit.webp",
+        "src": "/diagrams/physics/gravitation/grav-orbit.webp",
         "alt": "Circular satellite orbit around Earth at distance r = R + h",
         "caption": "v_e = √2 v_o; binding energy = GMm/(2r) = −E."
       }

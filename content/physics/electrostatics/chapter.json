@@ -10,7 +10,7 @@
       "body": "Like charges repel and unlike charges attract along the line joining them. Net force on any charge is the vector sum of individual forces (superposition). Charge is quantized ($q = \\pm ne$, $e = 1.6 \\times 10^{-19}\\text{ C}$), conserved, and relativistically invariant. Force formula: $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}$ (stationary point charges in vacuum). Mini example: if both charges double and distance halves, $F' = \\frac{4}{1/4}F = 16F$.",
       "keyPoint": "Trap: $F_{\\text{med}} = F_0 / K$ applies only when the dielectric completely fills the space between charges, not for a thin partial slab.",
       "diagram": {
-        "src": "/diagrams/electrostatics/es-field-lines.png",
+        "src": "/diagrams/physics/electrostatics/es-field-lines.png",
         "alt": "Electric field lines for positive charge, negative charge, and dipole",
         "caption": "Field lines start on +q, end on −q, and never cross."
       }
@@ -25,7 +25,7 @@
       "body": "Two equal and opposite charges $\\pm q$ separated by $2a$ have dipole moment $p = q(2a)$ directed from negative to positive charge (unit: C·m). For $r \\gg a$, $E_{\\text{axial}} = 2kp/r^3$ and $E_{\\text{eq}} = kp/r^3$ (antiparallel to $\\vec{p}$). Torque is $\\tau = pE\\sin\\theta$ and energy is $U = -pE\\cos\\theta$. Stable equilibrium occurs at $\\theta = 0^\\circ$ ($U = -pE$), unstable at $180^\\circ$ ($U = +pE$). Mini example: work done rotating from $0^\\circ$ to $180^\\circ$ is $W = 2pE$.",
       "keyPoint": "Trap: Dipole field decays as $1/r^3$ (not $1/r^2$), and $E_{\\text{axial}} = 2E_{\\text{eq}}$ at equal large distance.",
       "diagram": {
-        "src": "/diagrams/electrostatics/es-dipole.png",
+        "src": "/diagrams/physics/electrostatics/es-dipole.png",
         "alt": "Electric field direction at axial and equatorial points of a short dipole",
         "caption": "Axial E is along p; equatorial E is opposite to p."
       }
@@ -35,7 +35,7 @@
       "body": "Gauss's law states $\\Phi_E = \\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{enc}}/\\varepsilon_0$ (unit: N·m²/C or V·m). Net flux depends solely on enclosed charge, never on shape, size, or outside charges. Mini example: charge $q$ at the center of a cube sends $q/(6\\varepsilon_0)$ through each face; at a corner, total flux through the cube is $q/(8\\varepsilon_0)$ and $q/(24\\varepsilon_0)$ through each of the 3 non-adjacent faces.",
       "keyPoint": "Trap: Outside charges still affect $\\vec{E}$ at points on the Gaussian surface, even though their net flux contribution is zero.",
       "diagram": {
-        "src": "/diagrams/electrostatics/es-gauss-shell.png",
+        "src": "/diagrams/physics/electrostatics/es-gauss-shell.png",
         "alt": "Charged spherical shell with inner and outer Gaussian surfaces",
         "caption": "Inside a shell: E = 0, yet V = kQ/R stays constant."
       }
@@ -50,7 +50,7 @@
       "body": "Capacitance $C = Q/V$ (unit: Farad). Parallel-plate vacuum capacitor: $C_0 = \\varepsilon_0 A/d$. With a partial dielectric slab of thickness $t$ and constant $K$: $C = \\frac{\\varepsilon_0 A}{d - t + t/K}$. In series (same $Q$), $1/C_{\\text{eq}} = \\sum 1/C_i$; in parallel (same $V$), $C_{\\text{eq}} = \\sum C_i$. Mini example: two identical capacitors $C$ give $C/2$ in series and $2C$ in parallel ($C_p/C_s = 4$).",
       "keyPoint": "Trap: Capacitor series/parallel rules are the exact opposite of resistor rules.",
       "diagram": {
-        "src": "/diagrams/electrostatics/es-series-parallel.png",
+        "src": "/diagrams/physics/electrostatics/es-series-parallel.png",
         "alt": "Series and parallel capacitor combinations",
         "caption": "Series shares charge (Q); parallel shares voltage (V)."
       }
@@ -60,7 +60,7 @@
       "body": "Stored energy is $U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV$ (unit: J) and energy density is $u_E = \\frac{1}{2}\\varepsilon_0 E^2$ (J/m³). Energy lost when sharing charge between $(C_1, V_1)$ and $(C_2, V_2)$ is $\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2$. Mini example: filling an isolated capacitor with $K = 4$ keeps $Q$ fixed, dropping energy to $U_0/4$.",
       "keyPoint": "Trap: Always check if the battery stays connected ($V$ fixed -> $U = \\frac{1}{2}CV^2$) or is disconnected ($Q$ fixed -> $U = Q^2/2C$).",
       "diagram": {
-        "src": "/diagrams/electrostatics/es-capacitor.png",
+        "src": "/diagrams/physics/electrostatics/es-capacitor.png",
         "alt": "Parallel plate capacitor showing inner-surface charges and uniform field",
         "caption": "Opposite charges sit on the inner facing surfaces; E = σ/ε₀."
       }

@@ -10,7 +10,7 @@
       "body": "The Biot–Savart law gives $dB = \\frac{\\mu_0}{4\\pi}\\frac{I\\,dl\\sin\\theta}{r^2}$ with $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T}\\cdot\\text{m/A}$. Ampere's law states $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_{\\text{enc}}$. Key results: long straight wire $B = \\frac{\\mu_0 I}{2\\pi r}$; circular loop centre $B = \\frac{\\mu_0 NI}{2R}$; arc of angle $\\theta$ (rad) $B = \\frac{\\mu_0 I\\theta}{4\\pi R}$; long solenoid inside $B = \\mu_0 n I$ (half at an end); toroid $B = \\frac{\\mu_0 NI}{2\\pi r}$.",
       "keyPoint": "Remember $n$ in a solenoid is turns per metre ($N/L$), NOT total turns $N$.",
       "diagram": {
-        "src": "/diagrams/magnetic-effects-and-magnetism/mag-wire.webp",
+        "src": "/diagrams/physics/magnetic-effects-and-magnetism/mag-wire.webp",
         "alt": "Concentric circular magnetic field lines around a straight current-carrying wire",
         "caption": "Right-hand thumb rule: concentric field lines with B = μ₀I / (2πr)."
       }
@@ -20,7 +20,7 @@
       "body": "A charge $q$ moving with velocity $\\vec{v}$ experiences $\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$. Because the magnetic force is always perpendicular to $\\vec{v}$, it does **zero work** and never changes speed. If $\\vec{v}\\perp\\vec{B}$, the particle travels in a circle of radius $r = \\frac{mv}{qB} = \\frac{\\sqrt{2mK}}{qB}$ with period $T = \\frac{2\\pi m}{qB}$ (independent of speed). If $\\vec{v}$ makes angle $\\theta$, it follows a helix with pitch $v\\cos\\theta \\cdot T$. In crossed fields ($\\vec{E}\\perp\\vec{B}$), undeflected speed is $v = E/B$.",
       "keyPoint": "Reverse the force direction for a negative charge; cyclotron period $T$ does NOT depend on velocity or radius.",
       "diagram": {
-        "src": "/diagrams/magnetic-effects-and-magnetism/mag-circle.webp",
+        "src": "/diagrams/physics/magnetic-effects-and-magnetism/mag-circle.webp",
         "alt": "Circular trajectory of a charged particle moving perpendicular to a uniform magnetic field",
         "caption": "Magnetic force provides centripetal force: r = mv/(qB), T = 2πm/(qB)."
       }
@@ -35,7 +35,7 @@
       "body": "In a moving coil galvanometer, $NIAB = k\\phi$, giving current sensitivity $S_I = \\frac{NAB}{k}$ and voltage sensitivity $S_V = \\frac{NAB}{kG}$. Convert to an **ammeter** by placing a small shunt $S = \\frac{I_g G}{I - I_g}$ in parallel. Convert to a **voltmeter** by placing a large resistance $R = \\frac{V}{I_g} - G$ in series. Ideal ammeter has $0\\,\\Omega$; ideal voltmeter has $\\infty\\,\\Omega$.",
       "keyPoint": "Increasing $N$ boosts current sensitivity, but voltage sensitivity may stay unchanged if coil resistance $G$ rises proportionally.",
       "diagram": {
-        "src": "/diagrams/magnetic-effects-and-magnetism/mag-meters.webp",
+        "src": "/diagrams/physics/magnetic-effects-and-magnetism/mag-meters.webp",
         "alt": "Conversion of galvanometer into ammeter with parallel shunt and voltmeter with series resistance",
         "caption": "Ammeter: small shunt S in parallel. Voltmeter: large resistance R in series."
       }
@@ -45,7 +45,7 @@
       "body": "A bar magnet behaves like an equivalent solenoid, and magnetic field lines always form **closed continuous loops** (no magnetic monopoles). For a short dipole of moment $m$: axial field $B = \\frac{\\mu_0}{4\\pi}\\frac{2m}{r^3}$ (along $\\vec{m}$); equatorial field $B = \\frac{\\mu_0}{4\\pi}\\frac{m}{r^3}$ (opposite $\\vec{m}$). Gauss's law for magnetism states net magnetic flux through any closed surface is always zero.",
       "keyPoint": "Electric field lines do NOT form closed loops; magnetic field lines ALWAYS do.",
       "diagram": {
-        "src": "/diagrams/magnetic-effects-and-magnetism/mag-bar.webp",
+        "src": "/diagrams/physics/magnetic-effects-and-magnetism/mag-bar.webp",
         "alt": "Magnetic field lines of a bar magnet forming closed loops",
         "caption": "Outside N → S, inside S → N: magnetic field lines always form closed loops."
       }
@@ -58,22 +58,79 @@
   ],
   "cheatSheet": {
     "formulas": [
-      { "label": "Straight Wire & Loop", "tex": "B_{\\text{wire}} = \\frac{\\mu_0 I}{2\\pi r},\\quad B_{\\text{loop}} = \\frac{\\mu_0 NI}{2R}", "note": "Arc angle θ: μ₀Iθ / (4πR)" },
-      { "label": "Solenoid & Toroid", "tex": "B_{\\text{sol}} = \\mu_0 n I,\\quad B_{\\text{tor}} = \\frac{\\mu_0 NI}{2\\pi r}", "note": "Solenoid end: μ₀nI / 2" },
-      { "label": "Circular Path & Period", "tex": "r = \\frac{mv}{qB} = \\frac{\\sqrt{2mK}}{qB},\\quad T = \\frac{2\\pi m}{qB}", "note": "T independent of speed" },
-      { "label": "Velocity Selector", "tex": "v = \\frac{E}{B}", "note": "Crossed E and B fields" },
-      { "label": "Parallel Wires Force/Length", "tex": "\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}", "note": "Same direction attracts" },
-      { "label": "Loop Torque & Energy", "tex": "\\tau = mB\\sin\\theta,\\quad U = -mB\\cos\\theta", "note": "m = NIA; θ with normal" },
-      { "label": "Ammeter & Voltmeter", "tex": "S = \\frac{I_g G}{I - I_g},\\quad R = \\frac{V}{I_g} - G", "note": "S parallel; R series" },
-      { "label": "Susceptibility & Permeability", "tex": "\\mu_r = 1 + \\chi,\\quad B = \\mu_0(H + M)", "note": "Paramagnetic: χ ∝ 1/T" }
+      {
+        "label": "Straight Wire & Loop",
+        "tex": "B_{\\text{wire}} = \\frac{\\mu_0 I}{2\\pi r},\\quad B_{\\text{loop}} = \\frac{\\mu_0 NI}{2R}",
+        "note": "Arc angle θ: μ₀Iθ / (4πR)"
+      },
+      {
+        "label": "Solenoid & Toroid",
+        "tex": "B_{\\text{sol}} = \\mu_0 n I,\\quad B_{\\text{tor}} = \\frac{\\mu_0 NI}{2\\pi r}",
+        "note": "Solenoid end: μ₀nI / 2"
+      },
+      {
+        "label": "Circular Path & Period",
+        "tex": "r = \\frac{mv}{qB} = \\frac{\\sqrt{2mK}}{qB},\\quad T = \\frac{2\\pi m}{qB}",
+        "note": "T independent of speed"
+      },
+      {
+        "label": "Velocity Selector",
+        "tex": "v = \\frac{E}{B}",
+        "note": "Crossed E and B fields"
+      },
+      {
+        "label": "Parallel Wires Force/Length",
+        "tex": "\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}",
+        "note": "Same direction attracts"
+      },
+      {
+        "label": "Loop Torque & Energy",
+        "tex": "\\tau = mB\\sin\\theta,\\quad U = -mB\\cos\\theta",
+        "note": "m = NIA; θ with normal"
+      },
+      {
+        "label": "Ammeter & Voltmeter",
+        "tex": "S = \\frac{I_g G}{I - I_g},\\quad R = \\frac{V}{I_g} - G",
+        "note": "S parallel; R series"
+      },
+      {
+        "label": "Susceptibility & Permeability",
+        "tex": "\\mu_r = 1 + \\chi,\\quad B = \\mu_0(H + M)",
+        "note": "Paramagnetic: χ ∝ 1/T"
+      }
     ],
     "quickTable": {
-      "headers": ["Property", "Diamagnetic", "Paramagnetic", "Ferromagnetic"],
+      "headers": [
+        "Property",
+        "Diamagnetic",
+        "Paramagnetic",
+        "Ferromagnetic"
+      ],
       "rows": [
-        ["Susceptibility (χ)", "Small, negative", "Small, positive", "Large, positive"],
-        ["Non-uniform B", "To weaker region", "To stronger region", "Strongly to stronger"],
-        ["Temperature", "Nearly independent", "χ ∝ 1/T (Curie)", "Paramag. above T_C"],
-        ["Examples", "Cu, water, Bi", "Al, Na, O₂", "Fe, Co, Ni"]
+        [
+          "Susceptibility (χ)",
+          "Small, negative",
+          "Small, positive",
+          "Large, positive"
+        ],
+        [
+          "Non-uniform B",
+          "To weaker region",
+          "To stronger region",
+          "Strongly to stronger"
+        ],
+        [
+          "Temperature",
+          "Nearly independent",
+          "χ ∝ 1/T (Curie)",
+          "Paramag. above T_C"
+        ],
+        [
+          "Examples",
+          "Cu, water, Bi",
+          "Al, Na, O₂",
+          "Fe, Co, Ni"
+        ]
       ]
     }
   },

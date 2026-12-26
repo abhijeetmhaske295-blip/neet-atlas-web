@@ -10,7 +10,7 @@
       "body": "Within the proportional limit, Hooke's law gives $\\text{Stress} \\propto \\text{Strain}$. Young's modulus is $Y = \\frac{FL}{A\\Delta L}$. Ductile materials have a long plastic region between the yield point and fracture; brittle materials fracture shortly after the elastic limit. Energy density stored in a stretched wire is $u = \\frac{1}{2} \\times \\text{stress} \\times \\text{strain}$.",
       "keyPoint": "Slope of the linear elastic region on a stress–strain graph equals Young's modulus $Y$.",
       "diagram": {
-        "src": "/diagrams/properties-of-solids-and-liquids/psl-stress-strain.webp",
+        "src": "/diagrams/physics/properties-of-solids-and-liquids/psl-stress-strain.webp",
         "alt": "Stress-strain curve for a ductile metal wire marking proportional limit, elastic limit, UTS, and fracture",
         "caption": "Key landmarks on a ductile metal's stress–strain curve."
       }
@@ -20,7 +20,7 @@
       "body": "For an ideal (incompressible, non-viscous) streamline flow, volume flow rate is conserved: $A_1 v_1 = A_2 v_2$. Bernoulli's theorem expresses energy conservation per unit volume: $P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{const.}$ Narrower sections speed up the fluid and reduce static pressure.",
       "keyPoint": "Torricelli's speed of efflux from a small hole at depth $h$ is $v = \\sqrt{2gh}$.",
       "diagram": {
-        "src": "/diagrams/properties-of-solids-and-liquids/psl-bernoulli-pipe.webp",
+        "src": "/diagrams/physics/properties-of-solids-and-liquids/psl-bernoulli-pipe.webp",
         "alt": "Tapering pipe illustrating continuity equation and Bernoulli pressure drop",
         "caption": "Higher speed in a constriction means lower static pressure."
       }
@@ -30,7 +30,7 @@
       "body": "A small sphere of radius $r$ and density $\\rho$ falling through a viscous fluid (viscosity $\\eta$, density $\\sigma$) experiences viscous drag $F_v = 6\\pi\\eta r v$. When upward buoyancy plus drag balance weight, the sphere descends at constant terminal velocity $v_T = \\frac{2}{9}\\frac{r^2(\\rho - \\sigma)g}{\\eta}$.",
       "keyPoint": "Terminal velocity scales sharply with radius: $v_T \\propto r^2$.",
       "diagram": {
-        "src": "/diagrams/properties-of-solids-and-liquids/psl-terminal-velocity.webp",
+        "src": "/diagrams/physics/properties-of-solids-and-liquids/psl-terminal-velocity.webp",
         "alt": "Free-body diagram and velocity-time curve showing terminal velocity",
         "caption": "Net force becomes zero once drag + buoyancy balance weight."
       }

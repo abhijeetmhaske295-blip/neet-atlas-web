@@ -15,7 +15,7 @@
       "body": "At constant temperature and physical conditions, $V = IR$ with $R = \\rho L/A$ and resistivity $\\rho = \\frac{m}{ne^2\\tau}$. Resistivity depends only on material and temperature, not on shape. With temperature, $R_T = R_0(1 + \\alpha\\Delta T)$: metals have $\\alpha > 0$, while semiconductors have $\\alpha < 0$.",
       "keyPoint": "Stretching a wire to $n$ times its length (volume constant) shrinks $A$ to $A/n$, so resistance becomes $R' = n^2 R$.",
       "diagram": {
-        "src": "/diagrams/current-electricity/ce-vi-graph.webp",
+        "src": "/diagrams/physics/current-electricity/ce-vi-graph.webp",
         "alt": "V-I graphs comparing ohmic metal wire and non-ohmic diode",
         "caption": "Ohmic conductors give a straight line through the origin; diodes are non-ohmic."
       }
@@ -25,7 +25,7 @@
       "body": "A real cell has emf $E$ and internal resistance $r$. Connected to load $R$, current is $I = \\frac{E}{R+r}$. While discharging, terminal voltage is $V = E - Ir$; while charging, $V = E + Ir$. For $n$ identical cells in series, $I = \\frac{nE}{R+nr}$; for $m$ in parallel, $I = \\frac{E}{R+r/m}$. Maximum power transfers to the load when $R = r$, equal to $P_{\\max} = \\frac{E^2}{4r}$.",
       "keyPoint": "Terminal voltage equals emf ($V = E$) only when no current flows (open circuit).",
       "diagram": {
-        "src": "/diagrams/current-electricity/ce-cell.webp",
+        "src": "/diagrams/physics/current-electricity/ce-cell.webp",
         "alt": "Circuit showing a cell with emf E and internal resistance r connected to external resistor R",
         "caption": "Internal resistance r sits in series with emf E inside the cell."
       }
@@ -35,7 +35,7 @@
       "body": "The junction rule (KCL) states that total current entering a node equals total current leaving it — a consequence of charge conservation. The loop rule (KVL) states that the algebraic sum of potential changes around any closed loop is zero — a consequence of energy conservation. Sign rule: crossing a resistor along the current gives $-IR$; crossing a cell from $-$ to $+$ gives $+E$.",
       "keyPoint": "Always mark node potentials before deciding whether resistors are truly in series or parallel.",
       "diagram": {
-        "src": "/diagrams/current-electricity/ce-junction.webp",
+        "src": "/diagrams/physics/current-electricity/ce-junction.webp",
         "alt": "Junction rule diagram showing I1 + I2 = I3 + I4",
         "caption": "KCL: incoming currents equal outgoing currents (charge conservation)."
       }
@@ -45,7 +45,7 @@
       "body": "A four-resistor bridge with arms $P, Q, R, S$ is balanced when $\\frac{P}{Q} = \\frac{R}{S}$. At balance, the potential at the two middle nodes is equal, so zero current passes through the galvanometer and that middle branch can be removed to simplify the network to two parallel series pairs.",
       "keyPoint": "Even if the middle resistor is non-zero, ignore it completely once $P/Q = R/S$ holds.",
       "diagram": {
-        "src": "/diagrams/current-electricity/ce-wheatstone.webp",
+        "src": "/diagrams/physics/current-electricity/ce-wheatstone.webp",
         "alt": "Wheatstone bridge circuit with arms P, Q, R, S and central galvanometer G",
         "caption": "Balanced bridge: P/Q = R/S implies zero current through G."
       }
@@ -55,7 +55,7 @@
       "body": "The metre bridge is a practical Wheatstone bridge using a uniform $100\\text{ cm}$ resistance wire. If the balance point is at length $l\\text{ cm}$ from the left end, then $\\frac{R}{S} = \\frac{l}{100 - l}$. Choosing known resistance $S$ so the null point lands near $50\\text{ cm}$ minimizes percentage error from end resistances.",
       "keyPoint": "Swapping $R$ and $S$ shifts the balance point from $l$ to $(100 - l)$ cm.",
       "diagram": {
-        "src": "/diagrams/current-electricity/ce-metre-bridge.webp",
+        "src": "/diagrams/physics/current-electricity/ce-metre-bridge.webp",
         "alt": "Metre bridge schematic showing R, S, galvanometer, and 100 cm wire split into l and 100 - l",
         "caption": "Most accurate when balance point l lies near the centre (50 cm)."
       }

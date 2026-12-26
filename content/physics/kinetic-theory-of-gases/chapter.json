@@ -10,7 +10,7 @@
       "body": "Ideal gas law: $PV = nRT = Nk_B T$ (also $P = \\rho RT / M$), with $R = 8.314\\text{ J/(mol}\\cdot\\text{K)}$ and $k_B = 1.38\\times 10^{-23}\\text{ J/K}$. Kinetic pressure is $P = \\frac{1}{3}\\rho v_{\\text{rms}}^2 = \\frac{2}{3} E_{\\text{trans}}/V$. Average translational kinetic energy per molecule is $\\frac{3}{2}k_B T$ — it depends **only on absolute temperature $T$**.",
       "keyPoint": "Always convert °C to kelvin and molar mass $M$ to kg/mol before plugging in.",
       "diagram": {
-        "src": "/diagrams/kinetic-theory-of-gases/kt-gas-laws.webp",
+        "src": "/diagrams/physics/kinetic-theory-of-gases/kt-gas-laws.webp",
         "alt": "Ideal gas laws curves for Boyle and Charles laws",
         "caption": "Boyle: PV = const (fixed T). Charles: V ∝ T (fixed P)."
       }
@@ -20,7 +20,7 @@
       "body": "For molar mass $M$ (kg/mol) at kelvin temperature $T$: most probable $v_{mp} = \\sqrt{\\frac{2RT}{M}}$, average $v_{\\text{avg}} = \\sqrt{\\frac{8RT}{\\pi M}}$, and RMS $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$. Their ratio is $1.41 : 1.60 : 1.73$ ($v_{mp} < v_{\\text{avg}} < v_{\\text{rms}}$).",
       "keyPoint": "Equal temperature means equal average translational KE — NOT equal molecular speeds.",
       "diagram": {
-        "src": "/diagrams/kinetic-theory-of-gases/kt-maxwell.webp",
+        "src": "/diagrams/physics/kinetic-theory-of-gases/kt-maxwell.webp",
         "alt": "Maxwell-Boltzmann speed distribution showing v_mp, v_avg, and v_rms",
         "caption": "v_mp < v_avg < v_rms; curve flattens and shifts right as T rises."
       }
@@ -30,7 +30,7 @@
       "body": "By equipartition, each degree of freedom holds $\\frac{1}{2}k_B T$ per molecule: $U = \\frac{f}{2}nRT$, $C_V = \\frac{fR}{2}$, and $\\gamma = 1 + \\frac{2}{f}$. Monatomic: $f=3, \\gamma=5/3$; rigid diatomic: $f=5, \\gamma=7/5$; non-linear polyatomic: $f=6, \\gamma=4/3$. Mean free path: $\\lambda = \\frac{1}{\\sqrt{2}\\pi d^2 n} = \\frac{k_B T}{\\sqrt{2}\\pi d^2 P}$.",
       "keyPoint": "At constant volume, number density $n$ is fixed, so mean free path does NOT change with $T$.",
       "diagram": {
-        "src": "/diagrams/kinetic-theory-of-gases/kt-dof.webp",
+        "src": "/diagrams/physics/kinetic-theory-of-gases/kt-dof.webp",
         "alt": "Translational and rotational degrees of freedom for gas molecules",
         "caption": "Monatomic f=3, rigid diatomic f=5, non-linear polyatomic f=6."
       }

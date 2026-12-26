@@ -15,7 +15,7 @@
       "body": "Moment of inertia ($I = \\sum m_i r_i^2$) is the rotational analogue of mass and depends on axis location. By the Parallel Axis Theorem, $I = I_{\\text{cm}} + Md^2$. By the Perpendicular Axis Theorem (for planar laminas only), $I_z = I_x + I_y$.",
       "keyPoint": "Always remember: $I_{\\text{cm}}$ is the minimum moment of inertia among all parallel axes.",
       "diagram": {
-        "src": "/diagrams/rotational-motion/rm-parallel-axis.webp",
+        "src": "/diagrams/physics/rotational-motion/rm-parallel-axis.webp",
         "alt": "Schematic showing parallel axis theorem I = Icm + Md^2 on a rigid body",
         "caption": "Parallel axis theorem shifts inertia away from the CM axis."
       }
@@ -25,7 +25,7 @@
       "body": "Memorize the coefficient $k$ in $I = kMR^2$ (or $kML^2$ for rods): Ring $= 1$, Hollow sphere $= 2/3$, Disc/solid cylinder $= 1/2$, Solid sphere $= 2/5$. For a thin uniform rod about its perpendicular axis, $I = ML^2/12$ through the center and $ML^2/3$ through one end.",
       "keyPoint": "Mass placed farther from the axis produces a larger moment of inertia.",
       "diagram": {
-        "src": "/diagrams/rotational-motion/rm-moment-of-inertia.webp",
+        "src": "/diagrams/physics/rotational-motion/rm-moment-of-inertia.webp",
         "alt": "Horizontal bar chart comparing moment of inertia factors for standard rigid bodies",
         "caption": "Comparison of standard moment-of-inertia coefficients."
       }
@@ -35,7 +35,7 @@
       "body": "Angular momentum $\\vec{L} = \\vec{r} \\times \\vec{p} = I\\omega$ is conserved when net external torque is zero ($I_1\\omega_1 = I_2\\omega_2$). In pure rolling without slipping, $v_{\\text{cm}} = R\\omega$ and total kinetic energy is $K = \\frac{1}{2}mv^2\\left(1 + \\frac{I}{mR^2}\\right)$. On an incline, bodies with smaller $I/(mR^2)$ accelerate faster.",
       "keyPoint": "Race down an incline: Solid sphere wins > Disc > Hollow sphere > Ring.",
       "diagram": {
-        "src": "/diagrams/rotational-motion/rm-rolling-incline.webp",
+        "src": "/diagrams/physics/rotational-motion/rm-rolling-incline.webp",
         "alt": "Free-body diagram of a sphere rolling without slipping down an inclined plane",
         "caption": "Static friction acts up the incline to provide rolling torque."
       }

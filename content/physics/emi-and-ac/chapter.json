@@ -15,7 +15,7 @@
       "body": "A conducting rod of length $\\ell$ moving perpendicular to uniform field $B$ at speed $v$ develops $\\varepsilon = B\\ell v$. The force required to keep it moving at constant speed in a loop of resistance $R$ is $F = \\frac{B^2\\ell^2 v}{R}$. Rotating a rod of length $\\ell$ about one end at angular speed $\\omega$ gives $\\varepsilon = \\frac{1}{2}B\\omega\\ell^2$. Eddy currents induced in bulk metal are reduced by using laminated cores.",
       "keyPoint": "For a rod rotating about one end, average speed of the rod is $\\omega\\ell/2$, giving $\\frac{1}{2}B\\omega\\ell^2$.",
       "diagram": {
-        "src": "/diagrams/emi-and-ac/emi-rod.webp",
+        "src": "/diagrams/physics/emi-and-ac/emi-rod.webp",
         "alt": "Conducting rod sliding on rails in a uniform magnetic field",
         "caption": "Motional emf ε = Bℓv; power dissipated equals B²ℓ²v²/R."
       }
@@ -30,7 +30,7 @@
       "body": "For sinusoidal AC $i = I_0\\sin\\omega t$, RMS values are $I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}}$ and $V_{\\text{rms}} = \\frac{V_0}{\\sqrt{2}}$. Average over a full cycle is $0$; over a positive half-cycle it is $\\frac{2I_0}{\\pi}$. In a pure **R**, current is in phase; in a pure **L** ($X_L = \\omega L$), current lags $V$ by $90^\\circ$; in a pure **C** ($X_C = \\frac{1}{\\omega C}$), current leads $V$ by $90^\\circ$. Pure L and pure C consume zero average power.",
       "keyPoint": "Always convert angular frequency $\\omega$ to Hz via $f = \\omega/(2\\pi)$; a capacitor blocks DC.",
       "diagram": {
-        "src": "/diagrams/emi-and-ac/emi-phase.webp",
+        "src": "/diagrams/physics/emi-and-ac/emi-phase.webp",
         "alt": "Phasor diagram showing phase relations for R, L, and C in AC circuits",
         "caption": "R: in phase; L: current lags V by 90°; C: current leads V by 90°."
       }
@@ -40,7 +40,7 @@
       "body": "Impedance is $Z = \\sqrt{R^2 + (X_L - X_C)^2}$, phase angle obeys $\\tan\\phi = \\frac{X_L - X_C}{R}$, and source voltage satisfies $V = \\sqrt{V_R^2 + (V_L - V_C)^2}$. Average power is $P = V_{\\text{rms}}I_{\\text{rms}}\\cos\\phi$ where power factor $\\cos\\phi = R/Z$. At **resonance**, $X_L = X_C$, $\\omega_0 = \\frac{1}{\\sqrt{LC}}$, $Z = R$ (minimum), current peaks, and $\\cos\\phi = 1$. Quality factor is $Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$.",
       "keyPoint": "Never add $V_R + V_L + V_C$ directly — combine them as phasors using $\\sqrt{V_R^2 + (V_L - V_C)^2}$.",
       "diagram": {
-        "src": "/diagrams/emi-and-ac/emi-resonance.webp",
+        "src": "/diagrams/physics/emi-and-ac/emi-resonance.webp",
         "alt": "Current versus frequency resonance curve for a series LCR circuit",
         "caption": "At ω₀ = 1/√(LC): X_L = X_C, Z is minimum (= R), current peaks."
       }
@@ -50,7 +50,7 @@
       "body": "An AC generator outputs $\\varepsilon = NBA\\omega\\sin\\omega t$. A transformer operates strictly on **changing AC** and obeys $\\frac{V_s}{V_p} = \\frac{N_s}{N_p}$ (for an ideal transformer, $V_p I_p = V_s I_s$). Core losses come from copper heating, eddy currents (reduced by lamination), hysteresis (soft iron core), and flux leakage.",
       "keyPoint": "A transformer NEVER changes the AC frequency and NEVER works with steady DC.",
       "diagram": {
-        "src": "/diagrams/emi-and-ac/emi-transformer.webp",
+        "src": "/diagrams/physics/emi-and-ac/emi-transformer.webp",
         "alt": "Step-up and step-down transformer schematic showing primary and secondary coils",
         "caption": "Ideal transformer: V_s/V_p = N_s/N_p = I_p/I_s; frequency is unchanged."
       }
@@ -58,23 +58,84 @@
   ],
   "cheatSheet": {
     "formulas": [
-      { "label": "Faraday & Induced Charge", "tex": "\\varepsilon = -N\\frac{d\\phi}{dt},\\quad q = \\frac{N\\Delta\\phi}{R}", "note": "q is independent of time taken" },
-      { "label": "Motional EMF", "tex": "\\varepsilon = B\\ell v,\\quad \\varepsilon_{\\text{rot}} = \\frac{1}{2}B\\omega\\ell^2", "note": "Drag force: B²ℓ²v / R" },
-      { "label": "Inductor EMF & Energy", "tex": "\\varepsilon = -L\\frac{dI}{dt},\\quad U = \\frac{1}{2}LI^2", "note": "Solenoid: L = μ₀N²A/ℓ" },
-      { "label": "Mutual Inductance", "tex": "M = k\\sqrt{L_1 L_2}", "note": "Ideal coupling: k = 1" },
-      { "label": "AC RMS & Half-Cycle Avg", "tex": "I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}},\\quad I_{\\text{avg}} = \\frac{2I_0}{\\pi}", "note": "Full-cycle avg = 0" },
-      { "label": "Reactances", "tex": "X_L = \\omega L,\\quad X_C = \\frac{1}{\\omega C}", "note": "ω = 2πf" },
-      { "label": "LCR Impedance & Power", "tex": "Z = \\sqrt{R^2 + (X_L - X_C)^2},\\quad P = V_{\\text{rms}}I_{\\text{rms}}\\frac{R}{Z}", "note": "cos φ = R/Z" },
-      { "label": "Resonance & Q-Factor", "tex": "\\omega_0 = \\frac{1}{\\sqrt{LC}},\\quad Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}}", "note": "Z_min = R, cos φ = 1" },
-      { "label": "Ideal Transformer", "tex": "\\frac{V_s}{V_p} = \\frac{N_s}{N_p} = \\frac{I_p}{I_s}", "note": "AC only; f unchanged" }
+      {
+        "label": "Faraday & Induced Charge",
+        "tex": "\\varepsilon = -N\\frac{d\\phi}{dt},\\quad q = \\frac{N\\Delta\\phi}{R}",
+        "note": "q is independent of time taken"
+      },
+      {
+        "label": "Motional EMF",
+        "tex": "\\varepsilon = B\\ell v,\\quad \\varepsilon_{\\text{rot}} = \\frac{1}{2}B\\omega\\ell^2",
+        "note": "Drag force: B²ℓ²v / R"
+      },
+      {
+        "label": "Inductor EMF & Energy",
+        "tex": "\\varepsilon = -L\\frac{dI}{dt},\\quad U = \\frac{1}{2}LI^2",
+        "note": "Solenoid: L = μ₀N²A/ℓ"
+      },
+      {
+        "label": "Mutual Inductance",
+        "tex": "M = k\\sqrt{L_1 L_2}",
+        "note": "Ideal coupling: k = 1"
+      },
+      {
+        "label": "AC RMS & Half-Cycle Avg",
+        "tex": "I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}},\\quad I_{\\text{avg}} = \\frac{2I_0}{\\pi}",
+        "note": "Full-cycle avg = 0"
+      },
+      {
+        "label": "Reactances",
+        "tex": "X_L = \\omega L,\\quad X_C = \\frac{1}{\\omega C}",
+        "note": "ω = 2πf"
+      },
+      {
+        "label": "LCR Impedance & Power",
+        "tex": "Z = \\sqrt{R^2 + (X_L - X_C)^2},\\quad P = V_{\\text{rms}}I_{\\text{rms}}\\frac{R}{Z}",
+        "note": "cos φ = R/Z"
+      },
+      {
+        "label": "Resonance & Q-Factor",
+        "tex": "\\omega_0 = \\frac{1}{\\sqrt{LC}},\\quad Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}}",
+        "note": "Z_min = R, cos φ = 1"
+      },
+      {
+        "label": "Ideal Transformer",
+        "tex": "\\frac{V_s}{V_p} = \\frac{N_s}{N_p} = \\frac{I_p}{I_s}",
+        "note": "AC only; f unchanged"
+      }
     ],
     "quickTable": {
-      "headers": ["Element", "Opposition", "Current vs Voltage", "Avg Power"],
+      "headers": [
+        "Element",
+        "Opposition",
+        "Current vs Voltage",
+        "Avg Power"
+      ],
       "rows": [
-        ["Pure R", "R", "In phase (φ = 0°)", "V_rms I_rms"],
-        ["Pure L", "X_L = ωL", "Lags V by 90°", "0 (wattless)"],
-        ["Pure C", "X_C = 1/(ωC)", "Leads V by 90°", "0 (wattless)"],
-        ["LCR at Resonance", "Z = R (min)", "In phase (φ = 0°)", "V_rms² / R"]
+        [
+          "Pure R",
+          "R",
+          "In phase (φ = 0°)",
+          "V_rms I_rms"
+        ],
+        [
+          "Pure L",
+          "X_L = ωL",
+          "Lags V by 90°",
+          "0 (wattless)"
+        ],
+        [
+          "Pure C",
+          "X_C = 1/(ωC)",
+          "Leads V by 90°",
+          "0 (wattless)"
+        ],
+        [
+          "LCR at Resonance",
+          "Z = R (min)",
+          "In phase (φ = 0°)",
+          "V_rms² / R"
+        ]
       ]
     }
   },

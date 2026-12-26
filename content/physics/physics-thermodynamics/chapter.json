@@ -15,7 +15,7 @@
       "body": "Compare the four standard paths from the same initial state: Isobaric ($P = \\text{const.}$, horizontal), Isochoric ($V = \\text{const.}$, vertical, $W = 0$), Isothermal ($PV = \\text{const.}$, $\\Delta U = 0$), and Adiabatic ($PV^\\gamma = \\text{const.}$, $\\Delta Q = 0$). The adiabatic curve is always steeper by a factor of $\\gamma$.",
       "keyPoint": "Slope ratio: $(\\text{slope})_{\\text{adiabatic}} = \\gamma \\times (\\text{slope})_{\\text{isothermal}}$.",
       "diagram": {
-        "src": "/diagrams/physics-thermodynamics/pt-pv-processes.webp",
+        "src": "/diagrams/physics/physics-thermodynamics/pt-pv-processes.webp",
         "alt": "P-V diagram comparing isobaric, isothermal, adiabatic, and isochoric curves",
         "caption": "Adiabatic expansion drops pressure faster than isothermal expansion."
       }
@@ -25,7 +25,7 @@
       "body": "A Carnot engine operates reversibly between two temperatures $T_H$ (source) and $T_C$ (sink) using two isothermal and two adiabatic legs. Its efficiency $\\eta = 1 - T_C/T_H$ sets the absolute upper bound for any heat engine working between those temperatures. Always convert temperatures to **Kelvin**.",
       "keyPoint": "Net work done in one cycle equals the area enclosed inside the P–V loop.",
       "diagram": {
-        "src": "/diagrams/physics-thermodynamics/pt-carnot-cycle.webp",
+        "src": "/diagrams/physics/physics-thermodynamics/pt-carnot-cycle.webp",
         "alt": "Carnot cycle P-V diagram showing two isotherms, two adiabats, and shaded net work",
         "caption": "Reversible Carnot cycle enclosed area equals net work W."
       }
@@ -35,7 +35,7 @@
       "body": "The Second Law forbids converting $100\\%$ of absorbed heat into work continuously. For a heat engine, $\\eta = W/Q_H = 1 - Q_C/Q_H$. A refrigerator runs the cycle in reverse, removing $Q_C$ from the cold space using work $W$: coefficient of performance $\\beta = Q_C/W = Q_C/(Q_H - Q_C) = T_C/(T_H - T_C)$ for a Carnot refrigerator.",
       "keyPoint": "Quick relation between $\\eta$ and $\\beta$: $\\beta = \\frac{1 - \\eta}{\\eta}$.",
       "diagram": {
-        "src": "/diagrams/physics-thermodynamics/pt-heat-engine.webp",
+        "src": "/diagrams/physics/physics-thermodynamics/pt-heat-engine.webp",
         "alt": "Energy flow schematic of a heat engine between hot and cold reservoirs",
         "caption": "Heat engine absorbs Q_H, outputs W = Q_H − Q_C, rejects Q_C."
       }

@@ -15,7 +15,7 @@
       "body": "Draw only the forces acting ON the chosen body and solve $\\Sigma F = ma$ per axis. Atwood machine: $a = \\frac{(m_1 - m_2)g}{m_1 + m_2}$, $T = \\frac{2m_1 m_2 g}{m_1 + m_2}$. Smooth incline: $a = g\\sin\\theta$. Rough incline sliding down: $a = g(\\sin\\theta - \\mu_k\\cos\\theta)$. Lift accelerating up: $N = m(g+a)$; down: $N = m(g-a)$.",
       "keyPoint": "A lift moving at constant velocity has $a = 0$, so the scale reads exactly $mg$.",
       "diagram": {
-        "src": "/diagrams/laws-of-motion/lom-atwood.webp",
+        "src": "/diagrams/physics/laws-of-motion/lom-atwood.webp",
         "alt": "Atwood pulley machine with two hanging masses m1 and m2",
         "caption": "Atwood: a = (m₁ − m₂)g/(m₁ + m₂), T = 2m₁m₂g/(m₁ + m₂)."
       }
@@ -25,7 +25,7 @@
       "body": "Static friction adjusts to oppose impending motion: $0 \\le f_s \\le \\mu_s N$ (it is NOT always $\\mu_s N$!). Once sliding starts, kinetic friction is constant: $f_k = \\mu_k N$. Usually $\\mu_s > \\mu_k > \\mu_r$. Angle of repose satisfies $\\tan\\theta = \\mu_s$.",
       "keyPoint": "If applied force is less than $\\mu_s N$, static friction equals the applied force — the block stays put.",
       "diagram": {
-        "src": "/diagrams/laws-of-motion/lom-friction.webp",
+        "src": "/diagrams/physics/laws-of-motion/lom-friction.webp",
         "alt": "Friction force plotted against applied force showing static and kinetic regions",
         "caption": "Static friction rises linearly to μ_s N, then drops slightly to kinetic μ_k N."
       }
@@ -35,7 +35,7 @@
       "body": "Resolve weight into $mg\\sin\\theta$ parallel and $mg\\cos\\theta$ perpendicular to the slope. Going down a rough plane: $a = g(\\sin\\theta - \\mu_k\\cos\\theta)$; sliding up (retardation): $a = g(\\sin\\theta + \\mu_k\\cos\\theta)$.",
       "keyPoint": "Normal force on an incline is $mg\\cos\\theta$, NOT $mg$.",
       "diagram": {
-        "src": "/diagrams/laws-of-motion/lom-incline.webp",
+        "src": "/diagrams/physics/laws-of-motion/lom-incline.webp",
         "alt": "Block on a rough inclined plane with resolved weight components and friction",
         "caption": "Always resolve mg along (sin θ) and perpendicular to (cos θ) the incline."
       }
@@ -45,7 +45,7 @@
       "body": "Inside an elevator accelerating upward at $a$, normal reaction is $N = m(g+a)$; accelerating downward, $N = m(g-a)$. In free fall ($a = g$), $N = 0$ (weightlessness).",
       "keyPoint": "Direction of acceleration matters — NOT direction of velocity.",
       "diagram": {
-        "src": "/diagrams/laws-of-motion/lom-lift.webp",
+        "src": "/diagrams/physics/laws-of-motion/lom-lift.webp",
         "alt": "Person standing on a weighing scale inside an accelerating elevator",
         "caption": "Scale reads N = m(g + a) accelerating up; m(g − a) accelerating down."
       }
@@ -55,7 +55,7 @@
       "body": "Centripetal force $\\frac{mv^2}{r}$ is the NET inward force, not a separate force. Level curve: $v_{\\max} = \\sqrt{\\mu_s rg}$. Smooth banked road: $v = \\sqrt{rg\\tan\\theta}$. Vertical circle (string): minimum speed at top is $\\sqrt{gr}$ and at bottom is $\\sqrt{5gr}$.",
       "keyPoint": "Banking lets a vehicle turn safely even without friction at $v = \\sqrt{rg\\tan\\theta}$.",
       "diagram": {
-        "src": "/diagrams/laws-of-motion/lom-banking.webp",
+        "src": "/diagrams/physics/laws-of-motion/lom-banking.webp",
         "alt": "Car on a banked curved road with normal reaction components",
         "caption": "Smooth banked road: tan θ = v² / (rg)."
       }

@@ -15,7 +15,7 @@
       "body": "Observed by Hertz and studied by Hallwachs and Lenard, the photoelectric effect ejects electrons from a photosensitive cathode when illuminated above $\\nu_0$. Photoelectric emission is virtually instantaneous ($< 10^{-9}\\text{ s}$), proving the particle nature of light.",
       "keyPoint": "Wave theory failed to explain both the existence of $\\nu_0$ and instantaneous emission at low intensity.",
       "diagram": {
-        "src": "/diagrams/dual-nature-of-matter/dn-setup.webp",
+        "src": "/diagrams/physics/dual-nature-of-matter/dn-setup.webp",
         "alt": "Experimental setup for studying the photoelectric effect",
         "caption": "Evacuated quartz tube with emitter plate, collector, and reversing voltage source."
       }
@@ -25,7 +25,7 @@
       "body": "At a fixed frequency above $\\nu_0$, saturation photocurrent is directly proportional to incident intensity (more photons per second eject more electrons per second). Stopping potential $V_0$ is the negative anode potential that just halts the fastest photoelectrons ($K_{\\max} = eV_0$) and is independent of intensity.",
       "keyPoint": "Intensity changes saturation current — it does NOT change stopping potential $V_0$ or $K_{\\max}$.",
       "diagram": {
-        "src": "/diagrams/dual-nature-of-matter/dn-iv.webp",
+        "src": "/diagrams/physics/dual-nature-of-matter/dn-iv.webp",
         "alt": "Photoelectric current vs collector plate potential for different intensities",
         "caption": "Higher intensity raises saturation current while keeping stopping potential V₀ unchanged."
       }
@@ -35,7 +35,7 @@
       "body": "Einstein showed that one photon transfers its entire energy $h\\nu$ to a single electron: $K_{\\max} = h\\nu - \\phi_0 = eV_0$, where $\\phi_0 = h\\nu_0 = \\frac{hc}{\\lambda_0}$. Plotting stopping potential $V_0$ against frequency $\\nu$ yields a straight line with slope $\\frac{h}{e}$ (identical for all metals), x-intercept $\\nu_0$, and y-intercept $-\\frac{\\phi_0}{e}$.",
       "keyPoint": "Doubling the frequency (above $\\nu_0$) MORE than doubles $K_{\\max}$ because $\\phi_0$ stays fixed.",
       "diagram": {
-        "src": "/diagrams/dual-nature-of-matter/dn-v0.webp",
+        "src": "/diagrams/physics/dual-nature-of-matter/dn-v0.webp",
         "alt": "Stopping potential V0 plotted against incident frequency for metals",
         "caption": "Slope h/e is universal; x-intercept equals the metal's threshold frequency ν₀."
       }
@@ -50,7 +50,7 @@
       "body": "Every moving particle of momentum $p$ has an associated de Broglie wavelength $\\lambda = \\frac{h}{p} = \\frac{h}{mv} = \\frac{h}{\\sqrt{2mK}}$. For a charged particle $(m, q)$ accelerated through potential $V$, $\\lambda = \\frac{h}{\\sqrt{2mqV}}$. For an electron, this simplifies to $\\lambda \\approx \\frac{1.227}{\\sqrt{V}}\\text{ nm}$. For a gas molecule at temperature $T$, $\\lambda = \\frac{h}{\\sqrt{3mk_B T}}$.",
       "keyPoint": "Matter waves are NOT electromagnetic waves. Same momentum means same $\\lambda$; same kinetic energy means the lighter particle has the longer $\\lambda$.",
       "diagram": {
-        "src": "/diagrams/dual-nature-of-matter/dn-debroglie.webp",
+        "src": "/diagrams/physics/dual-nature-of-matter/dn-debroglie.webp",
         "alt": "Electron de Broglie wavelength plotted against accelerating voltage V",
         "caption": "For electrons: λ ≈ 1.227 / √V nm (e.g., 0.123 nm at 100 V)."
       }
@@ -58,22 +58,79 @@
   ],
   "cheatSheet": {
     "formulas": [
-      { "label": "Photon Energy Shortcut", "tex": "E = h\\nu = \\frac{hc}{\\lambda},\\quad E(\\text{eV}) \\approx \\frac{1240}{\\lambda(\\text{nm})}", "note": "hc ≈ 1240 eV·nm" },
-      { "label": "Photon Momentum", "tex": "p = \\frac{E}{c} = \\frac{h}{\\lambda}", "note": "Rest mass = 0, charge = 0" },
-      { "label": "Einstein's Equation", "tex": "K_{\\max} = h\\nu - \\phi_0 = eV_0", "note": "φ₀ = hν₀ = hc/λ₀" },
-      { "label": "V₀–ν Graph Parameters", "tex": "\\text{slope} = \\frac{h}{e},\\quad y\\text{-int} = -\\frac{\\phi_0}{e}", "note": "Slope same for every metal" },
-      { "label": "Photon Emission Rate", "tex": "n = \\frac{P\\lambda}{hc}", "note": "Photons per second" },
-      { "label": "de Broglie Wavelength", "tex": "\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2mK}} = \\frac{h}{\\sqrt{2mqV}}", "note": "General moving particle" },
-      { "label": "Electron Shortcut", "tex": "\\lambda_e \\approx \\frac{1.227}{\\sqrt{V}}\\text{ nm}", "note": "At V = 100 V → 0.123 nm" },
-      { "label": "Thermal Gas Molecule", "tex": "\\lambda = \\frac{h}{\\sqrt{3mk_B T}}", "note": "T in kelvin" }
+      {
+        "label": "Photon Energy Shortcut",
+        "tex": "E = h\\nu = \\frac{hc}{\\lambda},\\quad E(\\text{eV}) \\approx \\frac{1240}{\\lambda(\\text{nm})}",
+        "note": "hc ≈ 1240 eV·nm"
+      },
+      {
+        "label": "Photon Momentum",
+        "tex": "p = \\frac{E}{c} = \\frac{h}{\\lambda}",
+        "note": "Rest mass = 0, charge = 0"
+      },
+      {
+        "label": "Einstein's Equation",
+        "tex": "K_{\\max} = h\\nu - \\phi_0 = eV_0",
+        "note": "φ₀ = hν₀ = hc/λ₀"
+      },
+      {
+        "label": "V₀–ν Graph Parameters",
+        "tex": "\\text{slope} = \\frac{h}{e},\\quad y\\text{-int} = -\\frac{\\phi_0}{e}",
+        "note": "Slope same for every metal"
+      },
+      {
+        "label": "Photon Emission Rate",
+        "tex": "n = \\frac{P\\lambda}{hc}",
+        "note": "Photons per second"
+      },
+      {
+        "label": "de Broglie Wavelength",
+        "tex": "\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2mK}} = \\frac{h}{\\sqrt{2mqV}}",
+        "note": "General moving particle"
+      },
+      {
+        "label": "Electron Shortcut",
+        "tex": "\\lambda_e \\approx \\frac{1.227}{\\sqrt{V}}\\text{ nm}",
+        "note": "At V = 100 V → 0.123 nm"
+      },
+      {
+        "label": "Thermal Gas Molecule",
+        "tex": "\\lambda = \\frac{h}{\\sqrt{3mk_B T}}",
+        "note": "T in kelvin"
+      }
     ],
     "quickTable": {
-      "headers": ["Change Made", "Saturation Current", "Stopping Potential (V₀)", "K_max"],
+      "headers": [
+        "Change Made",
+        "Saturation Current",
+        "Stopping Potential (V₀)",
+        "K_max"
+      ],
       "rows": [
-        ["Intensity ↑ (ν fixed)", "Increases (∝ I)", "No change", "No change"],
-        ["Frequency ↑ (I fixed)", "Same / slight drop", "Increases linearly", "Increases linearly"],
-        ["Distance from source doubles", "Becomes 1/4", "No change", "No change"],
-        ["Different metal (lower φ₀)", "Depends on yield", "Increases", "Increases"]
+        [
+          "Intensity ↑ (ν fixed)",
+          "Increases (∝ I)",
+          "No change",
+          "No change"
+        ],
+        [
+          "Frequency ↑ (I fixed)",
+          "Same / slight drop",
+          "Increases linearly",
+          "Increases linearly"
+        ],
+        [
+          "Distance from source doubles",
+          "Becomes 1/4",
+          "No change",
+          "No change"
+        ],
+        [
+          "Different metal (lower φ₀)",
+          "Depends on yield",
+          "Increases",
+          "Increases"
+        ]
       ]
     }
   },

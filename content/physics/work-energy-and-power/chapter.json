@@ -10,7 +10,7 @@
       "body": "A constant force does work $W = \\vec{F}\\cdot\\vec{s} = Fs\\cos\\theta$. For a variable force $F(x)$, work equals the definite integral (signed area under the $F$–$x$ curve). Work is positive when force aids displacement, zero when perpendicular (like centripetal force), and negative when opposing it (like kinetic friction).",
       "keyPoint": "Area above the $x$-axis is positive work; area below is negative work.",
       "diagram": {
-        "src": "/diagrams/work-energy-and-power/wep-work-force-angle.webp",
+        "src": "/diagrams/physics/work-energy-and-power/wep-work-force-angle.webp",
         "alt": "Force versus displacement graph showing positive and negative shaded areas",
         "caption": "Signed area under the F–x graph gives net work."
       }
@@ -25,7 +25,7 @@
       "body": "For a mass attached to a light string of radius $R$ to just complete a full vertical circle, tension at the top vanishes ($T_C = 0$). Conservation of energy gives critical speeds $\\sqrt{gR}$ at top, $\\sqrt{3gR}$ at mid-level, and $\\sqrt{5gR}$ at the bottom. Tension difference between bottom and top is always $6mg$.",
       "keyPoint": "For a rigid massless rod instead of a string, minimum bottom speed drops to $\\sqrt{4gR}$.",
       "diagram": {
-        "src": "/diagrams/work-energy-and-power/wep-vertical-circle.webp",
+        "src": "/diagrams/physics/work-energy-and-power/wep-vertical-circle.webp",
         "alt": "Vertical circle showing critical speeds and string tensions at bottom, mid, and top points",
         "caption": "Critical speeds and tensions for a string of radius R."
       }
@@ -35,7 +35,7 @@
       "body": "Linear momentum is conserved in every collision (no external impulse). The coefficient of restitution is $e = \\frac{v_2 - v_1}{u_1 - u_2}$. For elastic collisions ($e = 1$), kinetic energy is also conserved, and two equal masses simply swap velocities. For perfectly inelastic collisions ($e = 0$), bodies stick together with maximum kinetic energy loss.",
       "keyPoint": "Fractional KE lost in a head-on perfectly inelastic hit on a stationary target $m_2$: $\\frac{m_2}{m_1 + m_2}$.",
       "diagram": {
-        "src": "/diagrams/work-energy-and-power/wep-elastic-collision.webp",
+        "src": "/diagrams/physics/work-energy-and-power/wep-elastic-collision.webp",
         "alt": "Before and after schematic of a 1D head-on elastic collision",
         "caption": "Momentum is always conserved; KE only when e = 1."
       }

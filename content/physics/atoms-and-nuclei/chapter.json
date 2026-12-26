@@ -10,7 +10,7 @@
       "body": "Most $\\alpha$-particles pass straight through gold foil, showing that an atom is mostly empty space with a tiny, dense, positively charged nucleus. For head-on scattering, all kinetic energy $K$ converts into electrostatic potential energy at distance of closest approach $r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K}$. A smaller impact parameter produces a larger scattering angle.",
       "keyPoint": "Rutherford's model could NOT explain atomic stability (spiralling electron) or discrete line spectra.",
       "diagram": {
-        "src": "/diagrams/atoms-and-nuclei/an-rutherford.webp",
+        "src": "/diagrams/physics/atoms-and-nuclei/an-rutherford.webp",
         "alt": "Rutherford alpha particle scattering trajectories around a nucleus",
         "caption": "Smaller impact parameter gives larger deflection; head-on rebounds at 180°."
       }
@@ -25,7 +25,7 @@
       "body": "Transitions from $n_2$ to $n_1$ emit photons obeying $\\frac{1}{\\lambda} = RZ^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$, where $R = 1.097 \\times 10^7\\text{ m}^{-1}$. Lyman ($n_1 = 1$) lies in UV, Balmer ($n_1 = 2$) in visible/near-UV, and Paschen/Brackett/Pfund ($n_1 = 3, 4, 5$) in IR. From level $n$ in a large sample, total distinct emission lines equal $\\frac{n(n-1)}{2}$.",
       "keyPoint": "Shortest wavelength of any series comes from $n_2 = \\infty$; longest wavelength comes from $n_2 = n_1 + 1$.",
       "diagram": {
-        "src": "/diagrams/atoms-and-nuclei/an-levels.webp",
+        "src": "/diagrams/physics/atoms-and-nuclei/an-levels.webp",
         "alt": "Hydrogen atom energy level diagram showing Lyman, Balmer, and Paschen series",
         "caption": "Lyman (UV, n₁=1), Balmer (visible, n₁=2), Paschen (IR, n₁=3)."
       }
@@ -40,7 +40,7 @@
       "body": "Mass defect $\\Delta m = [Zm_p + (A-Z)m_n] - M$ corresponds to binding energy $BE = \\Delta m c^2$, where $1\\text{ u} = 931.5\\text{ MeV}/c^2$. Stability peaks near iron ($A \\approx 56$, $\\approx 8.8\\text{ MeV/nucleon}$). Both fission (splitting heavy nuclei like $^{235}\\text{U}$, $\\sim 200\\text{ MeV}$ per fission) and fusion (combining light nuclei at very high temperatures) release energy because products have higher binding energy per nucleon.",
       "keyPoint": "Always judge nuclear stability by binding energy PER NUCLEON ($BE/A$), never total binding energy.",
       "diagram": {
-        "src": "/diagrams/atoms-and-nuclei/an-binding.webp",
+        "src": "/diagrams/physics/atoms-and-nuclei/an-binding.webp",
         "alt": "Binding energy per nucleon curve versus mass number A peaking near iron",
         "caption": "Stability peaks near Fe-56 (~8.8 MeV/nucleon); both fusion and fission climb the curve."
       }
@@ -48,22 +48,79 @@
   ],
   "cheatSheet": {
     "formulas": [
-      { "label": "Closest Approach", "tex": "r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K}", "note": "Head-on α scattering" },
-      { "label": "Bohr Angular Momentum", "tex": "L = mvr = \\frac{nh}{2\\pi}", "note": "n = 1, 2, 3, ..." },
-      { "label": "Bohr Radius & Speed", "tex": "r_n = 0.529\\frac{n^2}{Z}\\text{ \\AA},\\quad v_n = 2.18\\times 10^6\\frac{Z}{n}\\text{ m/s}", "note": "Single-electron ions" },
-      { "label": "Bohr Energy Relations", "tex": "E_n = -13.6\\frac{Z^2}{n^2}\\text{ eV},\\quad K = -E,\\quad U = 2E", "note": "Ionisation = 13.6 Z² eV" },
-      { "label": "Rydberg Formula", "tex": "\\frac{1}{\\lambda} = RZ^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)", "note": "R = 1.097 × 10⁷ m⁻¹" },
-      { "label": "Spectral Lines Count", "tex": "N = \\frac{n(n - 1)}{2}", "note": "Sample excited to level n" },
-      { "label": "Nuclear Radius", "tex": "R = R_0 A^{1/3}", "note": "R₀ ≈ 1.2 fm; density constant" },
-      { "label": "Mass Defect & BE", "tex": "BE = \\Delta m\\,c^2,\\quad 1\\text{ u} = 931.5\\text{ MeV}/c^2", "note": "Peak BE/A ≈ 8.8 MeV near Fe" }
+      {
+        "label": "Closest Approach",
+        "tex": "r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K}",
+        "note": "Head-on α scattering"
+      },
+      {
+        "label": "Bohr Angular Momentum",
+        "tex": "L = mvr = \\frac{nh}{2\\pi}",
+        "note": "n = 1, 2, 3, ..."
+      },
+      {
+        "label": "Bohr Radius & Speed",
+        "tex": "r_n = 0.529\\frac{n^2}{Z}\\text{ \\AA},\\quad v_n = 2.18\\times 10^6\\frac{Z}{n}\\text{ m/s}",
+        "note": "Single-electron ions"
+      },
+      {
+        "label": "Bohr Energy Relations",
+        "tex": "E_n = -13.6\\frac{Z^2}{n^2}\\text{ eV},\\quad K = -E,\\quad U = 2E",
+        "note": "Ionisation = 13.6 Z² eV"
+      },
+      {
+        "label": "Rydberg Formula",
+        "tex": "\\frac{1}{\\lambda} = RZ^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)",
+        "note": "R = 1.097 × 10⁷ m⁻¹"
+      },
+      {
+        "label": "Spectral Lines Count",
+        "tex": "N = \\frac{n(n - 1)}{2}",
+        "note": "Sample excited to level n"
+      },
+      {
+        "label": "Nuclear Radius",
+        "tex": "R = R_0 A^{1/3}",
+        "note": "R₀ ≈ 1.2 fm; density constant"
+      },
+      {
+        "label": "Mass Defect & BE",
+        "tex": "BE = \\Delta m\\,c^2,\\quad 1\\text{ u} = 931.5\\text{ MeV}/c^2",
+        "note": "Peak BE/A ≈ 8.8 MeV near Fe"
+      }
     ],
     "quickTable": {
-      "headers": ["Series", "n₁", "Region", "Shortest λ (n₂ = ∞)"],
+      "headers": [
+        "Series",
+        "n₁",
+        "Region",
+        "Shortest λ (n₂ = ∞)"
+      ],
       "rows": [
-        ["Lyman", "1", "Ultraviolet", "91.2 nm"],
-        ["Balmer", "2", "Visible / near UV", "364.6 nm"],
-        ["Paschen", "3", "Infrared", "820.4 nm"],
-        ["Brackett / Pfund", "4 / 5", "Infrared", "1458 / 2279 nm"]
+        [
+          "Lyman",
+          "1",
+          "Ultraviolet",
+          "91.2 nm"
+        ],
+        [
+          "Balmer",
+          "2",
+          "Visible / near UV",
+          "364.6 nm"
+        ],
+        [
+          "Paschen",
+          "3",
+          "Infrared",
+          "820.4 nm"
+        ],
+        [
+          "Brackett / Pfund",
+          "4 / 5",
+          "Infrared",
+          "1458 / 2279 nm"
+        ]
       ]
     }
   },
