@@ -1,0 +1,457 @@
+[
+  {
+    "id": "phy-mag-001",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Easy",
+    "conceptTag": "Straight Wire Field",
+    "status": "verified",
+    "stem": "A long straight wire carries a current of $10\\text{ A}$. The magnetic field at a perpendicular distance of $0.1\\text{ m}$ from the wire is:",
+    "options": ["$1 \\times 10^{-5}\\text{ T}$", "$2 \\times 10^{-5}\\text{ T}$", "$4 \\times 10^{-5}\\text{ T}$", "$2 \\times 10^{-6}\\text{ T}$"],
+    "correctIndex": 1,
+    "hint": "Use $B = \\frac{\\mu_0 I}{2\\pi r}$ with $\\frac{\\mu_0}{2\\pi} = 2 \\times 10^{-7}$.",
+    "solutionSteps": [
+      "$B = \\frac{2 \\times 10^{-7} \\times 10}{0.1} = 2 \\times 10^{-5}\\text{ T}$."
+    ]
+  },
+  {
+    "id": "phy-mag-002",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Easy",
+    "conceptTag": "Ammeter Shunt",
+    "status": "verified",
+    "stem": "A galvanometer of resistance $99\\,\\Omega$ gives full-scale deflection at $1\\text{ mA}$. The shunt resistance required to convert it into a $100\\text{ mA}$ ammeter is:",
+    "options": ["$0.1\\,\\Omega$", "$1\\,\\Omega$", "$9.9\\,\\Omega$", "$10\\,\\Omega$"],
+    "correctIndex": 1,
+    "hint": "Use $S = \\frac{I_g G}{I - I_g}$.",
+    "solutionSteps": [
+      "$S = \\frac{1 \\times 99}{100 - 1} = \\frac{99}{99} = 1\\,\\Omega$."
+    ]
+  },
+  {
+    "id": "phy-mag-003",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Easy",
+    "conceptTag": "Voltmeter Resistance",
+    "status": "verified",
+    "stem": "The same galvanometer ($G = 99\\,\\Omega$, $I_g = 1\\text{ mA}$) is converted into a $10\\text{ V}$ voltmeter. The series resistance needed is:",
+    "options": ["$990\\,\\Omega$", "$9001\\,\\Omega$", "$9901\\,\\Omega$", "$10000\\,\\Omega$"],
+    "correctIndex": 2,
+    "hint": "Use $R = \\frac{V}{I_g} - G$.",
+    "solutionSteps": [
+      "$R = \\frac{10}{10^{-3}} - 99 = 10000 - 99 = 9901\\,\\Omega$."
+    ]
+  },
+  {
+    "id": "phy-mag-004",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Easy",
+    "conceptTag": "Velocity Selector",
+    "status": "verified",
+    "stem": "A charged particle passes undeflected through crossed electric ($E = 3 \\times 10^4\\text{ V/m}$) and magnetic ($B = 0.1\\text{ T}$) fields. Its speed is:",
+    "options": ["$3 \\times 10^3\\text{ m/s}$", "$3 \\times 10^4\\text{ m/s}$", "$3 \\times 10^5\\text{ m/s}$", "$3 \\times 10^6\\text{ m/s}$"],
+    "correctIndex": 2,
+    "hint": "For zero net force, $qE = qvB \\implies v = E/B$.",
+    "solutionSteps": [
+      "$v = \\frac{3 \\times 10^4}{0.1} = 3 \\times 10^5\\text{ m/s}$."
+    ]
+  },
+  {
+    "id": "phy-mag-005",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Easy",
+    "conceptTag": "Force on Wire",
+    "status": "verified",
+    "stem": "A $2\\text{ m}$ wire carrying $4\\text{ A}$ sits perpendicular to a uniform $0.5\\text{ T}$ magnetic field. The force acting on it is:",
+    "options": ["$1\\text{ N}$", "$2\\text{ N}$", "$4\\text{ N}$", "$8\\text{ N}$"],
+    "correctIndex": 2,
+    "hint": "Use $F = BIL\\sin 90^\\circ$.",
+    "solutionSteps": [
+      "$F = 0.5 \\times 4 \\times 2 = 4\\text{ N}$."
+    ]
+  },
+  {
+    "id": "phy-mag-006",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Easy",
+    "conceptTag": "Magnetic Moment",
+    "status": "verified",
+    "stem": "A coil of $100$ turns and area $0.05\\text{ m}^2$ carries a current of $2\\text{ A}$. Its magnetic dipole moment is:",
+    "options": ["$1\\text{ A}\\cdot\\text{m}^2$", "$5\\text{ A}\\cdot\\text{m}^2$", "$10\\text{ A}\\cdot\\text{m}^2$", "$20\\text{ A}\\cdot\\text{m}^2$"],
+    "correctIndex": 2,
+    "hint": "Use $m = NIA$.",
+    "solutionSteps": [
+      "$m = 100 \\times 2 \\times 0.05 = 10\\text{ A}\\cdot\\text{m}^2$."
+    ]
+  },
+  {
+    "id": "phy-mag-007",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Easy",
+    "conceptTag": "Relative Permeability",
+    "status": "verified",
+    "stem": "If the magnetic susceptibility of a ferromagnetic material is $\\chi = 999$, its relative permeability $\\mu_r$ is:",
+    "options": ["$998$", "$999$", "$1000$", "$1001$"],
+    "correctIndex": 2,
+    "hint": "Use $\\mu_r = 1 + \\chi$.",
+    "solutionSteps": [
+      "$\\mu_r = 1 + 999 = 1000$."
+    ]
+  },
+  {
+    "id": "phy-mag-008",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Easy",
+    "conceptTag": "Magnetic Force Work",
+    "status": "verified",
+    "stem": "The work done by a steady uniform magnetic field on a moving charged particle is:",
+    "options": ["Always positive", "Always negative", "Always zero", "Proportional to $v^2$"],
+    "correctIndex": 2,
+    "hint": "Magnetic force is always perpendicular to velocity.",
+    "solutionSteps": [
+      "$\\vec{F}\\cdot\\vec{v} = q(\\vec{v}\\times\\vec{B})\\cdot\\vec{v} = 0$, so magnetic force does zero work."
+    ]
+  },
+  {
+    "id": "phy-mag-009",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Easy",
+    "conceptTag": "Parallel Currents",
+    "status": "verified",
+    "stem": "Two long parallel straight wires carrying currents in the same direction:",
+    "options": ["Repel each other", "Attract each other", "Exert no force", "Rotate perpendicularly"],
+    "correctIndex": 1,
+    "hint": "Use right-hand rule for field and force.",
+    "solutionSteps": [
+      "Parallel currents flowing in the same direction always attract each other."
+    ]
+  },
+  {
+    "id": "phy-mag-010",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Easy",
+    "conceptTag": "Magnetic Materials",
+    "status": "verified",
+    "stem": "Which of the following is a diamagnetic substance?",
+    "options": ["Iron", "Aluminium", "Bismuth", "Cobalt"],
+    "correctIndex": 2,
+    "hint": "Bismuth, copper, and water are classic diamagnets.",
+    "solutionSteps": [
+      "Bismuth is diamagnetic ($\\chi < 0$); aluminium is paramagnetic; iron and cobalt are ferromagnetic."
+    ]
+  },
+  {
+    "id": "phy-mag-011",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Equal KE Radii",
+    "status": "verified",
+    "stem": "A proton and an $\\alpha$-particle enter a uniform magnetic field perpendicularly with equal kinetic energy. The ratio of their circular path radii $r_p : r_\\alpha$ is:",
+    "options": ["$1 : 2$", "$1 : 1$", "$2 : 1$", "$\\sqrt{2} : 1$"],
+    "correctIndex": 1,
+    "hint": "Use $r = \\sqrt{2mK} / (qB) \\propto \\sqrt{m}/q$.",
+    "solutionSteps": [
+      "$\\frac{r_p}{r_\\alpha} = \\frac{\\sqrt{1}/1}{\\sqrt{4}/2} = \\frac{1}{1} = 1 : 1$."
+    ]
+  },
+  {
+    "id": "phy-mag-012",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Solenoid Field",
+    "status": "verified",
+    "stem": "A long solenoid has $1000$ turns per metre and carries a current of $5\\text{ A}$. The magnetic field deep inside it is closest to:",
+    "options": ["$3.14 \\times 10^{-3}\\text{ T}$", "$6.28 \\times 10^{-3}\\text{ T}$", "$1.26 \\times 10^{-2}\\text{ T}$", "$6.28 \\times 10^{-4}\\text{ T}$"],
+    "correctIndex": 1,
+    "hint": "Use $B = \\mu_0 n I$.",
+    "solutionSteps": [
+      "$B = 4\\pi \\times 10^{-7} \\times 1000 \\times 5 = 2\\pi \\times 10^{-3} \\approx 6.28 \\times 10^{-3}\\text{ T}$."
+    ]
+  },
+  {
+    "id": "phy-mag-013",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Circular Loop Field",
+    "status": "verified",
+    "stem": "A circular coil of $10$ turns and radius $0.1\\text{ m}$ carries $2\\text{ A}$. The magnetic field at its centre is:",
+    "options": ["$2\\pi \\times 10^{-5}\\text{ T}$", "$4\\pi \\times 10^{-5}\\text{ T}$", "$8\\pi \\times 10^{-5}\\text{ T}$", "$4 \\times 10^{-5}\\text{ T}$"],
+    "correctIndex": 1,
+    "hint": "Use $B = \\frac{\\mu_0 NI}{2R}$.",
+    "solutionSteps": [
+      "$B = \\frac{4\\pi \\times 10^{-7} \\times 10 \\times 2}{2 \\times 0.1} = 4\\pi \\times 10^{-5}\\text{ T}$."
+    ]
+  },
+  {
+    "id": "phy-mag-014",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Parallel Wires Force",
+    "status": "verified",
+    "stem": "Two long parallel wires separated by $0.1\\text{ m}$ carry currents of $10\\text{ A}$ and $20\\text{ A}$. The force per unit length between them is:",
+    "options": ["$2 \\times 10^{-4}\\text{ N/m}$", "$4 \\times 10^{-4}\\text{ N/m}$", "$8 \\times 10^{-4}\\text{ N/m}$", "$4 \\times 10^{-5}\\text{ N/m}$"],
+    "correctIndex": 1,
+    "hint": "Use $F/L = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$.",
+    "solutionSteps": [
+      "$F/L = \\frac{2 \\times 10^{-7} \\times 10 \\times 20}{0.1} = 4 \\times 10^{-4}\\text{ N/m}$."
+    ]
+  },
+  {
+    "id": "phy-mag-015",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Dipole Torque",
+    "status": "verified",
+    "stem": "A bar magnet of moment $2\\text{ A}\\cdot\\text{m}^2$ is placed at $30^\\circ$ to a uniform magnetic field of $0.5\\text{ T}$. The torque acting on it is:",
+    "options": ["$0.25\\text{ N}\\cdot\\text{m}$", "$0.5\\text{ N}\\cdot\\text{m}$", "$0.87\\text{ N}\\cdot\\text{m}$", "$1.0\\text{ N}\\cdot\\text{m}$"],
+    "correctIndex": 1,
+    "hint": "Use $\\tau = mB\\sin\\theta$.",
+    "solutionSteps": [
+      "$\\tau = 2 \\times 0.5 \\times \\sin 30^\\circ = 1 \\times 0.5 = 0.5\\text{ N}\\cdot\\text{m}$."
+    ]
+  },
+  {
+    "id": "phy-mag-016",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Work Rotating Dipole",
+    "status": "verified",
+    "stem": "The work done to rotate a magnet of moment $2\\text{ A}\\cdot\\text{m}^2$ from stable equilibrium ($0^\\circ$) to unstable equilibrium ($180^\\circ$) in a $0.5\\text{ T}$ field is:",
+    "options": ["$0.5\\text{ J}$", "$1\\text{ J}$", "$2\\text{ J}$", "$4\\text{ J}$"],
+    "correctIndex": 2,
+    "hint": "Use $W = mB(\\cos 0^\\circ - \\cos 180^\\circ) = 2mB$.",
+    "solutionSteps": [
+      "$W = 2 \\times 2 \\times 0.5 = 2\\text{ J}$."
+    ]
+  },
+  {
+    "id": "phy-mag-017",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Solenoid End Field",
+    "status": "verified",
+    "stem": "Compared to the uniform field $B$ deep inside a long solenoid, the magnetic field right at one of its ends is:",
+    "options": ["$B/4$", "$B/2$", "$B$", "$2B$"],
+    "correctIndex": 1,
+    "hint": "Half the solenoid lies on one side at an end.",
+    "solutionSteps": [
+      "At either end of a long solenoid, $B_{\\text{end}} = \\frac{\\mu_0 nI}{2} = B/2$."
+    ]
+  },
+  {
+    "id": "phy-mag-018",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Circular Arc Field",
+    "status": "verified",
+    "stem": "The magnetic field at the centre of a semicircular wire arc of radius $R$ carrying current $I$ is:",
+    "options": ["$\\frac{\\mu_0 I}{2R}$", "$\\frac{\\mu_0 I}{4R}$", "$\\frac{\\mu_0 I}{8R}$", "$\\frac{\\mu_0 I}{2\\pi R}$"],
+    "correctIndex": 1,
+    "hint": "Use $B = \\frac{\\mu_0 I\\theta}{4\\pi R}$ with $\\theta = \\pi$.",
+    "solutionSteps": [
+      "$B = \\frac{\\mu_0 I\\pi}{4\\pi R} = \\frac{\\mu_0 I}{4R}$."
+    ]
+  },
+  {
+    "id": "phy-mag-019",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Cyclotron Period",
+    "status": "verified",
+    "stem": "If the speed of a charged particle moving in a circle inside a uniform magnetic field is doubled, its time period $T$:",
+    "options": ["Halves", "Doubles", "Quadruples", "Remains unchanged"],
+    "correctIndex": 3,
+    "hint": "Check whether $v$ appears in $T = 2\\pi m/(qB)$.",
+    "solutionSteps": [
+      "Both radius and circumference double, so $T = \\frac{2\\pi m}{qB}$ stays unchanged."
+    ]
+  },
+  {
+    "id": "phy-mag-020",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Equal Momentum Radii",
+    "status": "verified",
+    "stem": "A proton and an $\\alpha$-particle enter a uniform magnetic field perpendicularly with the same momentum. The ratio $r_p : r_\\alpha$ is:",
+    "options": ["$1 : 2$", "$1 : 1$", "$2 : 1$", "$4 : 1$"],
+    "correctIndex": 2,
+    "hint": "At fixed $p$, $r = p/(qB) \\propto 1/q$.",
+    "solutionSteps": [
+      "$\\frac{r_p}{r_\\alpha} = \\frac{q_\\alpha}{q_p} = \\frac{2}{1} = 2 : 1$."
+    ]
+  },
+  {
+    "id": "phy-mag-021",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Equal Speed Radii",
+    "status": "verified",
+    "stem": "A proton and an $\\alpha$-particle enter a uniform magnetic field perpendicularly with the same speed. The ratio $r_p : r_\\alpha$ is:",
+    "options": ["$1 : 4$", "$1 : 2$", "$1 : 1$", "$2 : 1$"],
+    "correctIndex": 1,
+    "hint": "At fixed $v$, $r \\propto m/q$.",
+    "solutionSteps": [
+      "$\\frac{r_p}{r_\\alpha} = \\frac{m_p/q_p}{m_\\alpha/q_\\alpha} = \\frac{1/1}{4/2} = \\frac{1}{2}$."
+    ]
+  },
+  {
+    "id": "phy-mag-022",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Voltmeter Series R",
+    "status": "verified",
+    "stem": "A galvanometer ($G = 50\\,\\Omega$, $I_g = 2\\text{ mA}$) is to read up to $20\\text{ V}$. The series resistance needed is:",
+    "options": ["$950\\,\\Omega$", "$9500\\,\\Omega$", "$9950\\,\\Omega$", "$10050\\,\\Omega$"],
+    "correctIndex": 2,
+    "hint": "Use $R = V/I_g - G$.",
+    "solutionSteps": [
+      "$R = \\frac{20}{0.002} - 50 = 10000 - 50 = 9950\\,\\Omega$."
+    ]
+  },
+  {
+    "id": "phy-mag-023",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Inclined Wire Force",
+    "status": "verified",
+    "stem": "A $1\\text{ m}$ wire carrying $5\\text{ A}$ makes an angle of $30^\\circ$ with a $0.4\\text{ T}$ magnetic field. The force on the wire is:",
+    "options": ["$0.5\\text{ N}$", "$1.0\\text{ N}$", "$1.73\\text{ N}$", "$2.0\\text{ N}$"],
+    "correctIndex": 1,
+    "hint": "Apply $F = BIL\\sin 30^\\circ$.",
+    "solutionSteps": [
+      "$F = 0.4 \\times 5 \\times 1 \\times 0.5 = 1.0\\text{ N}$."
+    ]
+  },
+  {
+    "id": "phy-mag-024",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Medium",
+    "conceptTag": "Curie Law",
+    "status": "verified",
+    "stem": "For a paramagnetic material, magnetic susceptibility $\\chi$ varies with absolute temperature $T$ as:",
+    "options": ["$\\chi \\propto T$", "$\\chi \\propto 1/T$", "$\\chi \\propto T^2$", "Independent of $T$"],
+    "correctIndex": 1,
+    "hint": "Recall Curie's law for paramagnets.",
+    "solutionSteps": [
+      "By Curie's law, $\\chi = C/T$, so susceptibility is inversely proportional to absolute temperature."
+    ]
+  },
+  {
+    "id": "phy-mag-025",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Hard",
+    "conceptTag": "Toroid Field",
+    "status": "verified",
+    "stem": "A toroid with $500$ turns and mean radius $0.1\\text{ m}$ carries a current of $2\\text{ A}$. The magnetic field inside its core is:",
+    "options": ["$1 \\times 10^{-3}\\text{ T}$", "$2 \\times 10^{-3}\\text{ T}$", "$4 \\times 10^{-3}\\text{ T}$", "$2 \\times 10^{-4}\\text{ T}$"],
+    "correctIndex": 1,
+    "hint": "Apply $B = \\frac{\\mu_0 NI}{2\\pi r}$.",
+    "solutionSteps": [
+      "$B = \\frac{2 \\times 10^{-7} \\times 500 \\times 2}{0.1} = 2 \\times 10^{-3}\\text{ T}$."
+    ]
+  },
+  {
+    "id": "phy-mag-026",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Hard",
+    "conceptTag": "Proton Radius",
+    "status": "verified",
+    "stem": "A proton ($m = 1.67 \\times 10^{-27}\\text{ kg}$) moves at $2 \\times 10^6\\text{ m/s}$ perpendicular to a $0.1\\text{ T}$ magnetic field. Its orbital radius is closest to:",
+    "options": ["$0.05\\text{ m}$", "$0.10\\text{ m}$", "$0.21\\text{ m}$", "$0.42\\text{ m}$"],
+    "correctIndex": 2,
+    "hint": "Compute $r = mv/(qB)$.",
+    "solutionSteps": [
+      "$r = \\frac{1.67 \\times 10^{-27} \\times 2 \\times 10^6}{1.6 \\times 10^{-19} \\times 0.1} \\approx 0.21\\text{ m}$."
+    ]
+  },
+  {
+    "id": "phy-mag-027",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Hard",
+    "conceptTag": "Ammeter Small Shunt",
+    "status": "verified",
+    "stem": "A galvanometer ($G = 100\\,\\Omega$, $I_g = 5\\text{ mA}$) is converted into a $5\\text{ A}$ ammeter. The required shunt resistance is closest to:",
+    "options": ["$0.01\\,\\Omega$", "$0.10\\,\\Omega$", "$1.0\\,\\Omega$", "$10\\,\\Omega$"],
+    "correctIndex": 1,
+    "hint": "Use $S = \\frac{I_g G}{I - I_g}$.",
+    "solutionSteps": [
+      "$S = \\frac{0.005 \\times 100}{5 - 0.005} = \\frac{0.5}{4.995} \\approx 0.10\\,\\Omega$."
+    ]
+  },
+  {
+    "id": "phy-mag-028",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Hard",
+    "conceptTag": "Bar Magnet Ratio",
+    "status": "verified",
+    "stem": "At equal large distance $r$ from the centre of a short bar magnet, the ratio of the axial magnetic field to the equatorial magnetic field is:",
+    "options": ["$1 : 2$", "$1 : 1$", "$2 : 1$", "$4 : 1$"],
+    "correctIndex": 2,
+    "hint": "Compare $\\frac{2m}{r^3}$ and $\\frac{m}{r^3}$.",
+    "solutionSteps": [
+      "$B_{\\text{axial}} : B_{\\text{eq}} = 2 : 1$."
+    ]
+  },
+  {
+    "id": "phy-mag-029",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Hard",
+    "conceptTag": "Galvanometer Sensitivity",
+    "status": "verified",
+    "stem": "If the number of turns in a galvanometer coil is doubled (doubling coil resistance $G$ as well), its current sensitivity and voltage sensitivity respectively:",
+    "options": [
+      "Both double",
+      "Current doubles, voltage unchanged",
+      "Current unchanged, voltage doubles",
+      "Both halve"
+    ],
+    "correctIndex": 1,
+    "hint": "$S_I \\propto N$ while $S_V = S_I / G$.",
+    "solutionSteps": [
+      "$S_I' = 2S_I$, while $S_V' = \\frac{2S_I}{2G} = S_V$ (unchanged)."
+    ]
+  },
+  {
+    "id": "phy-mag-030",
+    "subject": "physics",
+    "chapterSlug": "magnetic-effects-and-magnetism",
+    "difficulty": "Hard",
+    "conceptTag": "Attractive Parallel Wires",
+    "status": "verified",
+    "stem": "Two parallel wires separated by $0.2\\text{ m}$ each carry $10\\text{ A}$ in the same direction. The force per unit length on either wire is:",
+    "options": ["$10^{-4}\\text{ N/m}$, attractive", "$10^{-4}\\text{ N/m}$, repulsive", "$2 \\times 10^{-4}\\text{ N/m}$, attractive", "$5 \\times 10^{-5}\\text{ N/m}$, repulsive"],
+    "correctIndex": 0,
+    "hint": "Use $F/L = \\frac{2 \\times 10^{-7} I_1 I_2}{d}$.",
+    "solutionSteps": [
+      "$F/L = \\frac{2 \\times 10^{-7} \\times 10 \\times 10}{0.2} = 10^{-4}\\text{ N/m}$, attractive (same direction)."
+    ]
+  }
+]

@@ -1,3 +1,5 @@
+import magChapter from "../../content/physics/magnetic-effects-and-magnetism/chapter.json";
+import magQuestions from "../../content/physics/magnetic-effects-and-magnetism/questions.json";
 import electrostaticsChapter from "../../content/physics/electrostatics/chapter.json";
 import electrostaticsQuestions from "../../content/physics/electrostatics/questions.json";
 import currentElectricityChapter from "../../content/physics/current-electricity/chapter.json";
@@ -19,6 +21,7 @@ export const CONTENT_CHAPTERS_RAW: unknown[] = [
   dualNatureChapter,
   atomsNucleiChapter,
   electronicDevicesChapter,
+  magChapter,
 ];
 
 export const CONTENT_QUESTIONS_RAW: unknown[] = [
@@ -28,4 +31,5 @@ export const CONTENT_QUESTIONS_RAW: unknown[] = [
   ...(Array.isArray(dualNatureQuestions) ? dualNatureQuestions : []),
   ...(Array.isArray(atomsNucleiQuestions) ? atomsNucleiQuestions : []),
   ...(Array.isArray(electronicDevicesQuestions) ? electronicDevicesQuestions : []),
+  ...(Array.isArray(magQuestions) ? magQuestions : []),
 ];
