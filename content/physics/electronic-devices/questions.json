@@ -1,0 +1,454 @@
+[
+  {
+    "id": "phy-ed-001",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Easy",
+    "conceptTag": "Band Gap",
+    "status": "verified",
+    "stem": "The approximate forbidden energy band gap for silicon and germanium at room temperature is:",
+    "options": ["$0.7\\text{ eV}$ and $1.1\\text{ eV}$", "$1.1\\text{ eV}$ and $0.7\\text{ eV}$", "$3.0\\text{ eV}$ and $1.1\\text{ eV}$", "$5.4\\text{ eV}$ and $0.7\\text{ eV}$"],
+    "correctIndex": 1,
+    "hint": "Silicon has the slightly wider band gap of the two.",
+    "solutionSteps": [
+      "$E_g(\\text{Si}) \\approx 1.1\\text{ eV}$ and $E_g(\\text{Ge}) \\approx 0.7\\text{ eV}$."
+    ]
+  },
+  {
+    "id": "phy-ed-002",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Easy",
+    "conceptTag": "Doping & Neutrality",
+    "status": "verified",
+    "stem": "An n-type semiconductor crystal is electrically:",
+    "options": ["Negatively charged", "Positively charged", "Neutral", "Alternately positive and negative"],
+    "correctIndex": 2,
+    "hint": "Every dopant atom contributes both a free electron and a fixed positive ion.",
+    "solutionSteps": [
+      "Dopant atoms are neutral, so an n-type semiconductor remains electrically neutral overall."
+    ]
+  },
+  {
+    "id": "phy-ed-003",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Easy",
+    "conceptTag": "Impurity Type",
+    "status": "verified",
+    "stem": "Which impurity transforms pure silicon into a p-type semiconductor?",
+    "options": ["Phosphorus (P)", "Arsenic (As)", "Antimony (Sb)", "Aluminium (Al)"],
+    "correctIndex": 3,
+    "hint": "p-type requires a trivalent (Group 13) acceptor dopant.",
+    "solutionSteps": [
+      "Aluminium (Al) is trivalent and creates holes, making silicon p-type."
+    ]
+  },
+  {
+    "id": "phy-ed-004",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Easy",
+    "conceptTag": "Rectifier Ripple",
+    "status": "verified",
+    "stem": "An AC input of frequency $50\\text{ Hz}$ is fed into a full-wave rectifier. The fundamental ripple frequency of the output is:",
+    "options": ["$25\\text{ Hz}$", "$50\\text{ Hz}$", "$100\\text{ Hz}$", "$200\\text{ Hz}$"],
+    "correctIndex": 2,
+    "hint": "Full-wave rectification doubles the pulse repetition frequency.",
+    "solutionSteps": [
+      "$f_{\\text{full}} = 2f = 2 \\times 50 = 100\\text{ Hz}$."
+    ]
+  },
+  {
+    "id": "phy-ed-005",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Easy",
+    "conceptTag": "Special Diodes",
+    "status": "verified",
+    "stem": "Which device is specifically operated in reverse breakdown to act as a voltage regulator?",
+    "options": ["LED", "Zener diode", "Solar cell", "Ordinary rectifier diode"],
+    "correctIndex": 1,
+    "hint": "It holds a nearly constant voltage across the load under reverse bias.",
+    "solutionSteps": [
+      "A Zener diode is designed to operate safely in its reverse breakdown region for voltage regulation."
+    ]
+  },
+  {
+    "id": "phy-ed-006",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Easy",
+    "conceptTag": "Universal Gates",
+    "status": "verified",
+    "stem": "Which pair consists entirely of universal logic gates?",
+    "options": ["AND and OR", "OR and NOT", "NAND and NOR", "AND and NOR"],
+    "correctIndex": 2,
+    "hint": "Every boolean function can be built from either one of these two gates alone.",
+    "solutionSteps": [
+      "NAND and NOR are universal gates."
+    ]
+  },
+  {
+    "id": "phy-ed-007",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Easy",
+    "conceptTag": "Forward Bias",
+    "status": "verified",
+    "stem": "When a p–n junction diode is forward biased, the width of the depletion region and barrier potential:",
+    "options": ["Both increase", "Both decrease", "Width increases, barrier decreases", "Remain unchanged"],
+    "correctIndex": 1,
+    "hint": "Applied forward field opposes the internal barrier field.",
+    "solutionSteps": [
+      "Forward bias lowers the barrier potential and narrows the depletion region."
+    ]
+  },
+  {
+    "id": "phy-ed-008",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Easy",
+    "conceptTag": "Photodiode Bias",
+    "status": "verified",
+    "stem": "A photodiode used to detect optical signals is normally operated under:",
+    "options": ["Forward bias", "Reverse bias", "Zero bias only", "AC bias"],
+    "correctIndex": 1,
+    "hint": "Fractional change in current due to illumination is far easier to detect in reverse bias.",
+    "solutionSteps": [
+      "Reverse bias makes the small photocurrent clearly measurable compared to the tiny dark saturation current."
+    ]
+  },
+  {
+    "id": "phy-ed-009",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Easy",
+    "conceptTag": "Half-Wave Ripple",
+    "status": "verified",
+    "stem": "For a $50\\text{ Hz}$ AC input, the ripple frequency at the output of a half-wave rectifier is:",
+    "options": ["$25\\text{ Hz}$", "$50\\text{ Hz}$", "$100\\text{ Hz}$", "$0\\text{ Hz}$"],
+    "correctIndex": 1,
+    "hint": "One output pulse appears per full input cycle.",
+    "solutionSteps": [
+      "$f_{\\text{half}} = f = 50\\text{ Hz}$."
+    ]
+  },
+  {
+    "id": "phy-ed-010",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Easy",
+    "conceptTag": "LED Bias",
+    "status": "verified",
+    "stem": "An LED emits visible light when it is connected in:",
+    "options": ["Reverse bias", "Forward bias", "Open circuit", "Breakdown only"],
+    "correctIndex": 1,
+    "hint": "Minority carriers must be injected across the junction to recombine and emit photons.",
+    "solutionSteps": [
+      "Under forward bias, injected electrons and holes recombine near the junction, releasing photons."
+    ]
+  },
+  {
+    "id": "phy-ed-011",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "Mass-Action Law",
+    "status": "verified",
+    "stem": "Pure silicon has $n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$. It is doped with $5 \\times 10^{22}\\text{ m}^{-3}$ donor atoms. The hole concentration $n_h$ is:",
+    "options": ["$4.5 \\times 10^9\\text{ m}^{-3}$", "$4.5 \\times 10^{10}\\text{ m}^{-3}$", "$3.0 \\times 10^{10}\\text{ m}^{-3}$", "$5.0 \\times 10^{22}\\text{ m}^{-3}$"],
+    "correctIndex": 0,
+    "hint": "Apply $n_h = n_i^2 / n_e$ with $n_e \\approx 5 \\times 10^{22}\\text{ m}^{-3}$.",
+    "solutionSteps": [
+      "$n_h = \\frac{(1.5 \\times 10^{16})^2}{5 \\times 10^{22}} = \\frac{2.25 \\times 10^{32}}{5 \\times 10^{22}} = 4.5 \\times 10^9\\text{ m}^{-3}$."
+    ]
+  },
+  {
+    "id": "phy-ed-012",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "Zener Regulator",
+    "status": "verified",
+    "stem": "A $6\\text{ V}$ Zener diode regulates across a $600\\,\\Omega$ load using a $12\\text{ V}$ supply and a $300\\,\\Omega$ series resistor. The current through the Zener diode is:",
+    "options": ["$5\\text{ mA}$", "$10\\text{ mA}$", "$15\\text{ mA}$", "$20\\text{ mA}$"],
+    "correctIndex": 1,
+    "hint": "Find $I_s = (V_s - V_Z)/R_s$ and $I_L = V_Z/R_L$, then $I_Z = I_s - I_L$.",
+    "solutionSteps": [
+      "$I_s = \\frac{12 - 6}{300} = 20\\text{ mA}$, $I_L = \\frac{6}{600} = 10\\text{ mA}$.",
+      "$I_Z = 20 - 10 = 10\\text{ mA}$."
+    ]
+  },
+  {
+    "id": "phy-ed-013",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "Photodiode Band Gap",
+    "status": "verified",
+    "stem": "A semiconductor has band gap $E_g = 2.0\\text{ eV}$. Taking $hc = 1240\\text{ eV}\\cdot\\text{nm}$, the longest wavelength it can detect is:",
+    "options": ["$310\\text{ nm}$", "$496\\text{ nm}$", "$620\\text{ nm}$", "$1127\\text{ nm}$"],
+    "correctIndex": 2,
+    "hint": "Photon energy must satisfy $h\\nu \\ge E_g$, so $\\lambda_{\\max} = 1240/E_g$.",
+    "solutionSteps": [
+      "$\\lambda_{\\max} = \\frac{1240}{2.0} = 620\\text{ nm}$."
+    ]
+  },
+  {
+    "id": "phy-ed-014",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "Dynamic Resistance",
+    "status": "verified",
+    "stem": "For a forward-biased diode, changing the voltage by $0.2\\text{ V}$ increases the current by $10\\text{ mA}$. Its dynamic resistance is:",
+    "options": ["$2\\,\\Omega$", "$10\\,\\Omega$", "$20\\,\\Omega$", "$50\\,\\Omega$"],
+    "correctIndex": 2,
+    "hint": "Convert $10\\text{ mA} = 0.01\\text{ A}$ in $r_d = \\Delta V / \\Delta I$.",
+    "solutionSteps": [
+      "$r_d = \\frac{0.2}{0.01} = 20\\,\\Omega$."
+    ]
+  },
+  {
+    "id": "phy-ed-015",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "Logic Gate Equivalent",
+    "status": "verified",
+    "stem": "When the two inputs of a NAND gate are shorted (tied) together, it acts as a:",
+    "options": ["AND gate", "OR gate", "NOT gate", "NOR gate"],
+    "correctIndex": 2,
+    "hint": "Evaluate $\\overline{A \\cdot A}$.",
+    "solutionSteps": [
+      "$\\overline{A \\cdot A} = \\bar{A}$, which is a NOT gate."
+    ]
+  },
+  {
+    "id": "phy-ed-016",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "De Morgan Law",
+    "status": "verified",
+    "stem": "According to De Morgan's theorem, the Boolean expression $\\overline{A + B}$ is equivalent to:",
+    "options": ["$\\bar{A} + \\bar{B}$", "$\\bar{A} \\cdot \\bar{B}$", "$A \\cdot B$", "$\\overline{A \\cdot B}$"],
+    "correctIndex": 1,
+    "hint": "Break the bar and change the operator from $+$ to $\\cdot$.",
+    "solutionSteps": [
+      "$\\overline{A + B} = \\bar{A} \\cdot \\bar{B}$ (a NOR gate equals a bubbled AND gate)."
+    ]
+  },
+  {
+    "id": "phy-ed-017",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "Truth Table",
+    "status": "verified",
+    "stem": "Which logic gate gives an output of $1$ ONLY when both inputs are $0$?",
+    "options": ["OR", "AND", "NAND", "NOR"],
+    "correctIndex": 3,
+    "hint": "Check row $(0, 0)$ in the truth table.",
+    "solutionSteps": [
+      "NOR gives $1$ for $(0,0)$ and $0$ for $(0,1)$, $(1,0)$, and $(1,1)$."
+    ]
+  },
+  {
+    "id": "phy-ed-018",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "Truth Table",
+    "status": "verified",
+    "stem": "Which logic gate gives an output of $0$ ONLY when both inputs are $1$?",
+    "options": ["NOR", "NAND", "AND", "OR"],
+    "correctIndex": 1,
+    "hint": "It is the complement of an AND gate.",
+    "solutionSteps": [
+      "NAND outputs $1$ for $(0,0), (0,1), (1,0)$ and $0$ only for $(1,1)$."
+    ]
+  },
+  {
+    "id": "phy-ed-019",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "Diode Circuit",
+    "status": "verified",
+    "stem": "A silicon diode with forward drop $0.7\\text{ V}$ is connected in series with a $430\\,\\Omega$ resistor across a $5\\text{ V}$ DC supply in forward bias. The current is:",
+    "options": ["$5\\text{ mA}$", "$10\\text{ mA}$", "$11.6\\text{ mA}$", "$15\\text{ mA}$"],
+    "correctIndex": 1,
+    "hint": "Subtract the $0.7\\text{ V}$ drop before dividing by $430\\,\\Omega$.",
+    "solutionSteps": [
+      "$I = \\frac{5 - 0.7}{430} = \\frac{4.3}{430} = 0.01\\text{ A} = 10\\text{ mA}$."
+    ]
+  },
+  {
+    "id": "phy-ed-020",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "Solar Cell",
+    "status": "verified",
+    "stem": "A solar cell operates with:",
+    "options": ["Strong forward bias", "Strong reverse bias", "No external bias", "High-frequency AC bias"],
+    "correctIndex": 2,
+    "hint": "It generates its own photovoltage directly from sunlight.",
+    "solutionSteps": [
+      "A solar cell converts optical energy directly into electrical power with zero external bias."
+    ]
+  },
+  {
+    "id": "phy-ed-021",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "Mass-Action Law",
+    "status": "verified",
+    "stem": "A semiconductor with $n_i = 2 \\times 10^{16}\\text{ m}^{-3}$ is doped with $4 \\times 10^{22}\\text{ m}^{-3}$ acceptor atoms. The minority electron concentration is:",
+    "options": ["$1 \\times 10^{10}\\text{ m}^{-3}$", "$2 \\times 10^{10}\\text{ m}^{-3}$", "$4 \\times 10^{10}\\text{ m}^{-3}$", "$8 \\times 10^9\\text{ m}^{-3}$"],
+    "correctIndex": 0,
+    "hint": "Use $n_e = n_i^2 / n_h$.",
+    "solutionSteps": [
+      "$n_e = \\frac{(2 \\times 10^{16})^2}{4 \\times 10^{22}} = \\frac{4 \\times 10^{32}}{4 \\times 10^{22}} = 1 \\times 10^{10}\\text{ m}^{-3}$."
+    ]
+  },
+  {
+    "id": "phy-ed-022",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "Full-Wave Ripple",
+    "status": "verified",
+    "stem": "A $60\\text{ Hz}$ sinusoidal AC voltage is applied to a full-wave rectifier. The output ripple frequency is:",
+    "options": ["$30\\text{ Hz}$", "$60\\text{ Hz}$", "$120\\text{ Hz}$", "$180\\text{ Hz}$"],
+    "correctIndex": 2,
+    "hint": "Full-wave rectifier produces two pulses per input cycle.",
+    "solutionSteps": [
+      "$f_{\\text{full}} = 2 \\times 60 = 120\\text{ Hz}$."
+    ]
+  },
+  {
+    "id": "phy-ed-023",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "Photodiode Band Gap",
+    "status": "verified",
+    "stem": "Which approximate longest wavelength can be absorbed by pure silicon ($E_g = 1.1\\text{ eV}$)?",
+    "options": ["$550\\text{ nm}$", "$750\\text{ nm}$", "$1127\\text{ nm}$", "$2200\\text{ nm}$"],
+    "correctIndex": 2,
+    "hint": "Compute $1240 / 1.1\\text{ nm}$.",
+    "solutionSteps": [
+      "$\\lambda_{\\max} = \\frac{1240}{1.1} \\approx 1127\\text{ nm}$ (near infrared)."
+    ]
+  },
+  {
+    "id": "phy-ed-024",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Medium",
+    "conceptTag": "Semiconductor Temperature",
+    "status": "verified",
+    "stem": "When the temperature of an intrinsic semiconductor increases, its conductivity:",
+    "options": ["Decreases sharply", "Increases exponentially", "Remains strictly constant", "Becomes zero"],
+    "correctIndex": 1,
+    "hint": "More covalent bonds break at higher $T$, boosting carrier density $n_i$.",
+    "solutionSteps": [
+      "Thermal generation increases $n_i$ exponentially, so conductivity rises with temperature."
+    ]
+  },
+  {
+    "id": "phy-ed-025",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Hard",
+    "conceptTag": "Logic Gate Combination",
+    "status": "verified",
+    "stem": "Two NOT gates feed their outputs $\\bar{A}$ and $\\bar{B}$ into a single NOR gate. The overall gate behaves identically to:",
+    "options": ["OR", "AND", "NAND", "XOR"],
+    "correctIndex": 1,
+    "hint": "Apply De Morgan's theorem to $\\overline{\\bar{A} + \\bar{B}}$.",
+    "solutionSteps": [
+      "$Y = \\overline{\\bar{A} + \\bar{B}} = \\overline{\\bar{A}} \\cdot \\overline{\\bar{B}} = A \\cdot B$, which is an AND gate."
+    ]
+  },
+  {
+    "id": "phy-ed-026",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Hard",
+    "conceptTag": "Logic Gate Combination",
+    "status": "verified",
+    "stem": "Two NOT gates feed their outputs $\\bar{A}$ and $\\bar{B}$ into a single NAND gate. The overall circuit behaves as:",
+    "options": ["OR", "AND", "NOR", "NOT"],
+    "correctIndex": 0,
+    "hint": "Simplify $\\overline{\\bar{A} \\cdot \\bar{B}}$ using De Morgan's theorem.",
+    "solutionSteps": [
+      "$Y = \\overline{\\bar{A} \\cdot \\bar{B}} = \\overline{\\bar{A}} + \\overline{\\bar{B}} = A + B$, which is an OR gate."
+    ]
+  },
+  {
+    "id": "phy-ed-027",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Hard",
+    "conceptTag": "Zener Regulator",
+    "status": "verified",
+    "stem": "A $10\\text{ V}$ Zener diode regulates a $1\\text{ k}\\Omega$ load from a $15\\text{ V}$ supply through a $250\\,\\Omega$ series resistor. The Zener current is:",
+    "options": ["$5\\text{ mA}$", "$10\\text{ mA}$", "$15\\text{ mA}$", "$20\\text{ mA}$"],
+    "correctIndex": 1,
+    "hint": "Calculate $I_s = (15 - 10)/250$ and $I_L = 10/1000$.",
+    "solutionSteps": [
+      "$I_s = \\frac{5}{250} = 20\\text{ mA}$ and $I_L = \\frac{10}{1000} = 10\\text{ mA}$.",
+      "$I_Z = 20 - 10 = 10\\text{ mA}$."
+    ]
+  },
+  {
+    "id": "phy-ed-028",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Hard",
+    "conceptTag": "NAND to AND",
+    "status": "verified",
+    "stem": "A NAND gate is immediately followed by a second NAND gate whose two inputs are tied together. The combined logic gate is:",
+    "options": ["OR", "AND", "NOR", "NOT"],
+    "correctIndex": 1,
+    "hint": "A shorted NAND acts as a NOT gate.",
+    "solutionSteps": [
+      "$Y = \\overline{\\overline{A \\cdot B}} = A \\cdot B$, which is an AND gate."
+    ]
+  },
+  {
+    "id": "phy-ed-029",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Hard",
+    "conceptTag": "NOR to OR",
+    "status": "verified",
+    "stem": "A NOR gate is immediately followed by a second NOR gate with its inputs shorted together. The equivalent gate is:",
+    "options": ["AND", "OR", "NAND", "XOR"],
+    "correctIndex": 1,
+    "hint": "A shorted NOR acts as a NOT gate.",
+    "solutionSteps": [
+      "$Y = \\overline{\\overline{A + B}} = A + B$, which is an OR gate."
+    ]
+  },
+  {
+    "id": "phy-ed-030",
+    "subject": "physics",
+    "chapterSlug": "electronic-devices",
+    "difficulty": "Hard",
+    "conceptTag": "Band Gap Wavelength",
+    "status": "verified",
+    "stem": "A photodiode fabricated with band gap $E_g = 2.5\\text{ eV}$ can detect light of wavelength (taking $hc = 1240\\text{ eV}\\cdot\\text{nm}$):",
+    "options": ["$620\\text{ nm}$", "$550\\text{ nm}$", "$496\\text{ nm}$ only and shorter", "$700\\text{ nm}$"],
+    "correctIndex": 2,
+    "hint": "Absorption requires $\\lambda \\le 1240 / E_g$.",
+    "solutionSteps": [
+      "$\\lambda_{\\max} = \\frac{1240}{2.5} = 496\\text{ nm}$, so only wavelengths $\\le 496\\text{ nm}$ can excite electrons across $E_g$."
+    ]
+  }
+]

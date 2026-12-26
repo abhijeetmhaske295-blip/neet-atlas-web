@@ -1,0 +1,110 @@
+{
+  "subject": "physics",
+  "slug": "electronic-devices",
+  "title": "Electronic Devices",
+  "classLevel": 12,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Energy Bands & Intrinsic vs Extrinsic Semiconductors",
+      "body": "Solids separate into valence and conduction bands separated by band gap $E_g$. Silicon has $E_g \\approx 1.1\\text{ eV}$ and germanium has $E_g \\approx 0.7\\text{ eV}$. Semiconductor conductivity rises with temperature. Doping with pentavalent impurities (P, As, Sb) creates **n-type** (majority: electrons); trivalent impurities (B, Al, In) creates **p-type** (majority: holes). Both obey the mass-action law $n_e n_h = n_i^2$.",
+      "keyPoint": "Both n-type and p-type semiconductors are electrically NEUTRAL — doping adds equal positive and negative charges.",
+      "diagram": {
+        "src": "/diagrams/electronic-devices/ed-bands.webp",
+        "alt": "Energy band diagrams for conductors, semiconductors, and insulators",
+        "caption": "Conductors overlap; semiconductors have small E_g (Si ≈ 1.1 eV, Ge ≈ 0.7 eV)."
+      }
+    },
+    {
+      "heading": "p–n Junction & Biasing",
+      "body": "When p-type and n-type semiconductors join, diffusion and drift establish a carrier-free **depletion region** and a built-in barrier potential. Under **forward bias** (p side connected to higher potential), both the barrier and depletion width shrink so current flows easily. Under **reverse bias** (p side to lower potential), both widen and only a tiny minority-carrier leakage current flows until breakdown.",
+      "keyPoint": "A diode conducts strongly only when the p-side is at a higher potential than the n-side.",
+      "diagram": {
+        "src": "/diagrams/electronic-devices/ed-junction.webp",
+        "alt": "p-n junction showing depletion region and barrier potential",
+        "caption": "Forward bias narrows the depletion region; reverse bias widens it."
+      }
+    },
+    {
+      "heading": "Diode I–V Characteristics & Dynamic Resistance",
+      "body": "Beyond the knee (threshold) voltage (~$0.7\\text{ V}$ for Si, ~$0.3\\text{ V}$ for Ge), forward current rises sharply in milliamperes (mA). Reverse saturation current is tiny (microamperes, $\\mu\\text{A}$) until Zener/avalanche breakdown. Because the curve is non-linear, AC dynamic resistance is defined as $r_d = \\frac{\\Delta V}{\\Delta I}$.",
+      "keyPoint": "Forward current is measured in mA, while reverse leakage current is in µA.",
+      "diagram": {
+        "src": "/diagrams/electronic-devices/ed-iv.webp",
+        "alt": "Current-voltage characteristic curve of a p-n junction diode",
+        "caption": "Sharp forward rise in mA above knee voltage; tiny µA current in reverse."
+      }
+    },
+    {
+      "heading": "Half-Wave & Full-Wave Rectifiers",
+      "body": "Rectifiers convert AC into pulsating DC using diodes that conduct only when forward biased. A half-wave rectifier passes only one half-cycle (ripple frequency equals input frequency $f$). A full-wave rectifier passes both half-cycles (ripple frequency equals $2f$). Adding a shunt capacitor filter smooths out the ripple.",
+      "keyPoint": "For a $50\\text{ Hz}$ mains input: half-wave output ripple is $50\\text{ Hz}$, full-wave is $100\\text{ Hz}$.",
+      "diagram": {
+        "src": "/diagrams/electronic-devices/ed-rectifiers.webp",
+        "alt": "Half-wave and full-wave rectifier circuit schematics",
+        "caption": "Full-wave rectifier conducts on both half-cycles of the AC input."
+      }
+    },
+    {
+      "heading": "Rectifier Output Waveforms",
+      "body": "Comparing the pulsating output against the sinusoidal input makes ripple frequency unmistakable: half-wave drops every negative lobe (period $T$, frequency $f$), whereas full-wave flips every negative lobe upward (period $T/2$, frequency $2f$).",
+      "keyPoint": "Doubling the pulse repetition rate halves the ripple period and simplifies capacitor filtering.",
+      "diagram": {
+        "src": "/diagrams/electronic-devices/ed-waves.webp",
+        "alt": "Input AC sine wave compared with half-wave and full-wave rectified outputs",
+        "caption": "Half-wave ripple = f; full-wave ripple = 2f."
+      }
+    },
+    {
+      "heading": "Special Diodes & Zener Voltage Regulator",
+      "body": "A **Zener diode** operates in reverse breakdown as a voltage regulator: $I_s = I_Z + I_L$ where $I_s = \\frac{V_s - V_Z}{R_s}$ and $I_L = \\frac{V_Z}{R_L}$. **LEDs** emit light under forward bias, **photodiodes** detect light under reverse bias, and **solar cells** convert light to electrical power with no external bias. Photon absorption requires $h\\nu > E_g$.",
+      "keyPoint": "Always verify that the open-circuit load voltage actually reaches $V_Z$ before treating the Zener as regulating.",
+      "diagram": {
+        "src": "/diagrams/electronic-devices/ed-zener.webp",
+        "alt": "Zener diode shunt voltage regulator circuit diagram",
+        "caption": "In regulation: I_series = I_zener + I_load with V_load locked at V_Z."
+      }
+    },
+    {
+      "heading": "Logic Gates & De Morgan's Laws",
+      "body": "Digital logic uses binary states $0$ (LOW) and $1$ (HIGH). **OR** outputs $1$ if any input is $1$; **AND** outputs $1$ only if all inputs are $1$; **NOT** inverts its input. **NAND** ($\\overline{A\\cdot B}$) and **NOR** ($\\overline{A+B}$) are **universal gates** capable of building every other gate. De Morgan's laws state $\\overline{A+B} = \\bar{A}\\cdot\\bar{B}$ and $\\overline{A\\cdot B} = \\bar{A}+\\bar{B}$.",
+      "keyPoint": "Shorting both inputs of either a NAND or a NOR gate turns it straight into a NOT gate.",
+      "diagram": {
+        "src": "/diagrams/electronic-devices/ed-gates.webp",
+        "alt": "Standard circuit symbols for OR, AND, NOT, NAND, and NOR logic gates",
+        "caption": "NAND and NOR are universal gates; apply De Morgan's laws to simplify circuits."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      { "label": "Mass-Action Law", "tex": "n_e n_h = n_i^2", "note": "Valid at thermal equilibrium" },
+      { "label": "Silicon / Germanium Band Gap", "tex": "E_g(\\text{Si}) \\approx 1.1\\text{ eV},\\quad E_g(\\text{Ge}) \\approx 0.7\\text{ eV}", "note": "λ_max ≈ 1240 / E_g (nm)" },
+      { "label": "Dynamic Resistance", "tex": "r_d = \\frac{\\Delta V}{\\Delta I}", "note": "Non-linear diode characteristic" },
+      { "label": "Zener Regulator", "tex": "I_s = I_Z + I_L,\\quad I_s = \\frac{V_s - V_Z}{R_s}", "note": "I_L = V_Z / R_L" },
+      { "label": "Rectifier Ripple Frequency", "tex": "f_{\\text{half}} = f,\\quad f_{\\text{full}} = 2f", "note": "50 Hz AC → 50 Hz / 100 Hz" },
+      { "label": "De Morgan's Theorems", "tex": "\\overline{A+B} = \\bar{A}\\cdot\\bar{B},\\quad \\overline{A\\cdot B} = \\bar{A}+\\bar{B}", "note": "NAND & NOR are universal" }
+    ],
+    "quickTable": {
+      "headers": ["A", "B", "OR", "AND", "NAND", "NOR"],
+      "rows": [
+        ["0", "0", "0", "0", "1", "1"],
+        ["0", "1", "1", "0", "1", "0"],
+        ["1", "0", "1", "0", "1", "0"],
+        ["1", "1", "1", "1", "0", "0"]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Physics Part II (Class XII)",
+    "chapterLabel": "Chapter 14: Semiconductor Electronics",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Intrinsic vs extrinsic doping (pentavalent n-type vs trivalent p-type) and neutrality",
+      "Depletion region and barrier changes under forward vs reverse bias",
+      "Half-wave vs full-wave rectifier circuits and ripple frequency doubling",
+      "Special diodes biasing table (Zener, LED, Photodiode, Solar Cell)",
+      "Universal gate constructions (NAND/NOR) and De Morgan's simplifications"
+    ]
+  }
+}
