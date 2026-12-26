@@ -1,0 +1,464 @@
+[
+  {
+    "id": "phy-an-001",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Easy",
+    "conceptTag": "Spectral Lines",
+    "status": "verified",
+    "stem": "A large sample of hydrogen atoms is excited to the $n = 4$ state. The maximum number of distinct spectral lines emitted as they de-excite to the ground state is:",
+    "options": ["$3$", "$4$", "$6$", "$8$"],
+    "correctIndex": 2,
+    "hint": "Use $N = n(n - 1)/2$.",
+    "solutionSteps": [
+      "$N = \\frac{4 \\times 3}{2} = 6$ distinct emission lines."
+    ]
+  },
+  {
+    "id": "phy-an-002",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Easy",
+    "conceptTag": "Ionisation Energy",
+    "status": "verified",
+    "stem": "The ionisation energy of a singly ionised helium ion ($\\text{He}^+$, $Z = 2$) in its ground state is:",
+    "options": ["$13.6\\text{ eV}$", "$27.2\\text{ eV}$", "$54.4\\text{ eV}$", "$122.4\\text{ eV}$"],
+    "correctIndex": 2,
+    "hint": "Use $E_{\\text{ion}} = 13.6 Z^2\\text{ eV}$.",
+    "solutionSteps": [
+      "$E_{\\text{ion}} = 13.6 \\times 2^2 = 54.4\\text{ eV}$."
+    ]
+  },
+  {
+    "id": "phy-an-003",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Easy",
+    "conceptTag": "Nuclear Radius",
+    "status": "verified",
+    "stem": "The ratio of the nuclear radii of two nuclei with mass numbers $A = 27$ and $A = 125$ is:",
+    "options": ["$27 : 125$", "$9 : 25$", "$3 : 5$", "$5 : 3$"],
+    "correctIndex": 2,
+    "hint": "Use $R \\propto A^{1/3}$.",
+    "solutionSteps": [
+      "$\\frac{R_1}{R_2} = \\left(\\frac{27}{125}\\right)^{1/3} = \\frac{3}{5}$."
+    ]
+  },
+  {
+    "id": "phy-an-004",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Easy",
+    "conceptTag": "Bohr Radius",
+    "status": "verified",
+    "stem": "The radius of the second Bohr orbit ($n = 2$) of a hydrogen atom is:",
+    "options": ["$0.529\\text{ \\AA}$", "$1.058\\text{ \\AA}$", "$2.116\\text{ \\AA}$", "$4.761\\text{ \\AA}$"],
+    "correctIndex": 2,
+    "hint": "Use $r_n = 0.529 n^2\\text{ \\AA}$ for $Z = 1$.",
+    "solutionSteps": [
+      "$r_2 = 0.529 \\times 2^2 = 2.116\\text{ \\AA}$."
+    ]
+  },
+  {
+    "id": "phy-an-005",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Easy",
+    "conceptTag": "Hydrogen Energy",
+    "status": "verified",
+    "stem": "The total energy of an electron in the $n = 2$ state of hydrogen is:",
+    "options": ["$-13.6\\text{ eV}$", "$-6.8\\text{ eV}$", "$-3.4\\text{ eV}$", "$-1.51\\text{ eV}$"],
+    "correctIndex": 2,
+    "hint": "Use $E_n = -13.6 / n^2\\text{ eV}$.",
+    "solutionSteps": [
+      "$E_2 = \\frac{-13.6}{4} = -3.4\\text{ eV}$."
+    ]
+  },
+  {
+    "id": "phy-an-006",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Easy",
+    "conceptTag": "Spectral Series",
+    "status": "verified",
+    "stem": "Which spectral series of hydrogen lies primarily in the visible region of the electromagnetic spectrum?",
+    "options": ["Lyman", "Balmer", "Paschen", "Brackett"],
+    "correctIndex": 1,
+    "hint": "Transitions ending on $n_1 = 2$ fall in the visible range.",
+    "solutionSteps": [
+      "The Balmer series ($n_1 = 2$) contains the visible red-to-violet hydrogen lines."
+    ]
+  },
+  {
+    "id": "phy-an-007",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Easy",
+    "conceptTag": "Mass-Energy",
+    "status": "verified",
+    "stem": "A mass defect of $0.01\\text{ u}$ corresponds to a binding energy of:",
+    "options": ["$0.9315\\text{ MeV}$", "$9.315\\text{ MeV}$", "$93.15\\text{ MeV}$", "$931.5\\text{ MeV}$"],
+    "correctIndex": 1,
+    "hint": "Use $1\\text{ u} \\equiv 931.5\\text{ MeV}$.",
+    "solutionSteps": [
+      "$BE = 0.01 \\times 931.5 = 9.315\\text{ MeV}$."
+    ]
+  },
+  {
+    "id": "phy-an-008",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Easy",
+    "conceptTag": "Nuclear Density",
+    "status": "verified",
+    "stem": "As the mass number $A$ of a nucleus increases, its nuclear density:",
+    "options": ["Increases linearly with $A$", "Increases as $A^{1/3}$", "Decreases as $A^{-1/3}$", "Remains nearly constant"],
+    "correctIndex": 3,
+    "hint": "Compare mass ($\\propto A$) with volume ($\\propto R^3 \\propto A$).",
+    "solutionSteps": [
+      "Since $R = R_0 A^{1/3}$, volume $\\propto A$, so density $= M/V$ is independent of $A$."
+    ]
+  },
+  {
+    "id": "phy-an-009",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Easy",
+    "conceptTag": "Nuclear Force",
+    "status": "verified",
+    "stem": "Which statement correctly describes the strong nuclear force?",
+    "options": [
+      "It is long-range and depends on charge",
+      "It is short-range and charge-independent",
+      "It is weaker than electrostatic repulsion",
+      "It acts only between protons"
+    ],
+    "correctIndex": 1,
+    "hint": "It acts equally on p–p, n–n, and p–n pairs inside a few femtometres.",
+    "solutionSteps": [
+      "The strong nuclear force is short-range (~few fm) and charge-independent."
+    ]
+  },
+  {
+    "id": "phy-an-010",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Easy",
+    "conceptTag": "Isotopes & Isobars",
+    "status": "verified",
+    "stem": "Two nuclei having the same number of neutrons but different atomic numbers are called:",
+    "options": ["Isotopes", "Isobars", "Isotones", "Isomers"],
+    "correctIndex": 2,
+    "hint": "Focus on the letter 'n' in isotones.",
+    "solutionSteps": [
+      "Isotopes: same $Z$. Isobars: same $A$. Isotones: same neutron number ($A - Z$)."
+    ]
+  },
+  {
+    "id": "phy-an-011",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "Balmer Alpha",
+    "status": "verified",
+    "stem": "Using $R = 1.097 \\times 10^7\\text{ m}^{-1}$, the wavelength of the $n = 3 \\to n = 2$ (H-$\\alpha$) transition in hydrogen is closest to:",
+    "options": ["$486\\text{ nm}$", "$540\\text{ nm}$", "$656\\text{ nm}$", "$720\\text{ nm}$"],
+    "correctIndex": 2,
+    "hint": "Compute $\\lambda = \\frac{36}{5R}$.",
+    "solutionSteps": [
+      "$\\frac{1}{\\lambda} = R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = \\frac{5R}{36}$.",
+      "$\\lambda = \\frac{36}{5 \\times 1.097 \\times 10^7} \\approx 656\\text{ nm}$."
+    ]
+  },
+  {
+    "id": "phy-an-012",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "Lyman Series Limit",
+    "status": "verified",
+    "stem": "The shortest wavelength in the Lyman series of hydrogen is approximately:",
+    "options": ["$91.2\\text{ nm}$", "$121.6\\text{ nm}$", "$364.6\\text{ nm}$", "$656\\text{ nm}$"],
+    "correctIndex": 0,
+    "hint": "Shortest wavelength corresponds to $n_2 = \\infty \\to n_1 = 1$.",
+    "solutionSteps": [
+      "$\\lambda_{\\min} = \\frac{1}{R} = \\frac{1}{1.097 \\times 10^7} \\approx 91.2\\text{ nm}$."
+    ]
+  },
+  {
+    "id": "phy-an-013",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "Balmer Series Limit",
+    "status": "verified",
+    "stem": "The shortest wavelength in the Balmer series of hydrogen is approximately:",
+    "options": ["$91.2\\text{ nm}$", "$182.3\\text{ nm}$", "$364.6\\text{ nm}$", "$656.3\\text{ nm}$"],
+    "correctIndex": 2,
+    "hint": "Set $n_1 = 2$ and $n_2 = \\infty$ in Rydberg's formula.",
+    "solutionSteps": [
+      "$\\lambda_{\\min} = \\frac{4}{R} \\approx 364.6\\text{ nm}$."
+    ]
+  },
+  {
+    "id": "phy-an-014",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "Lyman Ratio",
+    "status": "verified",
+    "stem": "The ratio of the longest wavelength to the shortest wavelength in the Lyman series of hydrogen is:",
+    "options": ["$4 : 3$", "$3 : 4$", "$9 : 5$", "$5 : 4$"],
+    "correctIndex": 0,
+    "hint": "Compare $n = 2 \\to 1$ with $n = \\infty \\to 1$.",
+    "solutionSteps": [
+      "$\\frac{\\lambda_{\\max}}{\\lambda_{\\min}} = \\frac{1/1}{1/1 - 1/4} = \\frac{1}{3/4} = \\frac{4}{3}$."
+    ]
+  },
+  {
+    "id": "phy-an-015",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "Balmer Ratio",
+    "status": "verified",
+    "stem": "The ratio of the longest wavelength to the shortest wavelength in the Balmer series of hydrogen is:",
+    "options": ["$4 : 3$", "$9 : 5$", "$5 : 9$", "$27 : 5$"],
+    "correctIndex": 1,
+    "hint": "Compare $n = 3 \\to 2$ with $n = \\infty \\to 2$.",
+    "solutionSteps": [
+      "$\\frac{\\lambda_{\\max}}{\\lambda_{\\min}} = \\frac{1/4}{1/4 - 1/9} = \\frac{1/4}{5/36} = \\frac{9}{5}$."
+    ]
+  },
+  {
+    "id": "phy-an-016",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "Excitation Energy",
+    "status": "verified",
+    "stem": "The first excitation energy of a hydrogen atom ($n = 1 \\to n = 2$) is:",
+    "options": ["$3.4\\text{ eV}$", "$10.2\\text{ eV}$", "$12.09\\text{ eV}$", "$13.6\\text{ eV}$"],
+    "correctIndex": 1,
+    "hint": "Compute $E_2 - E_1$.",
+    "solutionSteps": [
+      "$\\Delta E = -3.4 - (-13.6) = 10.2\\text{ eV}$."
+    ]
+  },
+  {
+    "id": "phy-an-017",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "K and U in Bohr Orbit",
+    "status": "verified",
+    "stem": "In the ground state of hydrogen ($E = -13.6\\text{ eV}$), the kinetic energy $K$ and potential energy $U$ of the electron are:",
+    "options": [
+      "$K = +13.6\\text{ eV},\\, U = -27.2\\text{ eV}$",
+      "$K = -13.6\\text{ eV},\\, U = +27.2\\text{ eV}$",
+      "$K = +27.2\\text{ eV},\\, U = -13.6\\text{ eV}$",
+      "$K = +6.8\\text{ eV},\\, U = -20.4\\text{ eV}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember $K = -E$ and $U = 2E$.",
+    "solutionSteps": [
+      "$K = -(-13.6) = +13.6\\text{ eV}$ and $U = 2(-13.6) = -27.2\\text{ eV}$."
+    ]
+  },
+  {
+    "id": "phy-an-018",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "Hydrogen-like Ion",
+    "status": "verified",
+    "stem": "The ground-state energy of a doubly ionised lithium ion ($\\text{Li}^{2+}$, $Z = 3$) is:",
+    "options": ["$-40.8\\text{ eV}$", "$-54.4\\text{ eV}$", "$-81.6\\text{ eV}$", "$-122.4\\text{ eV}$"],
+    "correctIndex": 3,
+    "hint": "Multiply $-13.6\\text{ eV}$ by $Z^2 = 9$.",
+    "solutionSteps": [
+      "$E_1 = -13.6 \\times 3^2 = -122.4\\text{ eV}$."
+    ]
+  },
+  {
+    "id": "phy-an-019",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "Bohr Speed",
+    "status": "verified",
+    "stem": "The speed of an electron in the $n = 2$ orbit of hydrogen is approximately:",
+    "options": ["$5.45 \\times 10^5\\text{ m/s}$", "$1.09 \\times 10^6\\text{ m/s}$", "$2.18 \\times 10^6\\text{ m/s}$", "$4.36 \\times 10^6\\text{ m/s}$"],
+    "correctIndex": 1,
+    "hint": "Use $v_n = 2.18 \\times 10^6 / n\\text{ m/s}$.",
+    "solutionSteps": [
+      "$v_2 = \\frac{2.18 \\times 10^6}{2} = 1.09 \\times 10^6\\text{ m/s}$."
+    ]
+  },
+  {
+    "id": "phy-an-020",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "Nuclear Radius Value",
+    "status": "verified",
+    "stem": "Taking $R_0 = 1.2\\text{ fm}$, the approximate radius of an $^{27}\\text{Al}$ nucleus is:",
+    "options": ["$2.4\\text{ fm}$", "$3.6\\text{ fm}$", "$4.8\\text{ fm}$", "$6.0\\text{ fm}$"],
+    "correctIndex": 1,
+    "hint": "Compute $1.2 \\times 27^{1/3}$.",
+    "solutionSteps": [
+      "$R = 1.2 \\times 3 = 3.6\\text{ fm}$."
+    ]
+  },
+  {
+    "id": "phy-an-021",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "Spectral Lines",
+    "status": "verified",
+    "stem": "From the $n = 5$ excited state, how many distinct emission lines can a sample of hydrogen atoms produce?",
+    "options": ["$6$", "$8$", "$10$", "$12$"],
+    "correctIndex": 2,
+    "hint": "Use $n(n - 1)/2$.",
+    "solutionSteps": [
+      "$N = \\frac{5 \\times 4}{2} = 10$."
+    ]
+  },
+  {
+    "id": "phy-an-022",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "Binding Energy per Nucleon",
+    "status": "verified",
+    "stem": "The total binding energy of an $\\alpha$-particle ($^4\\text{He}$) is about $28.3\\text{ MeV}$. Its binding energy per nucleon is closest to:",
+    "options": ["$5.6\\text{ MeV}$", "$7.1\\text{ MeV}$", "$8.8\\text{ MeV}$", "$14.2\\text{ MeV}$"],
+    "correctIndex": 1,
+    "hint": "Divide total binding energy by mass number $A = 4$.",
+    "solutionSteps": [
+      "$BE/A = \\frac{28.3}{4} \\approx 7.08\\text{ MeV/nucleon}$."
+    ]
+  },
+  {
+    "id": "phy-an-023",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "Angular Momentum",
+    "status": "verified",
+    "stem": "In the $n = 3$ Bohr orbit, the orbital angular momentum of the electron is:",
+    "options": ["$\\frac{h}{2\\pi}$", "$\\frac{3h}{2\\pi}$", "$\\frac{3h}{\\pi}$", "$\\frac{9h}{2\\pi}$"],
+    "correctIndex": 1,
+    "hint": "Apply Bohr's quantization rule $L = nh / (2\\pi)$.",
+    "solutionSteps": [
+      "For $n = 3$, $L = \\frac{3h}{2\\pi}$."
+    ]
+  },
+  {
+    "id": "phy-an-024",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Medium",
+    "conceptTag": "Nuclear Stability",
+    "status": "verified",
+    "stem": "The binding energy per nucleon curve reaches its broad maximum of about $8.8\\text{ MeV}$ near:",
+    "options": ["$^4\\text{He}$", "$^{12}\\text{C}$", "$^{56}\\text{Fe}$", "$^{235}\\text{U}$"],
+    "correctIndex": 2,
+    "hint": "Medium-mass nuclei around iron are the most tightly bound.",
+    "solutionSteps": [
+      "The curve peaks near iron ($^{56}\\text{Fe}$) at roughly $8.8\\text{ MeV/nucleon}$."
+    ]
+  },
+  {
+    "id": "phy-an-025",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Hard",
+    "conceptTag": "Matching Transitions",
+    "status": "verified",
+    "stem": "Which transition in $\\text{He}^+$ ($Z = 2$) emits a photon with the EXACT same wavelength as the Lyman-$\\alpha$ ($n = 2 \\to 1$) transition in hydrogen?",
+    "options": ["$n = 2 \\to 1$", "$n = 3 \\to 2$", "$n = 4 \\to 2$", "$n = 6 \\to 3$"],
+    "correctIndex": 2,
+    "hint": "Scale both $n_1$ and $n_2$ by factor $Z = 2$.",
+    "solutionSteps": [
+      "Check $Z^2(1/n_1^2 - 1/n_2^2) = 4(1/4 - 1/16) = 1 - 1/4$, matching hydrogen $2 \\to 1$."
+    ]
+  },
+  {
+    "id": "phy-an-026",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Hard",
+    "conceptTag": "He+ Excited State",
+    "status": "verified",
+    "stem": "The energy of an electron in the first excited state ($n = 2$) of $\\text{He}^+$ ($Z = 2$) is:",
+    "options": ["$-3.4\\text{ eV}$", "$-6.8\\text{ eV}$", "$-13.6\\text{ eV}$", "$-54.4\\text{ eV}$"],
+    "correctIndex": 2,
+    "hint": "Compute $-13.6 \\times Z^2 / n^2$.",
+    "solutionSteps": [
+      "$E_2 = -13.6 \\times \\frac{2^2}{2^2} = -13.6\\text{ eV}$."
+    ]
+  },
+  {
+    "id": "phy-an-027",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Hard",
+    "conceptTag": "Closest Approach",
+    "status": "verified",
+    "stem": "A $5\\text{ MeV}$ $\\alpha$-particle approaches a gold nucleus ($Z = 79$) head-on. The distance of closest approach is closest to:",
+    "options": ["$15\\text{ fm}$", "$30\\text{ fm}$", "$45.5\\text{ fm}$", "$91\\text{ fm}$"],
+    "correctIndex": 2,
+    "hint": "Use $r_0 = \\frac{9\\times 10^9 \\times 2Ze^2}{K}$ with $K = 5\\text{ MeV} = 8\\times 10^{-13}\\text{ J}$.",
+    "solutionSteps": [
+      "$r_0 = \\frac{9 \\times 10^9 \\times 2 \\times 79 \\times 1.6 \\times 10^{-19}}{5 \\times 10^6} \\approx 4.55 \\times 10^{-14}\\text{ m} = 45.5\\text{ fm}$."
+    ]
+  },
+  {
+    "id": "phy-an-028",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Hard",
+    "conceptTag": "Balmer vs Lyman",
+    "status": "verified",
+    "stem": "In hydrogen, the ratio of the wavelength of the first Balmer line ($3 \\to 2$) to that of the first Lyman line ($2 \\to 1$) is:",
+    "options": ["$2.7$", "$4.0$", "$5.4$", "$9.0$"],
+    "correctIndex": 2,
+    "hint": "Divide $\\frac{36}{5R}$ by $\\frac{4}{3R}$.",
+    "solutionSteps": [
+      "$\\frac{\\lambda_{B\\alpha}}{\\lambda_{L\\alpha}} = \\frac{36/5}{4/3} = \\frac{27}{5} = 5.4$."
+    ]
+  },
+  {
+    "id": "phy-an-029",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Hard",
+    "conceptTag": "Fission Energy",
+    "status": "verified",
+    "stem": "If each $^{235}\\text{U}$ fission releases $200\\text{ MeV}$, the energy released by complete fission of $1\\text{ g}$ of $^{235}\\text{U}$ is closest to:",
+    "options": ["$8.2 \\times 10^7\\text{ J}$", "$8.2 \\times 10^{10}\\text{ J}$", "$2.0 \\times 10^{12}\\text{ J}$", "$6.0 \\times 10^{14}\\text{ J}$"],
+    "correctIndex": 1,
+    "hint": "Find nuclei count $N = \\frac{1}{235} N_A$, then multiply by $200\\text{ MeV}$ in joules.",
+    "solutionSteps": [
+      "$N = \\frac{6.022 \\times 10^{23}}{235} \\approx 2.56 \\times 10^{21}$ nuclei.",
+      "$E = 2.56 \\times 10^{21} \\times 200 \\times 10^6 \\times 1.6 \\times 10^{-19} \\approx 8.2 \\times 10^{10}\\text{ J}$."
+    ]
+  },
+  {
+    "id": "phy-an-030",
+    "subject": "physics",
+    "chapterSlug": "atoms-and-nuclei",
+    "difficulty": "Hard",
+    "conceptTag": "Excited State Ionisation",
+    "status": "verified",
+    "stem": "The minimum energy required to remove an electron from a hydrogen atom already in its first excited state ($n = 2$) is:",
+    "options": ["$1.51\\text{ eV}$", "$3.4\\text{ eV}$", "$10.2\\text{ eV}$", "$13.6\\text{ eV}$"],
+    "correctIndex": 1,
+    "hint": "It needs energy equal to $|E_2|$ to reach $E = 0$.",
+    "solutionSteps": [
+      "Since $E_2 = -3.4\\text{ eV}$, $3.4\\text{ eV}$ frees the electron completely."
+    ]
+  }
+]

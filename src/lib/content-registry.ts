@@ -6,6 +6,8 @@ import opticsChapter from "../../content/physics/ray-wave-optics/chapter.json";
 import opticsQuestions from "../../content/physics/ray-wave-optics/questions.json";
 import dualNatureChapter from "../../content/physics/dual-nature-of-matter/chapter.json";
 import dualNatureQuestions from "../../content/physics/dual-nature-of-matter/questions.json";
+import atomsNucleiChapter from "../../content/physics/atoms-and-nuclei/chapter.json";
+import atomsNucleiQuestions from "../../content/physics/atoms-and-nuclei/questions.json";
 
 // Register each new verified content pack here as we ship it.
 export const CONTENT_CHAPTERS_RAW: unknown[] = [
@@ -13,6 +15,7 @@ export const CONTENT_CHAPTERS_RAW: unknown[] = [
   currentElectricityChapter,
   opticsChapter,
   dualNatureChapter,
+  atomsNucleiChapter,
 ];
 
 export const CONTENT_QUESTIONS_RAW: unknown[] = [
@@ -20,4 +23,5 @@ export const CONTENT_QUESTIONS_RAW: unknown[] = [
   ...(Array.isArray(currentElectricityQuestions) ? currentElectricityQuestions : []),
   ...(Array.isArray(opticsQuestions) ? opticsQuestions : []),
   ...(Array.isArray(dualNatureQuestions) ? dualNatureQuestions : []),
+  ...(Array.isArray(atomsNucleiQuestions) ? atomsNucleiQuestions : []),
 ];
