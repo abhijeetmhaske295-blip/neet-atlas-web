@@ -4,6 +4,7 @@ import { Inter, Newsreader, JetBrains_Mono } from "next/font/google";
 import "katex/dist/katex.min.css";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
+import { SiteFooter } from "@/components/SiteFooter";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const newsreader = Newsreader({
@@ -45,6 +46,7 @@ export default function RootLayout({
             <span>Edition I · Free &amp; ad-free study index · Zero login required</span>
           </div>
         </footer>
+              <SiteFooter />
       </body>
     </html>
   );

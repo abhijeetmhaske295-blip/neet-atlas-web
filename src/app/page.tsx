@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { SUBJECTS } from "@/lib/subjects";
+import { HomeFaq } from "@/components/HomeFaq";
 
 export default function HomePage() {
   return (
@@ -123,6 +124,7 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+          <HomeFaq />
     </div>
   );
 }
