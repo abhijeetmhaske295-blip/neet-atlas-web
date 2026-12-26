@@ -1,0 +1,132 @@
+{
+  "subject": "physics",
+  "slug": "physics-thermodynamics",
+  "title": "Thermodynamics",
+  "classLevel": 11,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Zeroth & First Law of Thermodynamics",
+      "body": "The Zeroth Law defines thermal equilibrium and temperature. The First Law expresses energy conservation: $\\Delta Q = \\Delta U + \\Delta W$, where $\\Delta U = nC_V\\Delta T$ depends only on state (temperature), while $\\Delta Q$ and $\\Delta W = \\int P\\,dV$ depend on the path. Sign convention (Physics): work done *by* the gas is positive.",
+      "keyPoint": "In a cyclic process, $\\Delta U = 0$, so net heat absorbed equals net work done ($\\Delta Q = \\Delta W$)."
+    },
+    {
+      "heading": "Thermodynamic Processes on a P–V Diagram",
+      "body": "Compare the four standard paths from the same initial state: Isobaric ($P = \\text{const.}$, horizontal), Isochoric ($V = \\text{const.}$, vertical, $W = 0$), Isothermal ($PV = \\text{const.}$, $\\Delta U = 0$), and Adiabatic ($PV^\\gamma = \\text{const.}$, $\\Delta Q = 0$). The adiabatic curve is always steeper by a factor of $\\gamma$.",
+      "keyPoint": "Slope ratio: $(\\text{slope})_{\\text{adiabatic}} = \\gamma \\times (\\text{slope})_{\\text{isothermal}}$.",
+      "diagram": {
+        "src": "/diagrams/physics-thermodynamics/pt-pv-processes.webp",
+        "alt": "P-V diagram comparing isobaric, isothermal, adiabatic, and isochoric curves",
+        "caption": "Adiabatic expansion drops pressure faster than isothermal expansion."
+      }
+    },
+    {
+      "heading": "Carnot Cycle & Maximum Efficiency",
+      "body": "A Carnot engine operates reversibly between two temperatures $T_H$ (source) and $T_C$ (sink) using two isothermal and two adiabatic legs. Its efficiency $\\eta = 1 - T_C/T_H$ sets the absolute upper bound for any heat engine working between those temperatures. Always convert temperatures to **Kelvin**.",
+      "keyPoint": "Net work done in one cycle equals the area enclosed inside the P–V loop.",
+      "diagram": {
+        "src": "/diagrams/physics-thermodynamics/pt-carnot-cycle.webp",
+        "alt": "Carnot cycle P-V diagram showing two isotherms, two adiabats, and shaded net work",
+        "caption": "Reversible Carnot cycle enclosed area equals net work W."
+      }
+    },
+    {
+      "heading": "Heat Engines & Refrigerators (Second Law)",
+      "body": "The Second Law forbids converting $100\\%$ of absorbed heat into work continuously. For a heat engine, $\\eta = W/Q_H = 1 - Q_C/Q_H$. A refrigerator runs the cycle in reverse, removing $Q_C$ from the cold space using work $W$: coefficient of performance $\\beta = Q_C/W = Q_C/(Q_H - Q_C) = T_C/(T_H - T_C)$ for a Carnot refrigerator.",
+      "keyPoint": "Quick relation between $\\eta$ and $\\beta$: $\\beta = \\frac{1 - \\eta}{\\eta}$.",
+      "diagram": {
+        "src": "/diagrams/physics-thermodynamics/pt-heat-engine.webp",
+        "alt": "Energy flow schematic of a heat engine between hot and cold reservoirs",
+        "caption": "Heat engine absorbs Q_H, outputs W = Q_H − Q_C, rejects Q_C."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "First Law",
+        "tex": "\\Delta Q = \\Delta U + \\Delta W",
+        "note": "Physics sign convention"
+      },
+      {
+        "label": "Mayer's Relation",
+        "tex": "C_P - C_V = R",
+        "note": "Ideal gas"
+      },
+      {
+        "label": "Work (Isothermal)",
+        "tex": "W = nRT\\ln\\left(\\frac{V_2}{V_1}\\right)",
+        "note": "ΔU = 0"
+      },
+      {
+        "label": "Work (Adiabatic)",
+        "tex": "W = \\frac{nR(T_1 - T_2)}{\\gamma - 1}",
+        "note": "ΔQ = 0, TVᵞ⁻¹ = const."
+      },
+      {
+        "label": "Work (Isobaric)",
+        "tex": "W = P(V_2 - V_1) = nR\\Delta T",
+        "note": "Constant pressure"
+      },
+      {
+        "label": "Carnot Efficiency",
+        "tex": "\\eta = 1 - \\frac{T_C}{T_H}",
+        "note": "Temperatures MUST be in K"
+      },
+      {
+        "label": "Refrigerator COP",
+        "tex": "\\beta = \\frac{Q_C}{W} = \\frac{T_C}{T_H - T_C}",
+        "note": "β = (1−η)/η"
+      },
+      {
+        "label": "Adiabatic Slope",
+        "tex": "\\left(\\frac{dP}{dV}\\right)_{\\text{ad}} = \\gamma\\left(\\frac{dP}{dV}\\right)_{\\text{iso}}",
+        "note": "γ = C_P/C_V > 1"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Process",
+        "Constraint",
+        "Zero Term",
+        "Formula"
+      ],
+      "rows": [
+        [
+          "Isobaric",
+          "$P = \\text{const.}$",
+          "—",
+          "$W = P\\Delta V$"
+        ],
+        [
+          "Isochoric",
+          "$V = \\text{const.}$",
+          "$W = 0$",
+          "$\\Delta Q = \\Delta U$"
+        ],
+        [
+          "Isothermal",
+          "$T = \\text{const.}$",
+          "$\\Delta U = 0$",
+          "$\\Delta Q = W$"
+        ],
+        [
+          "Adiabatic",
+          "$Q = \\text{const.}$",
+          "$\\Delta Q = 0$",
+          "$W = -\\Delta U$"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Physics Part II — Class 11",
+    "chapterLabel": "Chapter 11: Thermodynamics",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "First law of thermodynamics and process-wise work formulas",
+      "Isothermal vs adiabatic P–V curves",
+      "Carnot engine efficiency and refrigerator COP"
+    ]
+  }
+}

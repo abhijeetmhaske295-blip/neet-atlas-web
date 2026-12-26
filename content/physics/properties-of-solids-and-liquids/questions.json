@@ -1,0 +1,403 @@
+[
+  {
+    "id": "phy-psl-001",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Easy",
+    "conceptTag": "Elasticity",
+    "status": "verified",
+    "stem": "The slope of the linear portion of a stress–strain curve represents:",
+    "options": [
+      "Bulk modulus",
+      "Young's modulus",
+      "Modulus of rigidity",
+      "Poisson's ratio"
+    ],
+    "correctIndex": 1,
+    "hint": "Stress / longitudinal strain = ?",
+    "solutionSteps": [
+      "Within the proportional limit, $Y = \\text{longitudinal stress} / \\text{longitudinal strain}$."
+    ]
+  },
+  {
+    "id": "phy-psl-002",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Easy",
+    "conceptTag": "Bernoulli",
+    "status": "verified",
+    "stem": "Water escapes from a tiny hole $5\\text{ m}$ below the free surface of an open tank ($g = 10\\text{ m/s}^2$). The speed of efflux is:",
+    "options": [
+      "$5\\text{ m/s}$",
+      "$10\\text{ m/s}$",
+      "$50\\text{ m/s}$",
+      "$100\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use Torricelli's theorem $v = \\sqrt{2gh}$.",
+    "solutionSteps": [
+      "$v = \\sqrt{2 \\times 10 \\times 5} = \\sqrt{100} = 10\\text{ m/s}$."
+    ]
+  },
+  {
+    "id": "phy-psl-003",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Medium",
+    "conceptTag": "Viscosity",
+    "status": "verified",
+    "stem": "If the radius of a spherical raindrop doubles, its terminal velocity becomes:",
+    "options": [
+      "2 times",
+      "4 times",
+      "8 times",
+      "Half"
+    ],
+    "correctIndex": 1,
+    "hint": "$v_T \\propto r^2$.",
+    "solutionSteps": [
+      "$(2r)^2 = 4r^2$, so terminal velocity increases by a factor of 4."
+    ]
+  },
+  {
+    "id": "phy-psl-004",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Medium",
+    "conceptTag": "Surface Tension",
+    "status": "verified",
+    "stem": "The excess pressure inside a soap bubble of radius $2\\text{ cm}$ and surface tension $T = 0.03\\text{ N/m}$ is:",
+    "options": [
+      "$1.5\\text{ Pa}$",
+      "$3\\text{ Pa}$",
+      "$6\\text{ Pa}$",
+      "$12\\text{ Pa}$"
+    ],
+    "correctIndex": 2,
+    "hint": "A soap bubble has 2 free surfaces: $\\Delta P = 4T/R$.",
+    "solutionSteps": [
+      "$\\Delta P = \\frac{4 \\times 0.03}{0.02} = 6\\text{ Pa}$."
+    ]
+  },
+  {
+    "id": "phy-psl-005",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Easy",
+    "conceptTag": "Surface Tension",
+    "status": "verified",
+    "stem": "The excess pressure inside an air bubble of radius $R$ submerged in a liquid of surface tension $T$ is:",
+    "options": [
+      "$T/R$",
+      "$2T/R$",
+      "$4T/R$",
+      "$8T/R$"
+    ],
+    "correctIndex": 1,
+    "hint": "Count how many air–liquid interfaces exist.",
+    "solutionSteps": [
+      "An air bubble inside a liquid has only one free surface, so $\\Delta P = 2T/R$."
+    ]
+  },
+  {
+    "id": "phy-psl-006",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Medium",
+    "conceptTag": "Capillarity",
+    "status": "verified",
+    "stem": "Water rises to $6\\text{ cm}$ in a capillary tube of radius $r$. In another tube of the same material with radius $r/2$, the rise is:",
+    "options": [
+      "$3\\text{ cm}$",
+      "$6\\text{ cm}$",
+      "$12\\text{ cm}$",
+      "$24\\text{ cm}$"
+    ],
+    "correctIndex": 2,
+    "hint": "By Jurin's law, $h \\propto 1/r$.",
+    "solutionSteps": [
+      "Halving the radius doubles the height: $h' = 2 \\times 6 = 12\\text{ cm}$."
+    ]
+  },
+  {
+    "id": "phy-psl-007",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Easy",
+    "conceptTag": "Continuity",
+    "status": "verified",
+    "stem": "Water flows at $2\\text{ m/s}$ through a pipe of cross-sectional area $4\\text{ cm}^2$. At a narrower section of area $1\\text{ cm}^2$, its speed is:",
+    "options": [
+      "$0.5\\text{ m/s}$",
+      "$2\\text{ m/s}$",
+      "$4\\text{ m/s}$",
+      "$8\\text{ m/s}$"
+    ],
+    "correctIndex": 3,
+    "hint": "$A_1 v_1 = A_2 v_2$.",
+    "solutionSteps": [
+      "$v_2 = (4 \\times 2)/1 = 8\\text{ m/s}$."
+    ]
+  },
+  {
+    "id": "phy-psl-008",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Easy",
+    "conceptTag": "Hydrostatics",
+    "status": "verified",
+    "stem": "The gauge pressure at a depth of $2\\text{ m}$ below the surface of water ($\\rho = 1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$) is:",
+    "options": [
+      "$2\\text{ kPa}$",
+      "$10\\text{ kPa}$",
+      "$20\\text{ kPa}$",
+      "$200\\text{ kPa}$"
+    ],
+    "correctIndex": 2,
+    "hint": "$P_{\\text{gauge}} = \\rho gh$.",
+    "solutionSteps": [
+      "$P = 1000 \\times 10 \\times 2 = 20{,}000\\text{ Pa} = 20\\text{ kPa}$."
+    ]
+  },
+  {
+    "id": "phy-psl-009",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Medium",
+    "conceptTag": "Elasticity",
+    "status": "verified",
+    "stem": "A wire of length $L$ and radius $r$ stretches by $x$ under a load $F$. Another wire of the same material with length $2L$ and radius $2r$ under the same load stretches by:",
+    "options": [
+      "$x/2$",
+      "$x$",
+      "$2x$",
+      "$4x$"
+    ],
+    "correctIndex": 0,
+    "hint": "$\\Delta L \\propto L / r^2$.",
+    "solutionSteps": [
+      "$\\frac{\\Delta L'}{x} = \\frac{2L}{L} \\cdot \\frac{r^2}{(2r)^2} = \\frac{2}{4} = \\frac{1}{2} \\implies \\Delta L' = x/2$."
+    ]
+  },
+  {
+    "id": "phy-psl-010",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Easy",
+    "conceptTag": "Elastic Energy",
+    "status": "verified",
+    "stem": "Elastic potential energy stored per unit volume of a stretched wire is:",
+    "options": [
+      "$\\frac{1}{2} Y (\\text{strain})$",
+      "$\\frac{1}{2} (\\text{stress})(\\text{strain})$",
+      "$(\\text{stress})(\\text{strain})$",
+      "$\\frac{1}{2} (\\text{stress})^2 Y$"
+    ],
+    "correctIndex": 1,
+    "hint": "Area under the stress–strain curve.",
+    "solutionSteps": [
+      "$u = \\frac{1}{2} \\times \\text{stress} \\times \\text{strain}$."
+    ]
+  },
+  {
+    "id": "phy-psl-011",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Medium",
+    "conceptTag": "Surface Tension",
+    "status": "verified",
+    "stem": "Two soap bubbles of radii $r_1 < r_2$ are connected via a narrow tube. Air will flow:",
+    "options": [
+      "From larger to smaller",
+      "From smaller to larger",
+      "Equally both ways",
+      "No flow occurs"
+    ],
+    "correctIndex": 1,
+    "hint": "Excess pressure is inversely proportional to radius.",
+    "solutionSteps": [
+      "Since $r_1 < r_2$, $P_1 = 4T/r_1 > P_2 = 4T/r_2$.",
+      "Air flows from higher pressure (smaller bubble) to lower pressure (larger bubble)."
+    ]
+  },
+  {
+    "id": "phy-psl-012",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Easy",
+    "conceptTag": "Viscosity",
+    "status": "verified",
+    "stem": "The viscosity of a liquid generally ______ with rise in temperature, while for a gas it ______:",
+    "options": [
+      "increases, decreases",
+      "decreases, increases",
+      "increases, increases",
+      "decreases, decreases"
+    ],
+    "correctIndex": 1,
+    "hint": "Cohesion dominates liquids; momentum transfer dominates gases.",
+    "solutionSteps": [
+      "Higher temperature weakens intermolecular cohesion in liquids ($\\eta$ drops) and increases molecular collisions in gases ($\\eta$ rises)."
+    ]
+  },
+  {
+    "id": "phy-psl-013",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Easy",
+    "conceptTag": "Bernoulli",
+    "status": "verified",
+    "stem": "Bernoulli's equation is a statement of conservation of:",
+    "options": [
+      "Mass",
+      "Linear momentum",
+      "Energy",
+      "Angular momentum"
+    ],
+    "correctIndex": 2,
+    "hint": "Each term has dimensions of energy per unit volume.",
+    "solutionSteps": [
+      "$P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{const.}$ expresses work-energy conservation for streamline flow."
+    ]
+  },
+  {
+    "id": "phy-psl-014",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Medium",
+    "conceptTag": "Surface Tension",
+    "status": "verified",
+    "stem": "A single drop of radius $R$ breaks into $8$ identical smaller droplets of radius $r$. The ratio $R/r$ is:",
+    "options": [
+      "$2$",
+      "$4$",
+      "$8$",
+      "$\\sqrt{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Total volume stays constant.",
+    "solutionSteps": [
+      "$\\frac{4}{3}\\pi R^3 = 8 \\cdot \\frac{4}{3}\\pi r^3 \\implies R^3 = 8r^3 \\implies R/r = 2$."
+    ]
+  },
+  {
+    "id": "phy-psl-015",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Easy",
+    "conceptTag": "Capillarity",
+    "status": "verified",
+    "stem": "Mercury depresses in a glass capillary tube because its angle of contact with glass is:",
+    "options": [
+      "$0^\\circ$",
+      "$< 90^\\circ$",
+      "$= 90^\\circ$",
+      "$> 90^\\circ$"
+    ],
+    "correctIndex": 3,
+    "hint": "Cohesion > adhesion gives obtuse angle.",
+    "solutionSteps": [
+      "For obtuse $\\theta$, $\\cos\\theta < 0$, so $h = \\frac{2T\\cos\\theta}{\\rho gr}$ is negative (capillary depression)."
+    ]
+  },
+  {
+    "id": "phy-psl-016",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Medium",
+    "conceptTag": "Elasticity",
+    "status": "verified",
+    "stem": "The bulk modulus of a perfectly rigid body is:",
+    "options": [
+      "Zero",
+      "Unity",
+      "Infinity",
+      "Negative"
+    ],
+    "correctIndex": 2,
+    "hint": "Volume change $\\Delta V = 0$.",
+    "solutionSteps": [
+      "$B = -P/(\\Delta V/V) \\to \\infty$ when $\\Delta V = 0$."
+    ]
+  },
+  {
+    "id": "phy-psl-017",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Hard",
+    "conceptTag": "Bernoulli",
+    "status": "verified",
+    "stem": "Air flows over the top of an aircraft wing at higher speed than below it. The resulting lift comes from:",
+    "options": [
+      "Higher pressure above the wing",
+      "Lower pressure above the wing",
+      "Higher density above the wing",
+      "Viscosity of air"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply Bernoulli's principle between top and bottom.",
+    "solutionSteps": [
+      "Higher speed above gives lower static pressure above, creating a net upward pressure difference."
+    ]
+  },
+  {
+    "id": "phy-psl-018",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Medium",
+    "conceptTag": "Surface Tension",
+    "status": "verified",
+    "stem": "Work done in blowing a soap bubble of radius $R$ from zero radius (surface tension $T$) is:",
+    "options": [
+      "$4\\pi R^2 T$",
+      "$8\\pi R^2 T$",
+      "$2\\pi R^2 T$",
+      "$\\frac{4}{3}\\pi R^3 T$"
+    ],
+    "correctIndex": 1,
+    "hint": "A soap bubble has 2 free surfaces.",
+    "solutionSteps": [
+      "$W = T \\times \\Delta A = T \\times 2(4\\pi R^2) = 8\\pi R^2 T$."
+    ]
+  },
+  {
+    "id": "phy-psl-019",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Easy",
+    "conceptTag": "Viscosity",
+    "status": "verified",
+    "stem": "The SI unit of coefficient of viscosity is:",
+    "options": [
+      "Poise",
+      "$\\text{Pa}\\cdot\\text{s}$",
+      "$\\text{N/m}$",
+      "$\\text{J/m}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "1 Pa·s = 10 poise.",
+    "solutionSteps": [
+      "From $F = 6\\pi\\eta r v$, $\\eta$ has SI unit $\\text{N}\\cdot\\text{s/m}^2 = \\text{Pa}\\cdot\\text{s}$."
+    ]
+  },
+  {
+    "id": "phy-psl-020",
+    "subject": "physics",
+    "chapterSlug": "properties-of-solids-and-liquids",
+    "difficulty": "Medium",
+    "conceptTag": "Elasticity",
+    "status": "verified",
+    "stem": "Which material is generally most elastic among the following?",
+    "options": [
+      "Rubber",
+      "Copper",
+      "Steel",
+      "Lead"
+    ],
+    "correctIndex": 2,
+    "hint": "Elasticity is measured by Young's modulus, not stretchiness.",
+    "solutionSteps": [
+      "Steel produces much smaller strain than rubber for the same stress, so it has a much higher Young's modulus."
+    ]
+  }
+]

@@ -1,0 +1,408 @@
+[
+  {
+    "id": "phy-wep-001",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Easy",
+    "conceptTag": "Work",
+    "status": "verified",
+    "stem": "A force of $10\\text{ N}$ acts at $60^\\circ$ to the horizontal and moves a block $5\\text{ m}$ horizontally. The work done is:",
+    "options": [
+      "$25\\text{ J}$",
+      "$50\\text{ J}$",
+      "$25\\sqrt{3}\\text{ J}$",
+      "$0\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $W = Fs\\cos\\theta$.",
+    "solutionSteps": [
+      "$W = 10 \\times 5 \\times \\cos 60^\\circ = 50 \\times 0.5 = 25\\text{ J}$."
+    ]
+  },
+  {
+    "id": "phy-wep-002",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Easy",
+    "conceptTag": "KE-Momentum",
+    "status": "verified",
+    "stem": "If the linear momentum of a body is increased by $100\\%$, its kinetic energy increases by:",
+    "options": [
+      "$100\\%$",
+      "$200\\%$",
+      "$300\\%$",
+      "$400\\%$"
+    ],
+    "correctIndex": 2,
+    "hint": "$K \\propto p^2$.",
+    "solutionSteps": [
+      "New momentum $p' = 2p$, so $K' = (2p)^2/(2m) = 4K$.",
+      "Increase $= K' - K = 3K = 300\\%$."
+    ]
+  },
+  {
+    "id": "phy-wep-003",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Medium",
+    "conceptTag": "Variable Force",
+    "status": "verified",
+    "stem": "A variable force $F = 3x\\text{ N}$ moves a particle from $x = 0$ to $x = 4\\text{ m}$. Work done by the force is:",
+    "options": [
+      "$12\\text{ J}$",
+      "$24\\text{ J}$",
+      "$36\\text{ J}$",
+      "$48\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Integrate $F(x)$ from 0 to 4.",
+    "solutionSteps": [
+      "$W = \\int_0^4 3x\\,dx = \\left[\\frac{3}{2}x^2\\right]_0^4 = \\frac{3}{2}(16) = 24\\text{ J}$."
+    ]
+  },
+  {
+    "id": "phy-wep-004",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Easy",
+    "conceptTag": "Spring Energy",
+    "status": "verified",
+    "stem": "A spring of force constant $k = 200\\text{ N/m}$ is compressed by $10\\text{ cm}$. Potential energy stored in it is:",
+    "options": [
+      "$0.5\\text{ J}$",
+      "$1.0\\text{ J}$",
+      "$2.0\\text{ J}$",
+      "$10\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Convert 10 cm to 0.1 m first.",
+    "solutionSteps": [
+      "$U = \\frac{1}{2}kx^2 = \\frac{1}{2}(200)(0.1)^2 = 1.0\\text{ J}$."
+    ]
+  },
+  {
+    "id": "phy-wep-005",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Medium",
+    "conceptTag": "Vertical Circle",
+    "status": "verified",
+    "stem": "A stone tied to a string of length $2\\text{ m}$ is whirled in a vertical circle ($g = 10\\text{ m/s}^2$). Minimum speed at the lowest point to complete the circle is:",
+    "options": [
+      "$\\sqrt{20}\\text{ m/s}$",
+      "$\\sqrt{60}\\text{ m/s}$",
+      "$10\\text{ m/s}$",
+      "$20\\text{ m/s}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Minimum bottom speed for a string is $\\sqrt{5gR}$.",
+    "solutionSteps": [
+      "$v_{\\min} = \\sqrt{5 \\times 10 \\times 2} = \\sqrt{100} = 10\\text{ m/s}$."
+    ]
+  },
+  {
+    "id": "phy-wep-006",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Easy",
+    "conceptTag": "Power",
+    "status": "verified",
+    "stem": "A motor pumps $1000\\text{ kg}$ of water per $10\\text{ s}$ to a height of $20\\text{ m}$ ($g = 10\\text{ m/s}^2$). Its power output is:",
+    "options": [
+      "$2\\text{ kW}$",
+      "$10\\text{ kW}$",
+      "$20\\text{ kW}$",
+      "$200\\text{ kW}$"
+    ],
+    "correctIndex": 2,
+    "hint": "$P = mgh/t$.",
+    "solutionSteps": [
+      "$P = (1000 \\times 10 \\times 20)/10 = 20{,}000\\text{ W} = 20\\text{ kW}$."
+    ]
+  },
+  {
+    "id": "phy-wep-007",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Medium",
+    "conceptTag": "Collisions",
+    "status": "verified",
+    "stem": "A ball is dropped from $16\\text{ m}$ onto a fixed horizontal floor with coefficient of restitution $e = 0.5$. The height after the first bounce is:",
+    "options": [
+      "$2\\text{ m}$",
+      "$4\\text{ m}$",
+      "$8\\text{ m}$",
+      "$12\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$h_1 = e^2 h_0$.",
+    "solutionSteps": [
+      "$h_1 = (0.5)^2 \\times 16 = 0.25 \\times 16 = 4\\text{ m}$."
+    ]
+  },
+  {
+    "id": "phy-wep-008",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Easy",
+    "conceptTag": "Work-Energy Theorem",
+    "status": "verified",
+    "stem": "A $2\\text{ kg}$ body speeds up from $2\\text{ m/s}$ to $6\\text{ m/s}$. The net work done on it is:",
+    "options": [
+      "$16\\text{ J}$",
+      "$32\\text{ J}$",
+      "$36\\text{ J}$",
+      "$40\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$W = \\frac{1}{2}m(v^2 - u^2)$.",
+    "solutionSteps": [
+      "$W = \\frac{1}{2}(2)(6^2 - 2^2) = 36 - 4 = 32\\text{ J}$."
+    ]
+  },
+  {
+    "id": "phy-wep-009",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Easy",
+    "conceptTag": "Conservative Forces",
+    "status": "verified",
+    "stem": "Which of the following forces is non-conservative?",
+    "options": [
+      "Gravitational force",
+      "Electrostatic force",
+      "Spring force",
+      "Kinetic friction"
+    ],
+    "correctIndex": 3,
+    "hint": "Work depends on the path taken.",
+    "solutionSteps": [
+      "Kinetic friction dissipates mechanical energy as heat; its work around a closed loop is non-zero."
+    ]
+  },
+  {
+    "id": "phy-wep-010",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Medium",
+    "conceptTag": "Collisions",
+    "status": "verified",
+    "stem": "A body of mass $m$ moving at velocity $v$ collides elastically head-on with an identical stationary body of mass $m$. After collision, their velocities are:",
+    "options": [
+      "$v/2, v/2$",
+      "$0, v$",
+      "$-v, 0$",
+      "$v, 0$"
+    ],
+    "correctIndex": 1,
+    "hint": "Equal masses in 1D elastic collisions swap velocities.",
+    "solutionSteps": [
+      "Conservation of $p$ and $K$ for $m_1 = m_2$ gives $v_1 = u_2 = 0$ and $v_2 = u_1 = v$."
+    ]
+  },
+  {
+    "id": "phy-wep-011",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Medium",
+    "conceptTag": "Work",
+    "status": "verified",
+    "stem": "Work done by the centripetal force on a body moving in a uniform circle is:",
+    "options": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "$mv^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Check the angle between force and velocity.",
+    "solutionSteps": [
+      "Centripetal force is always perpendicular to instantaneous displacement ($\\theta = 90^\\circ$).",
+      "Hence $W = Fs\\cos 90^\\circ = 0$."
+    ]
+  },
+  {
+    "id": "phy-wep-012",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Easy",
+    "conceptTag": "Energy Units",
+    "status": "verified",
+    "stem": "One kilowatt-hour ($1\\text{ kWh}$) is equal to:",
+    "options": [
+      "$3.6 \\times 10^5\\text{ J}$",
+      "$3.6 \\times 10^6\\text{ J}$",
+      "$3.6 \\times 10^7\\text{ J}$",
+      "$1000\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Multiply 1000 W by 3600 s.",
+    "solutionSteps": [
+      "$1\\text{ kWh} = 1000\\text{ J/s} \\times 3600\\text{ s} = 3.6 \\times 10^6\\text{ J}$."
+    ]
+  },
+  {
+    "id": "phy-wep-013",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Hard",
+    "conceptTag": "Collisions",
+    "status": "verified",
+    "stem": "A $2\\text{ kg}$ block moving at $6\\text{ m/s}$ collides and sticks to a stationary $4\\text{ kg}$ block. What is the loss of kinetic energy?",
+    "options": [
+      "$12\\text{ J}$",
+      "$24\\text{ J}$",
+      "$36\\text{ J}$",
+      "$18\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\Delta K = \\frac{1}{2}\\frac{m_1 m_2}{m_1 + m_2}(u_1 - u_2)^2$.",
+    "solutionSteps": [
+      "$\\Delta K = \\frac{1}{2} \\cdot \\frac{2 \\times 4}{2 + 4} \\cdot 6^2 = \\frac{4}{6} \\times 36 = 24\\text{ J}$."
+    ]
+  },
+  {
+    "id": "phy-wep-014",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Medium",
+    "conceptTag": "Vertical Circle",
+    "status": "verified",
+    "stem": "For a mass $m$ just completing a vertical circle with a light string, the difference between tension at the lowest point and highest point is:",
+    "options": [
+      "$2mg$",
+      "$4mg$",
+      "$5mg$",
+      "$6mg$"
+    ],
+    "correctIndex": 3,
+    "hint": "$T_{\\text{bot}} = 6mg$, $T_{\\text{top}} = 0$.",
+    "solutionSteps": [
+      "$T_{\\text{bot}} - T_{\\text{top}} = 6mg - 0 = 6mg$ (independent of speed as long as string stays taut)."
+    ]
+  },
+  {
+    "id": "phy-wep-015",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Medium",
+    "conceptTag": "Equilibrium",
+    "status": "verified",
+    "stem": "A particle is in stable equilibrium when its potential energy $U(x)$ satisfies:",
+    "options": [
+      "$dU/dx = 0,\\ d^2U/dx^2 < 0$",
+      "$dU/dx = 0,\\ d^2U/dx^2 > 0$",
+      "$dU/dx > 0,\\ d^2U/dx^2 = 0$",
+      "$dU/dx < 0,\\ d^2U/dx^2 > 0$"
+    ],
+    "correctIndex": 1,
+    "hint": "Stable equilibrium corresponds to a local minimum of $U(x)$.",
+    "solutionSteps": [
+      "Zero net force gives $dU/dx = 0$.",
+      "A minimum requires positive curvature: $d^2U/dx^2 > 0$."
+    ]
+  },
+  {
+    "id": "phy-wep-016",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Easy",
+    "conceptTag": "Power",
+    "status": "verified",
+    "stem": "A car moves at constant velocity $20\\text{ m/s}$ against a resistive force of $500\\text{ N}$. The engine power is:",
+    "options": [
+      "$10\\text{ kW}$",
+      "$25\\text{ W}$",
+      "$1\\text{ kW}$",
+      "$100\\text{ kW}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$P = Fv$.",
+    "solutionSteps": [
+      "$P = 500 \\times 20 = 10{,}000\\text{ W} = 10\\text{ kW}$."
+    ]
+  },
+  {
+    "id": "phy-wep-017",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Medium",
+    "conceptTag": "KE-Momentum",
+    "status": "verified",
+    "stem": "A light body and a heavy body have the same kinetic energy. Which has greater linear momentum?",
+    "options": [
+      "The light body",
+      "The heavy body",
+      "Both have equal momentum",
+      "Cannot be determined"
+    ],
+    "correctIndex": 1,
+    "hint": "$p = \\sqrt{2mK}$.",
+    "solutionSteps": [
+      "Since $K$ is the same, $p \\propto \\sqrt{m}$.",
+      "The heavier body has the greater momentum."
+    ]
+  },
+  {
+    "id": "phy-wep-018",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Medium",
+    "conceptTag": "Spring Energy",
+    "status": "verified",
+    "stem": "Two springs have constants $k_1$ and $k_2$ ($k_1 > k_2$). If they are stretched by the same force $F$, the work done is greater in:",
+    "options": [
+      "Spring 1",
+      "Spring 2",
+      "Equal in both",
+      "Zero in both"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $U = F^2/(2k)$.",
+    "solutionSteps": [
+      "For equal force, $U \\propto 1/k$.",
+      "Since $k_2 < k_1$, spring 2 stores more energy."
+    ]
+  },
+  {
+    "id": "phy-wep-019",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Hard",
+    "conceptTag": "Power",
+    "status": "verified",
+    "stem": "A body of mass $m$ starts from rest and accelerates under a constant power $P$. Its displacement $s$ varies with time $t$ as:",
+    "options": [
+      "$s \\propto t^{1/2}$",
+      "$s \\propto t$",
+      "$s \\propto t^{3/2}$",
+      "$s \\propto t^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Since $P = mv(dv/dt)$, $v \\propto t^{1/2}$.",
+    "solutionSteps": [
+      "Integrating $v^2 = (2P/m)t$ gives $v = \\sqrt{2P/m}\\,t^{1/2}$.",
+      "Integrating again gives $s \\propto t^{3/2}$."
+    ]
+  },
+  {
+    "id": "phy-wep-020",
+    "subject": "physics",
+    "chapterSlug": "work-energy-and-power",
+    "difficulty": "Easy",
+    "conceptTag": "Work",
+    "status": "verified",
+    "stem": "Work done by a force $\\vec{F} = (2\\hat{i} + 3\\hat{j})\\text{ N}$ in displacing a body by $\\vec{s} = (4\\hat{i} - 2\\hat{j})\\text{ m}$ is:",
+    "options": [
+      "$2\\text{ J}$",
+      "$14\\text{ J}$",
+      "$6\\text{ J}$",
+      "$-2\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the dot product $\\vec{F}\\cdot\\vec{s}$.",
+    "solutionSteps": [
+      "$W = (2)(4) + (3)(-2) = 8 - 6 = 2\\text{ J}$."
+    ]
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "subject": "physics",
+  "slug": "physics-and-measurement",
+  "title": "Physics and Measurement",
+  "classLevel": 11,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "SI Units, Dimensions & Principle of Homogeneity",
+      "body": "Physical quantities are expressed using 7 SI base units: length ($\\text{m}$), mass ($\\text{kg}$), time ($\\text{s}$), electric current ($\\text{A}$), temperature ($\\text{K}$), amount of substance ($\\text{mol}$), and luminous intensity ($\\text{cd}$). By the principle of homogeneity, only terms with identical dimensions can be added, subtracted, or equated.",
+      "keyPoint": "Dimensionally correct equations can still miss dimensionless constants (like $\\frac{1}{2}$ or $2\\pi$), so dimensional analysis checks consistency, not exact numeric factors."
+    },
+    {
+      "heading": "Significant Figures & Rounding Rules",
+      "body": "Significant figures communicate measurement precision. All non-zero digits and trapped zeros count. Leading zeros never count. Trailing zeros count only if a decimal point is present. In addition/subtraction, keep the fewest decimal places; in multiplication/division, keep the fewest significant figures.",
+      "keyPoint": "Scientific notation ($a \\times 10^b$) eliminates ambiguity in trailing zeros of whole numbers.",
+      "diagram": {
+        "src": "/diagrams/physics-and-measurement/pm-significant-figures.webp",
+        "alt": "Rules for counting significant figures with leading, trapped, non-zero, and trailing zero examples",
+        "caption": "Quick visual check for counting significant figures."
+      }
+    },
+    {
+      "heading": "Propagation of Errors",
+      "body": "Every measurement carries uncertainty. For sums or differences ($Z = A \\pm B$), maximum absolute errors add: $\\Delta Z = \\Delta A + \\Delta B$. For products, quotients, or powers ($Z = A^a B^b / C^c$), maximum fractional (or percentage) errors add weighted by their exponents.",
+      "keyPoint": "The quantity raised to the highest power dominates the percentage error in $Z$.",
+      "diagram": {
+        "src": "/diagrams/physics-and-measurement/pm-error-propagation.webp",
+        "alt": "Bar chart comparing percentage error contributions for exponents 1, 2, 3, and 1/2",
+        "caption": "Exponents multiply each variable's fractional error directly."
+      }
+    },
+    {
+      "heading": "Vernier Calipers & Screw Gauge",
+      "body": "Least count (LC) is the smallest value an instrument resolves. For a standard Vernier caliper where $10\\text{ VSD} = 9\\text{ MSD}$, $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD} = 0.1\\text{ mm} = 0.01\\text{ cm}$. For a screw gauge, $\\text{LC} = \\text{Pitch} / (\\text{number of circular scale divisions})$. Always subtract zero error with its proper sign.",
+      "keyPoint": "True Reading = Observed Reading − (Zero Error with sign).",
+      "diagram": {
+        "src": "/diagrams/physics-and-measurement/pm-vernier-caliper.webp",
+        "alt": "Vernier caliper schematic showing main scale reading 2.3 cm and 4th VSD coincidence",
+        "caption": "Reading = MSR + (VSR × LC)."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Force",
+        "tex": "[F] = [M^1 L^1 T^{-2}]",
+        "note": "Unit: newton (N)"
+      },
+      {
+        "label": "Energy / Work / Torque",
+        "tex": "[W] = [M^1 L^2 T^{-2}]",
+        "note": "Unit: joule (J) or N·m"
+      },
+      {
+        "label": "Gravitational Constant G",
+        "tex": "[G] = [M^{-1} L^3 T^{-2}]",
+        "note": "From F = Gm₁m₂/r²"
+      },
+      {
+        "label": "Planck's Constant h",
+        "tex": "[h] = [M^1 L^2 T^{-1}]",
+        "note": "Same as angular momentum"
+      },
+      {
+        "label": "Viscosity η",
+        "tex": "[\\eta] = [M^1 L^{-1} T^{-1}]",
+        "note": "From F = 6πηrv"
+      },
+      {
+        "label": "Power-law % Error",
+        "tex": "\\frac{\\Delta Z}{Z} = a\\frac{\\Delta A}{A} + b\\frac{\\Delta B}{B} + c\\frac{\\Delta C}{C}",
+        "note": "For Z = AᵃBᵇ / Cᶜ"
+      },
+      {
+        "label": "Vernier Least Count",
+        "tex": "\\text{LC} = 1\\,\\text{MSD} - 1\\,\\text{VSD}",
+        "note": "0.01 cm for 10 VSD = 9 MSD"
+      },
+      {
+        "label": "Screw Gauge Least Count",
+        "tex": "\\text{LC} = \\frac{\\text{Pitch}}{N_{\\text{CSD}}}",
+        "note": "0.01 mm for 1 mm pitch, 100 div"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Pair / Quantity",
+        "Dimensional Formula",
+        "NEET Note"
+      ],
+      "rows": [
+        [
+          "Planck's constant h & Angular momentum L",
+          "$[ML^2T^{-1}]$",
+          "Frequently asked identical pair"
+        ],
+        [
+          "Stress, Pressure, Elastic modulus",
+          "$[ML^{-1}T^{-2}]$",
+          "Same as energy density"
+        ],
+        [
+          "Work, Energy, Torque",
+          "$[ML^2T^{-2}]$",
+          "Torque is a vector; work is scalar"
+        ],
+        [
+          "Frequency & Velocity gradient",
+          "$[T^{-1}]$",
+          "Also matches angular speed $\\omega$"
+        ],
+        [
+          "$1/\\sqrt{\\mu_0\\varepsilon_0}$",
+          "$[LT^{-1}]$",
+          "Speed of light $c$"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Physics Part I — Class 11",
+    "chapterLabel": "Chapter 1: Units and Measurements",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "SI base units and derived dimensional formulas",
+      "Significant figures in arithmetic operations",
+      "Least count and zero-error correction in Vernier calipers and screw gauge"
+    ]
+  }
+}

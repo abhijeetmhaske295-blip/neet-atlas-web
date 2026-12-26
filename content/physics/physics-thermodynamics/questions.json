@@ -1,0 +1,406 @@
+[
+  {
+    "id": "phy-pt-001",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "First Law",
+    "status": "verified",
+    "stem": "A gas absorbs $200\\text{ J}$ of heat and does $80\\text{ J}$ of work. The change in its internal energy is:",
+    "options": [
+      "$280\\text{ J}$",
+      "$120\\text{ J}$",
+      "$-120\\text{ J}$",
+      "$80\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\Delta Q = \\Delta U + \\Delta W$.",
+    "solutionSteps": [
+      "$\\Delta U = \\Delta Q - \\Delta W = 200 - 80 = 120\\text{ J}$."
+    ]
+  },
+  {
+    "id": "phy-pt-002",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Carnot Efficiency",
+    "status": "verified",
+    "stem": "A Carnot engine operates between $600\\text{ K}$ and $300\\text{ K}$. Its efficiency is:",
+    "options": [
+      "$25\\%$",
+      "$50\\%$",
+      "$75\\%$",
+      "$100\\%$"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\eta = 1 - T_C/T_H$.",
+    "solutionSteps": [
+      "$\\eta = 1 - 300/600 = 0.5 = 50\\%$."
+    ]
+  },
+  {
+    "id": "phy-pt-003",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Carnot Efficiency",
+    "status": "verified",
+    "stem": "A Carnot engine works between $227^\\circ\\text{C}$ and $27^\\circ\\text{C}$. If it absorbs $500\\text{ J}$ from the source, work done per cycle is:",
+    "options": [
+      "$100\\text{ J}$",
+      "$200\\text{ J}$",
+      "$300\\text{ J}$",
+      "$400\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Convert both temperatures to Kelvin first!",
+    "solutionSteps": [
+      "$T_H = 500\\text{ K}$, $T_C = 300\\text{ K}$.",
+      "$\\eta = 1 - 300/500 = 0.4$.",
+      "$W = \\eta Q_H = 0.4 \\times 500 = 200\\text{ J}$."
+    ]
+  },
+  {
+    "id": "phy-pt-004",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Processes",
+    "status": "verified",
+    "stem": "In an isochoric process, the work done by the gas is:",
+    "options": [
+      "$P\\Delta V$",
+      "$nR\\Delta T$",
+      "Zero",
+      "$nRT\\ln(V_2/V_1)$"
+    ],
+    "correctIndex": 2,
+    "hint": "Volume does not change.",
+    "solutionSteps": [
+      "Since $dV = 0$, $W = \\int P\\,dV = 0$."
+    ]
+  },
+  {
+    "id": "phy-pt-005",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Processes",
+    "status": "verified",
+    "stem": "For an ideal gas undergoing an isothermal expansion, which statement is true?",
+    "options": [
+      "$\\Delta Q = 0$",
+      "$\\Delta U = 0$",
+      "$W = 0$",
+      "$P = \\text{const.}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Internal energy of an ideal gas depends only on $T$.",
+    "solutionSteps": [
+      "Constant $T$ gives $\\Delta U = 0$, so $\\Delta Q = W$."
+    ]
+  },
+  {
+    "id": "phy-pt-006",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "P-V Slope",
+    "status": "verified",
+    "stem": "At any point on a $P$–$V$ diagram, the ratio of the slope of an adiabatic curve to an isothermal curve is:",
+    "options": [
+      "$1/\\gamma$",
+      "$\\gamma$",
+      "$\\gamma - 1$",
+      "$\\gamma^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare $-\\gamma P/V$ with $-P/V$.",
+    "solutionSteps": [
+      "Ratio $= \\frac{-\\gamma P/V}{-P/V} = \\gamma$ (always $> 1$)."
+    ]
+  },
+  {
+    "id": "phy-pt-007",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Refrigerator",
+    "status": "verified",
+    "stem": "A Carnot refrigerator works between $270\\text{ K}$ and $300\\text{ K}$. Its coefficient of performance $\\beta$ is:",
+    "options": [
+      "$3$",
+      "$6$",
+      "$9$",
+      "$10$"
+    ],
+    "correctIndex": 2,
+    "hint": "$\\beta = T_C/(T_H - T_C)$.",
+    "solutionSteps": [
+      "$\\beta = \\frac{270}{300 - 270} = \\frac{270}{30} = 9$."
+    ]
+  },
+  {
+    "id": "phy-pt-008",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Engine–Refrigerator",
+    "status": "verified",
+    "stem": "If the efficiency of a Carnot engine is $25\\%$, the coefficient of performance of the same cycle run as a refrigerator is:",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\beta = (1 - \\eta)/\\eta$.",
+    "solutionSteps": [
+      "$\\beta = (1 - 0.25)/0.25 = 0.75/0.25 = 3$."
+    ]
+  },
+  {
+    "id": "phy-pt-009",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Cyclic Process",
+    "status": "verified",
+    "stem": "In a complete cyclic process, the change in internal energy $\\Delta U$ of the working substance is:",
+    "options": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Equal to $Q_H$"
+    ],
+    "correctIndex": 2,
+    "hint": "Internal energy is a state function.",
+    "solutionSteps": [
+      "Returning to the initial state gives $\\Delta U = 0$."
+    ]
+  },
+  {
+    "id": "phy-pt-010",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Laws",
+    "status": "verified",
+    "stem": "The concept of temperature is established by which law of thermodynamics?",
+    "options": [
+      "Zeroth law",
+      "First law",
+      "Second law",
+      "Third law"
+    ],
+    "correctIndex": 0,
+    "hint": "Deals with thermal equilibrium.",
+    "solutionSteps": [
+      "The Zeroth Law defines thermal equilibrium and enables thermometry."
+    ]
+  },
+  {
+    "id": "phy-pt-011",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Mayer's Relation",
+    "status": "verified",
+    "stem": "For one mole of an ideal gas, the relation between molar specific heats is:",
+    "options": [
+      "$C_P + C_V = R$",
+      "$C_P - C_V = R$",
+      "$C_V - C_P = R$",
+      "$C_P / C_V = R$"
+    ],
+    "correctIndex": 1,
+    "hint": "Applies in molar SI units.",
+    "solutionSteps": [
+      "By Mayer's relation, $C_P - C_V = R$."
+    ]
+  },
+  {
+    "id": "phy-pt-012",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Adiabatic Process",
+    "status": "verified",
+    "stem": "A gas expands adiabatically. Its internal energy:",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Remains constant",
+      "Becomes zero"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\Delta Q = 0$ so $\\Delta U = -W$.",
+    "solutionSteps": [
+      "During expansion, work done by gas $W > 0$, so $\\Delta U < 0$ (temperature drops)."
+    ]
+  },
+  {
+    "id": "phy-pt-013",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Hard",
+    "conceptTag": "Processes",
+    "status": "verified",
+    "stem": "Which process does the most work when an ideal gas expands from volume $V_1$ to $V_2$ starting from the same $(P_1, V_1)$?",
+    "options": [
+      "Adiabatic",
+      "Isothermal",
+      "Isobaric",
+      "All equal"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare the area under each curve from $V_1$ to $V_2$.",
+    "solutionSteps": [
+      "On a $P$–$V$ graph, the horizontal isobaric curve stays highest, enclosing the largest area: $W_{\\text{isobaric}} > W_{\\text{isothermal}} > W_{\\text{adiabatic}}$."
+    ]
+  },
+  {
+    "id": "phy-pt-014",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "First Law",
+    "status": "verified",
+    "stem": "The first law of thermodynamics is a restatement of conservation of:",
+    "options": [
+      "Charge",
+      "Momentum",
+      "Energy",
+      "Mass"
+    ],
+    "correctIndex": 2,
+    "hint": "Heat, internal energy, and work are all forms of energy.",
+    "solutionSteps": [
+      "$\\Delta Q = \\Delta U + \\Delta W$ tracks energy transfer and storage."
+    ]
+  },
+  {
+    "id": "phy-pt-015",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Isobaric Process",
+    "status": "verified",
+    "stem": "In an isobaric expansion of $2\\text{ mol}$ of an ideal gas by $\\Delta T = 50\\text{ K}$ ($R = 8.3\\text{ J/mol}\\cdot\\text{K}$), the work done is:",
+    "options": [
+      "$415\\text{ J}$",
+      "$830\\text{ J}$",
+      "$1660\\text{ J}$",
+      "$200\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$W = nR\\Delta T$.",
+    "solutionSteps": [
+      "$W = 2 \\times 8.3 \\times 50 = 830\\text{ J}$."
+    ]
+  },
+  {
+    "id": "phy-pt-016",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Carnot Cycle",
+    "status": "verified",
+    "stem": "A Carnot cycle consists of:",
+    "options": [
+      "Two isobaric and two isochoric processes",
+      "Two isothermal and two adiabatic processes",
+      "Two isothermal and two isobaric processes",
+      "Four adiabatic processes"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the four legs of the Carnot loop.",
+    "solutionSteps": [
+      "1→2 isothermal, 2→3 adiabatic, 3→4 isothermal, 4→1 adiabatic."
+    ]
+  },
+  {
+    "id": "phy-pt-017",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Carnot Efficiency",
+    "status": "verified",
+    "stem": "To achieve $100\\%$ efficiency in a Carnot engine, the sink temperature $T_C$ must be:",
+    "options": [
+      "$0^\\circ\\text{C}$",
+      "$0\\text{ K}$",
+      "$T_H$",
+      "$T_H/2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Set $\\eta = 1 - T_C/T_H = 1$.",
+    "solutionSteps": [
+      "$T_C/T_H = 0 \\implies T_C = 0\\text{ K}$ (unattainable in practice)."
+    ]
+  },
+  {
+    "id": "phy-pt-018",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Carnot Efficiency",
+    "status": "verified",
+    "stem": "The efficiency of a Carnot engine depends only on:",
+    "options": [
+      "Nature of the working gas",
+      "Mass of the working gas",
+      "Source and sink temperatures",
+      "Volume of the cylinder"
+    ],
+    "correctIndex": 2,
+    "hint": "Inspect $\\eta = 1 - T_C/T_H$.",
+    "solutionSteps": [
+      "It depends solely on the absolute temperatures of the hot and cold reservoirs."
+    ]
+  },
+  {
+    "id": "phy-pt-019",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Hard",
+    "conceptTag": "Carnot Efficiency",
+    "status": "verified",
+    "stem": "A Carnot engine has efficiency $40\\%$ with sink at $300\\text{ K}$. To raise efficiency to $50\\%$, by how much must the source temperature be raised?",
+    "options": [
+      "$50\\text{ K}$",
+      "$100\\text{ K}$",
+      "$150\\text{ K}$",
+      "$200\\text{ K}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $T_H$ for both efficiencies at fixed $T_C = 300\\text{ K}$.",
+    "solutionSteps": [
+      "For $40\\%$: $300/T_H = 0.6 \\implies T_H = 500\\text{ K}$.",
+      "For $50\\%$: $300/T_H' = 0.5 \\implies T_H' = 600\\text{ K}$.",
+      "Increase $= 600 - 500 = 100\\text{ K}$."
+    ]
+  },
+  {
+    "id": "phy-pt-020",
+    "subject": "physics",
+    "chapterSlug": "physics-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Second Law",
+    "status": "verified",
+    "stem": "The area enclosed by a clockwise loop on a $P$–$V$ diagram represents:",
+    "options": [
+      "Zero work",
+      "Positive work done by the gas",
+      "Work done on the gas",
+      "Internal energy change"
+    ],
+    "correctIndex": 1,
+    "hint": "Expansion happens at higher pressure than compression.",
+    "solutionSteps": [
+      "A clockwise cycle does net positive work ($W > 0$, heat engine)."
+    ]
+  }
+]

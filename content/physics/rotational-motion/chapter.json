@@ -1,0 +1,132 @@
+{
+  "subject": "physics",
+  "slug": "rotational-motion",
+  "title": "System of Particles and Rotational Motion",
+  "classLevel": 11,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Center of Mass & Torque",
+      "body": "The center of mass position is $\\vec{R}_{\\text{cm}} = \\frac{\\sum m_i \\vec{r}_i}{\\sum m_i}$. Without external force, the CM moves at constant velocity. Torque about an axis is $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$ ($\\tau = rF\\sin\\theta$) and drives angular acceleration via $\\tau = I\\alpha$.",
+      "keyPoint": "Internal forces can never shift the center of mass of an isolated system."
+    },
+    {
+      "heading": "Moment of Inertia & Axis Theorems",
+      "body": "Moment of inertia ($I = \\sum m_i r_i^2$) is the rotational analogue of mass and depends on axis location. By the Parallel Axis Theorem, $I = I_{\\text{cm}} + Md^2$. By the Perpendicular Axis Theorem (for planar laminas only), $I_z = I_x + I_y$.",
+      "keyPoint": "Always remember: $I_{\\text{cm}}$ is the minimum moment of inertia among all parallel axes.",
+      "diagram": {
+        "src": "/diagrams/rotational-motion/rm-parallel-axis.webp",
+        "alt": "Schematic showing parallel axis theorem I = Icm + Md^2 on a rigid body",
+        "caption": "Parallel axis theorem shifts inertia away from the CM axis."
+      }
+    },
+    {
+      "heading": "Standard Rigid Body Inertias",
+      "body": "Memorize the coefficient $k$ in $I = kMR^2$ (or $kML^2$ for rods): Ring $= 1$, Hollow sphere $= 2/3$, Disc/solid cylinder $= 1/2$, Solid sphere $= 2/5$. For a thin uniform rod about its perpendicular axis, $I = ML^2/12$ through the center and $ML^2/3$ through one end.",
+      "keyPoint": "Mass placed farther from the axis produces a larger moment of inertia.",
+      "diagram": {
+        "src": "/diagrams/rotational-motion/rm-moment-of-inertia.webp",
+        "alt": "Horizontal bar chart comparing moment of inertia factors for standard rigid bodies",
+        "caption": "Comparison of standard moment-of-inertia coefficients."
+      }
+    },
+    {
+      "heading": "Angular Momentum & Pure Rolling",
+      "body": "Angular momentum $\\vec{L} = \\vec{r} \\times \\vec{p} = I\\omega$ is conserved when net external torque is zero ($I_1\\omega_1 = I_2\\omega_2$). In pure rolling without slipping, $v_{\\text{cm}} = R\\omega$ and total kinetic energy is $K = \\frac{1}{2}mv^2\\left(1 + \\frac{I}{mR^2}\\right)$. On an incline, bodies with smaller $I/(mR^2)$ accelerate faster.",
+      "keyPoint": "Race down an incline: Solid sphere wins > Disc > Hollow sphere > Ring.",
+      "diagram": {
+        "src": "/diagrams/rotational-motion/rm-rolling-incline.webp",
+        "alt": "Free-body diagram of a sphere rolling without slipping down an inclined plane",
+        "caption": "Static friction acts up the incline to provide rolling torque."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Center of Mass",
+        "tex": "x_{\\text{cm}} = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}",
+        "note": "Closer to heavier mass"
+      },
+      {
+        "label": "Torque",
+        "tex": "\\vec{\\tau} = \\vec{r} \\times \\vec{F} = I\\vec{\\alpha}",
+        "note": "Rotational analogue of F = ma"
+      },
+      {
+        "label": "Parallel Axis Theorem",
+        "tex": "I = I_{\\text{cm}} + Md^2",
+        "note": "Valid for any rigid body"
+      },
+      {
+        "label": "Perpendicular Axis",
+        "tex": "I_z = I_x + I_y",
+        "note": "Flat planar bodies only"
+      },
+      {
+        "label": "Angular Momentum",
+        "tex": "L = I\\omega = \\text{const.}",
+        "note": "When τ_ext = 0"
+      },
+      {
+        "label": "Rolling KE",
+        "tex": "K = \\frac{1}{2}mv^2\\left(1 + \\frac{k^2}{R^2}\\right)",
+        "note": "I = mk²"
+      },
+      {
+        "label": "Rolling Incline Accel.",
+        "tex": "a = \\frac{g\\sin\\theta}{1 + I/(mR^2)}",
+        "note": "Independent of mass & radius"
+      },
+      {
+        "label": "Rotational Power",
+        "tex": "P = \\tau\\omega",
+        "note": "Analogue of P = Fv"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Rolling Body",
+        "$I / (mR^2)$",
+        "Incline Acceleration $a$",
+        "Speed Ratio $K_{\\text{rot}}/K_{\\text{tot}}$"
+      ],
+      "rows": [
+        [
+          "Solid sphere",
+          "$2/5$",
+          "$\\frac{5}{7}g\\sin\\theta$",
+          "$2/7$"
+        ],
+        [
+          "Disc / solid cylinder",
+          "$1/2$",
+          "$\\frac{2}{3}g\\sin\\theta$",
+          "$1/3$"
+        ],
+        [
+          "Hollow sphere",
+          "$2/3$",
+          "$\\frac{3}{5}g\\sin\\theta$",
+          "$2/5$"
+        ],
+        [
+          "Ring / hollow cylinder",
+          "$1$",
+          "$\\frac{1}{2}g\\sin\\theta$",
+          "$1/2$"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Physics Part I — Class 11",
+    "chapterLabel": "Chapter 6: System of Particles and Rotational Motion",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Center of mass of two-particle and symmetric systems",
+      "Moment of inertia theorems and standard rigid bodies",
+      "Conservation of angular momentum and rolling motion"
+    ]
+  }
+}
