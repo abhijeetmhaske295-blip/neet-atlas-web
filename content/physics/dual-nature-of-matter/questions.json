@@ -1,0 +1,472 @@
+[
+  {
+    "id": "phy-dn-001",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Easy",
+    "conceptTag": "Einstein Equation",
+    "status": "verified",
+    "stem": "Light of wavelength $400\\text{ nm}$ strikes a metal of work function $2.0\\text{ eV}$. Using $hc = 1240\\text{ eV}\\cdot\\text{nm}$, the maximum kinetic energy of photoelectrons is:",
+    "options": ["$0.9\\text{ eV}$", "$1.1\\text{ eV}$", "$2.0\\text{ eV}$", "$3.1\\text{ eV}$"],
+    "correctIndex": 1,
+    "hint": "Find photon energy $E = 1240/400\\text{ eV}$, then subtract $\\phi_0$.",
+    "solutionSteps": [
+      "Photon energy $E = \\frac{1240}{400} = 3.1\\text{ eV}$.",
+      "$K_{\\max} = E - \\phi_0 = 3.1 - 2.0 = 1.1\\text{ eV}$."
+    ]
+  },
+  {
+    "id": "phy-dn-002",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Easy",
+    "conceptTag": "Threshold Wavelength",
+    "status": "verified",
+    "stem": "A metal has a work function of $2.48\\text{ eV}$. Using $hc = 1240\\text{ eV}\\cdot\\text{nm}$, its threshold wavelength is:",
+    "options": ["$250\\text{ nm}$", "$400\\text{ nm}$", "$500\\text{ nm}$", "$620\\text{ nm}$"],
+    "correctIndex": 2,
+    "hint": "Apply $\\lambda_0 = hc / \\phi_0$.",
+    "solutionSteps": [
+      "$\\lambda_0 = \\frac{1240}{2.48} = 500\\text{ nm}$."
+    ]
+  },
+  {
+    "id": "phy-dn-003",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Easy",
+    "conceptTag": "Electron de Broglie",
+    "status": "verified",
+    "stem": "An electron is accelerated from rest through a potential difference of $100\\text{ V}$. Its de Broglie wavelength is approximately:",
+    "options": ["$0.012\\text{ nm}$", "$0.123\\text{ nm}$", "$1.227\\text{ nm}$", "$12.3\\text{ nm}$"],
+    "correctIndex": 1,
+    "hint": "Use the electron shortcut $\\lambda \\approx 1.227 / \\sqrt{V}\\text{ nm}$.",
+    "solutionSteps": [
+      "$\\lambda = \\frac{1.227}{\\sqrt{100}} = \\frac{1.227}{10} \\approx 0.123\\text{ nm}$."
+    ]
+  },
+  {
+    "id": "phy-dn-004",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Easy",
+    "conceptTag": "Intensity Effect",
+    "status": "verified",
+    "stem": "In the photoelectric effect, increasing the intensity of incident light (above threshold frequency) while keeping frequency fixed causes:",
+    "options": [
+      "Both saturation current and stopping potential to increase",
+      "Saturation current to increase, stopping potential unchanged",
+      "Stopping potential to increase, saturation current unchanged",
+      "No change in either quantity"
+    ],
+    "correctIndex": 1,
+    "hint": "Intensity controls photon count per second, not energy per photon.",
+    "solutionSteps": [
+      "More photons per second eject more electrons per second, raising saturation current.",
+      "Each photon still has the same energy $h\\nu$, so $K_{\\max}$ and $V_0$ stay unchanged."
+    ]
+  },
+  {
+    "id": "phy-dn-005",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Easy",
+    "conceptTag": "Graph Slope",
+    "status": "verified",
+    "stem": "The slope of the stopping potential ($V_0$) versus frequency ($\\nu$) graph for any metal is equal to:",
+    "options": ["$h$", "$e/h$", "$h/e$", "$hc$"],
+    "correctIndex": 2,
+    "hint": "Rearrange $eV_0 = h\\nu - \\phi_0$ into $y = mx + c$ form.",
+    "solutionSteps": [
+      "$V_0 = \\left(\\frac{h}{e}\\right)\\nu - \\frac{\\phi_0}{e}$, so the slope is $\\frac{h}{e}$ (universal constant)."
+    ]
+  },
+  {
+    "id": "phy-dn-006",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Easy",
+    "conceptTag": "Matter Waves",
+    "status": "verified",
+    "stem": "If a particle's momentum is doubled, its de Broglie wavelength becomes:",
+    "options": ["Four times", "Double", "Half", "One-fourth"],
+    "correctIndex": 2,
+    "hint": "$\\lambda = h/p$ is inversely proportional to momentum.",
+    "solutionSteps": [
+      "$\\lambda' = \\frac{h}{2p} = \\frac{\\lambda}{2}$."
+    ]
+  },
+  {
+    "id": "phy-dn-007",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Easy",
+    "conceptTag": "Photon Properties",
+    "status": "verified",
+    "stem": "Which statement about photons is FALSE?",
+    "options": [
+      "They are electrically neutral",
+      "They have zero rest mass",
+      "They travel at speed $c$ in vacuum",
+      "They are deflected by electric fields"
+    ],
+    "correctIndex": 3,
+    "hint": "Neutral particles experience zero electrostatic force.",
+    "solutionSteps": [
+      "Photons carry no electric charge, so they are NOT deflected by electric or magnetic fields."
+    ]
+  },
+  {
+    "id": "phy-dn-008",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Easy",
+    "conceptTag": "Stopping Potential",
+    "status": "verified",
+    "stem": "If the stopping potential in a photoelectric experiment is $3\\text{ V}$, the maximum kinetic energy of emitted electrons in joules is:",
+    "options": ["$1.6 \\times 10^{-19}\\text{ J}$", "$3.2 \\times 10^{-19}\\text{ J}$", "$4.8 \\times 10^{-19}\\text{ J}$", "$6.4 \\times 10^{-19}\\text{ J}$"],
+    "correctIndex": 2,
+    "hint": "Use $K_{\\max} = eV_0$.",
+    "solutionSteps": [
+      "$K_{\\max} = 3 \\times 1.6 \\times 10^{-19} = 4.8 \\times 10^{-19}\\text{ J}$."
+    ]
+  },
+  {
+    "id": "phy-dn-009",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Easy",
+    "conceptTag": "Photon Energy",
+    "status": "verified",
+    "stem": "A photon of energy $6.2\\text{ eV}$ has a wavelength of approximately (take $hc = 1240\\text{ eV}\\cdot\\text{nm}$):",
+    "options": ["$100\\text{ nm}$", "$200\\text{ nm}$", "$310\\text{ nm}$", "$400\\text{ nm}$"],
+    "correctIndex": 1,
+    "hint": "Use $\\lambda(\\text{nm}) = 1240 / E(\\text{eV})$.",
+    "solutionSteps": [
+      "$\\lambda = \\frac{1240}{6.2} = 200\\text{ nm}$."
+    ]
+  },
+  {
+    "id": "phy-dn-010",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Easy",
+    "conceptTag": "Threshold Wavelength",
+    "status": "verified",
+    "stem": "A metal surface has a work function of $3.1\\text{ eV}$. The longest wavelength capable of emitting photoelectrons is:",
+    "options": ["$300\\text{ nm}$", "$400\\text{ nm}$", "$500\\text{ nm}$", "$620\\text{ nm}$"],
+    "correctIndex": 1,
+    "hint": "Longest wavelength corresponds to threshold wavelength $\\lambda_0 = 1240/\\phi_0$.",
+    "solutionSteps": [
+      "$\\lambda_0 = \\frac{1240}{3.1} = 400\\text{ nm}$."
+    ]
+  },
+  {
+    "id": "phy-dn-011",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "Photon Flux",
+    "status": "verified",
+    "stem": "A $1\\text{ mW}$ monochromatic source emits light of wavelength $620\\text{ nm}$. Taking $hc = 1240\\text{ eV}\\cdot\\text{nm}$, the number of photons emitted per second is closest to:",
+    "options": ["$1.5 \\times 10^{15}$", "$3.1 \\times 10^{15}$", "$6.2 \\times 10^{15}$", "$3.1 \\times 10^{18}$"],
+    "correctIndex": 1,
+    "hint": "Each $620\\text{ nm}$ photon has energy $2\\text{ eV} = 3.2 \\times 10^{-19}\\text{ J}$.",
+    "solutionSteps": [
+      "$E_{\\text{photon}} = \\frac{1240}{620} = 2\\text{ eV} = 3.2 \\times 10^{-19}\\text{ J}$.",
+      "$n = \\frac{10^{-3}}{3.2 \\times 10^{-19}} \\approx 3.1 \\times 10^{15}\\text{ s}^{-1}$."
+    ]
+  },
+  {
+    "id": "phy-dn-012",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "Electron de Broglie",
+    "status": "verified",
+    "stem": "An electron accelerated through $400\\text{ V}$ has a de Broglie wavelength closest to:",
+    "options": ["$0.031\\text{ nm}$", "$0.061\\text{ nm}$", "$0.123\\text{ nm}$", "$0.245\\text{ nm}$"],
+    "correctIndex": 1,
+    "hint": "Compute $1.227 / \\sqrt{400}$.",
+    "solutionSteps": [
+      "$\\lambda = \\frac{1.227}{20} \\approx 0.0614\\text{ nm}$."
+    ]
+  },
+  {
+    "id": "phy-dn-013",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "Photon Momentum",
+    "status": "verified",
+    "stem": "Taking $h = 6.63 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$, the momentum of a photon of wavelength $663\\text{ nm}$ is:",
+    "options": ["$10^{-27}\\text{ kg}\\cdot\\text{m/s}$", "$10^{-28}\\text{ kg}\\cdot\\text{m/s}$", "$10^{-30}\\text{ kg}\\cdot\\text{m/s}$", "$6.63 \\times 10^{-27}\\text{ kg}\\cdot\\text{m/s}$"],
+    "correctIndex": 0,
+    "hint": "Use $p = h / \\lambda$ in metres.",
+    "solutionSteps": [
+      "$p = \\frac{6.63 \\times 10^{-34}}{663 \\times 10^{-9}} = 10^{-27}\\text{ kg}\\cdot\\text{m/s}$."
+    ]
+  },
+  {
+    "id": "phy-dn-014",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "Particle Ratios (Same V)",
+    "status": "verified",
+    "stem": "A proton and an $\\alpha$-particle are accelerated through the same potential difference $V$. The ratio of their de Broglie wavelengths $\\lambda_p / \\lambda_\\alpha$ is:",
+    "options": ["$1 : 2$", "$\\sqrt{2} : 1$", "$2 : 1$", "$2\\sqrt{2} : 1$"],
+    "correctIndex": 3,
+    "hint": "Use $\\lambda \\propto 1/\\sqrt{mq}$ with $m_\\alpha = 4m_p$ and $q_\\alpha = 2q_p$.",
+    "solutionSteps": [
+      "$\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{4 \\times 2} = 2\\sqrt{2}$."
+    ]
+  },
+  {
+    "id": "phy-dn-015",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "Particle Ratios (Same K)",
+    "status": "verified",
+    "stem": "A proton and an $\\alpha$-particle have the same kinetic energy. The ratio $\\lambda_p / \\lambda_\\alpha$ is:",
+    "options": ["$1$", "$\\sqrt{2}$", "$2$", "$4$"],
+    "correctIndex": 2,
+    "hint": "At fixed $K$, $\\lambda \\propto 1/\\sqrt{m}$.",
+    "solutionSteps": [
+      "$\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha}{m_p}} = \\sqrt{4} = 2$."
+    ]
+  },
+  {
+    "id": "phy-dn-016",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "Stopping Potential",
+    "status": "verified",
+    "stem": "Radiation of wavelength $200\\text{ nm}$ hits a metal of work function $4.2\\text{ eV}$. The stopping potential required is:",
+    "options": ["$1.0\\text{ V}$", "$2.0\\text{ V}$", "$4.2\\text{ V}$", "$6.2\\text{ V}$"],
+    "correctIndex": 1,
+    "hint": "Compute $E = 1240 / 200\\text{ eV}$ and subtract $\\phi_0$.",
+    "solutionSteps": [
+      "$E = 6.2\\text{ eV}$, so $eV_0 = 6.2 - 4.2 = 2.0\\text{ eV} \\implies V_0 = 2.0\\text{ V}$."
+    ]
+  },
+  {
+    "id": "phy-dn-017",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "de Broglie & Kinetic Energy",
+    "status": "verified",
+    "stem": "If the kinetic energy of a free electron is increased fourfold, its de Broglie wavelength becomes:",
+    "options": ["Four times", "Double", "Half", "One-fourth"],
+    "correctIndex": 2,
+    "hint": "$\\lambda \\propto 1/\\sqrt{K}$.",
+    "solutionSteps": [
+      "$\\lambda' = \\frac{\\lambda}{\\sqrt{4}} = \\frac{\\lambda}{2}$."
+    ]
+  },
+  {
+    "id": "phy-dn-018",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "Threshold Frequency",
+    "status": "verified",
+    "stem": "A metal has work function $3.315\\text{ eV}$. Taking $h = 6.63 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$, its threshold frequency is:",
+    "options": ["$4 \\times 10^{14}\\text{ Hz}$", "$8 \\times 10^{14}\\text{ Hz}$", "$1.6 \\times 10^{15}\\text{ Hz}$", "$3 \\times 10^{14}\\text{ Hz}$"],
+    "correctIndex": 1,
+    "hint": "Convert work function to joules and divide by $h$.",
+    "solutionSteps": [
+      "$\\nu_0 = \\frac{3.315 \\times 1.6 \\times 10^{-19}}{6.63 \\times 10^{-34}} = 0.5 \\times 1.6 \\times 10^{15} = 8 \\times 10^{14}\\text{ Hz}$."
+    ]
+  },
+  {
+    "id": "phy-dn-019",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "Photon Flux",
+    "status": "verified",
+    "stem": "A $200\\text{ W}$ bulb emits monochromatic light of wavelength $620\\text{ nm}$ ($2\\text{ eV}$ per photon). The photons emitted per second are:",
+    "options": ["$6.25 \\times 10^{18}$", "$6.25 \\times 10^{19}$", "$6.25 \\times 10^{20}$", "$3.12 \\times 10^{21}$"],
+    "correctIndex": 2,
+    "hint": "Divide power $200\\text{ W}$ by $2 \\times 1.6 \\times 10^{-19}\\text{ J}$.",
+    "solutionSteps": [
+      "$n = \\frac{200}{3.2 \\times 10^{-19}} = 6.25 \\times 10^{20}\\text{ photons/s}$."
+    ]
+  },
+  {
+    "id": "phy-dn-020",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "Graph Slope Value",
+    "status": "verified",
+    "stem": "The numerical value of the slope $h/e$ of a stopping potential vs frequency graph is closest to:",
+    "options": ["$4.14 \\times 10^{-15}\\text{ V}\\cdot\\text{s}$", "$6.63 \\times 10^{-34}\\text{ V}\\cdot\\text{s}$", "$1.6 \\times 10^{-19}\\text{ V}\\cdot\\text{s}$", "$2.4 \\times 10^{14}\\text{ V}\\cdot\\text{s}$"],
+    "correctIndex": 0,
+    "hint": "Divide $6.63 \\times 10^{-34}$ by $1.6 \\times 10^{-19}$.",
+    "solutionSteps": [
+      "$\\frac{h}{e} = \\frac{6.63 \\times 10^{-34}}{1.6 \\times 10^{-19}} \\approx 4.14 \\times 10^{-15}\\text{ V}\\cdot\\text{s}$."
+    ]
+  },
+  {
+    "id": "phy-dn-021",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "Frequency Doubling Trap",
+    "status": "verified",
+    "stem": "When light of frequency $2\\nu_0$ shines on a metal, the maximum kinetic energy is $K$. If the frequency is doubled to $4\\nu_0$, the new maximum kinetic energy is:",
+    "options": ["$2K$", "$3K$", "$4K$", "$K$"],
+    "correctIndex": 1,
+    "hint": "Remember $\\phi_0 = h\\nu_0$ stays fixed when you double $\\nu$.",
+    "solutionSteps": [
+      "$K = h(2\\nu_0) - h\\nu_0 = h\\nu_0$.",
+      "$K' = h(4\\nu_0) - h\\nu_0 = 3h\\nu_0 = 3K$."
+    ]
+  },
+  {
+    "id": "phy-dn-022",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "Electron vs Photon",
+    "status": "verified",
+    "stem": "A non-relativistic electron and a photon have the same de Broglie wavelength $\\lambda$. Which quantity is strictly identical for both?",
+    "options": ["Speed", "Kinetic/Total energy", "Momentum", "Rest mass"],
+    "correctIndex": 2,
+    "hint": "Both obey $\\lambda = h / p$.",
+    "solutionSteps": [
+      "Since $p = h/\\lambda$, identical wavelength guarantees identical momentum."
+    ]
+  },
+  {
+    "id": "phy-dn-023",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "Threshold Effect",
+    "status": "verified",
+    "stem": "Green light ejects photoelectrons from a metal, while yellow light does not. Which colour will DEFINITELY eject photoelectrons from the same metal?",
+    "options": ["Orange", "Red", "Blue", "Infrared"],
+    "correctIndex": 2,
+    "hint": "Need a higher frequency (shorter wavelength) than green.",
+    "solutionSteps": [
+      "Blue light has higher frequency than green, so it exceeds $\\nu_0$ and definitely causes emission."
+    ]
+  },
+  {
+    "id": "phy-dn-024",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Medium",
+    "conceptTag": "Same Kinetic Energy",
+    "status": "verified",
+    "stem": "An electron, a proton, and an $\\alpha$-particle all have the same kinetic energy. Which has the longest de Broglie wavelength?",
+    "options": ["Electron", "Proton", "$\\alpha$-particle", "All have the same wavelength"],
+    "correctIndex": 0,
+    "hint": "At fixed $K$, $\\lambda = h/\\sqrt{2mK}$ is largest for the lightest particle.",
+    "solutionSteps": [
+      "Since the electron has the smallest mass, it has the longest de Broglie wavelength."
+    ]
+  },
+  {
+    "id": "phy-dn-025",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Hard",
+    "conceptTag": "Inverse Square Distance",
+    "status": "verified",
+    "stem": "If a point light source illuminating a photocell is moved from $0.5\\text{ m}$ to $1.0\\text{ m}$ away, the saturation current and stopping potential become:",
+    "options": [
+      "Half and unchanged",
+      "One-fourth and unchanged",
+      "One-fourth and half",
+      "Unchanged and one-fourth"
+    ],
+    "correctIndex": 1,
+    "hint": "Intensity follows $I \\propto 1/r^2$; $V_0$ does not depend on intensity.",
+    "solutionSteps": [
+      "Doubling the distance cuts intensity to $1/4$, reducing saturation current to $1/4$ while keeping $V_0$ constant."
+    ]
+  },
+  {
+    "id": "phy-dn-026",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Hard",
+    "conceptTag": "Two Wavelengths",
+    "status": "verified",
+    "stem": "A metal surface has threshold wavelength $600\\text{ nm}$. When illuminated by light of wavelength $300\\text{ nm}$, the maximum kinetic energy of photoelectrons is closest to:",
+    "options": ["$1.03\\text{ eV}$", "$2.07\\text{ eV}$", "$3.10\\text{ eV}$", "$4.13\\text{ eV}$"],
+    "correctIndex": 1,
+    "hint": "Compute $1240(1/300 - 1/600)\\text{ eV}$.",
+    "solutionSteps": [
+      "$K_{\\max} = 1240\\left(\\frac{1}{300} - \\frac{1}{600}\\right) = \\frac{1240}{600} \\approx 2.07\\text{ eV}$."
+    ]
+  },
+  {
+    "id": "phy-dn-027",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Hard",
+    "conceptTag": "Difference in Stopping Potential",
+    "status": "verified",
+    "stem": "When light of wavelength $400\\text{ nm}$ falls on a metal, the stopping potential is $V_1$. When wavelength changes to $200\\text{ nm}$, it becomes $V_2$. The difference $V_2 - V_1$ is:",
+    "options": ["$1.55\\text{ V}$", "$2.48\\text{ V}$", "$3.10\\text{ V}$", "$6.20\\text{ V}$"],
+    "correctIndex": 2,
+    "hint": "Work function $\\phi_0$ cancels when subtracting the two Einstein equations.",
+    "solutionSteps": [
+      "$V_2 - V_1 = \\frac{1240}{200} - \\frac{1240}{400} = 6.2 - 3.1 = 3.10\\text{ V}$."
+    ]
+  },
+  {
+    "id": "phy-dn-028",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Hard",
+    "conceptTag": "Accelerating Voltage Ratio",
+    "status": "verified",
+    "stem": "If the accelerating voltage of an electron beam is raised from $25\\text{ V}$ to $100\\text{ V}$, the de Broglie wavelength:",
+    "options": ["Doubles", "Becomes four times", "Halves", "Becomes one-fourth"],
+    "correctIndex": 2,
+    "hint": "$\\lambda \\propto 1/\\sqrt{V}$.",
+    "solutionSteps": [
+      "$\\frac{\\lambda_2}{\\lambda_1} = \\sqrt{\\frac{25}{100}} = \\frac{1}{2}$."
+    ]
+  },
+  {
+    "id": "phy-dn-029",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Hard",
+    "conceptTag": "Thermal Gas Molecule",
+    "status": "verified",
+    "stem": "If the absolute temperature of an ideal gas is raised from $300\\text{ K}$ to $1200\\text{ K}$, the average de Broglie wavelength of its molecules becomes:",
+    "options": ["Double", "Half", "One-fourth", "Unchanged"],
+    "correctIndex": 1,
+    "hint": "Use $\\lambda = h / \\sqrt{3mk_B T} \\propto 1/\\sqrt{T}$.",
+    "solutionSteps": [
+      "$\\frac{\\lambda_2}{\\lambda_1} = \\sqrt{\\frac{300}{1200}} = \\frac{1}{2}$."
+    ]
+  },
+  {
+    "id": "phy-dn-030",
+    "subject": "physics",
+    "chapterSlug": "dual-nature-of-matter",
+    "difficulty": "Hard",
+    "conceptTag": "Efficient Photon Source",
+    "status": "verified",
+    "stem": "A $10\\text{ mW}$ laser emits $310\\text{ nm}$ light ($4\\text{ eV}$ per photon) with $50\\%$ optical efficiency. The number of photons emitted per second is closest to:",
+    "options": ["$3.9 \\times 10^{15}$", "$7.8 \\times 10^{15}$", "$1.56 \\times 10^{16}$", "$7.8 \\times 10^{16}$"],
+    "correctIndex": 1,
+    "hint": "Use optical power $= 5\\text{ mW}$, divided by $4 \\times 1.6 \\times 10^{-19}\\text{ J}$.",
+    "solutionSteps": [
+      "$P_{\\text{opt}} = 0.5 \\times 10\\text{ mW} = 5 \\times 10^{-3}\\text{ W}$.",
+      "$n = \\frac{5 \\times 10^{-3}}{4 \\times 1.6 \\times 10^{-19}} \\approx 7.81 \\times 10^{15}\\text{ photons/s}$."
+    ]
+  }
+]
