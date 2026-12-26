@@ -8,7 +8,12 @@
     {
       "heading": "1. Electric Charge & Coulomb's Law",
       "body": "Like charges repel and unlike charges attract along the line joining them. Net force on any charge is the vector sum of individual forces (superposition). Charge is quantized ($q = \\pm ne$, $e = 1.6 \\times 10^{-19}\\text{ C}$), conserved, and relativistically invariant. Force formula: $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}$ (stationary point charges in vacuum). Mini example: if both charges double and distance halves, $F' = \\frac{4}{1/4}F = 16F$.",
-      "keyPoint": "Trap: $F_{\\text{med}} = F_0 / K$ applies only when the dielectric completely fills the space between charges, not for a thin partial slab."
+      "keyPoint": "Trap: $F_{\\text{med}} = F_0 / K$ applies only when the dielectric completely fills the space between charges, not for a thin partial slab.",
+      "diagram": {
+        "src": "/diagrams/electrostatics/es-field-lines.png",
+        "alt": "Electric field lines for positive charge, negative charge, and dipole",
+        "caption": "Field lines start on +q, end on −q, and never cross."
+      }
     },
     {
       "heading": "2. Electric Field & Field Lines",
@@ -18,12 +23,22 @@
     {
       "heading": "3. Electric Dipole (Field, Torque & Energy)",
       "body": "Two equal and opposite charges $\\pm q$ separated by $2a$ have dipole moment $p = q(2a)$ directed from negative to positive charge (unit: C·m). For $r \\gg a$, $E_{\\text{axial}} = 2kp/r^3$ and $E_{\\text{eq}} = kp/r^3$ (antiparallel to $\\vec{p}$). Torque is $\\tau = pE\\sin\\theta$ and energy is $U = -pE\\cos\\theta$. Stable equilibrium occurs at $\\theta = 0^\\circ$ ($U = -pE$), unstable at $180^\\circ$ ($U = +pE$). Mini example: work done rotating from $0^\\circ$ to $180^\\circ$ is $W = 2pE$.",
-      "keyPoint": "Trap: Dipole field decays as $1/r^3$ (not $1/r^2$), and $E_{\\text{axial}} = 2E_{\\text{eq}}$ at equal large distance."
+      "keyPoint": "Trap: Dipole field decays as $1/r^3$ (not $1/r^2$), and $E_{\\text{axial}} = 2E_{\\text{eq}}$ at equal large distance.",
+      "diagram": {
+        "src": "/diagrams/electrostatics/es-dipole.png",
+        "alt": "Electric field direction at axial and equatorial points of a short dipole",
+        "caption": "Axial E is along p; equatorial E is opposite to p."
+      }
     },
     {
       "heading": "4. Electric Flux & Gauss's Law",
       "body": "Gauss's law states $\\Phi_E = \\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{enc}}/\\varepsilon_0$ (unit: N·m²/C or V·m). Net flux depends solely on enclosed charge, never on shape, size, or outside charges. Mini example: charge $q$ at the center of a cube sends $q/(6\\varepsilon_0)$ through each face; at a corner, total flux through the cube is $q/(8\\varepsilon_0)$ and $q/(24\\varepsilon_0)$ through each of the 3 non-adjacent faces.",
-      "keyPoint": "Trap: Outside charges still affect $\\vec{E}$ at points on the Gaussian surface, even though their net flux contribution is zero."
+      "keyPoint": "Trap: Outside charges still affect $\\vec{E}$ at points on the Gaussian surface, even though their net flux contribution is zero.",
+      "diagram": {
+        "src": "/diagrams/electrostatics/es-gauss-shell.png",
+        "alt": "Charged spherical shell with inner and outer Gaussian surfaces",
+        "caption": "Inside a shell: E = 0, yet V = kQ/R stays constant."
+      }
     },
     {
       "heading": "5. Electric Potential & Equipotential Surfaces",
@@ -33,33 +48,124 @@
     {
       "heading": "6. Capacitors & Combinations",
       "body": "Capacitance $C = Q/V$ (unit: Farad). Parallel-plate vacuum capacitor: $C_0 = \\varepsilon_0 A/d$. With a partial dielectric slab of thickness $t$ and constant $K$: $C = \\frac{\\varepsilon_0 A}{d - t + t/K}$. In series (same $Q$), $1/C_{\\text{eq}} = \\sum 1/C_i$; in parallel (same $V$), $C_{\\text{eq}} = \\sum C_i$. Mini example: two identical capacitors $C$ give $C/2$ in series and $2C$ in parallel ($C_p/C_s = 4$).",
-      "keyPoint": "Trap: Capacitor series/parallel rules are the exact opposite of resistor rules."
+      "keyPoint": "Trap: Capacitor series/parallel rules are the exact opposite of resistor rules.",
+      "diagram": {
+        "src": "/diagrams/electrostatics/es-series-parallel.png",
+        "alt": "Series and parallel capacitor combinations",
+        "caption": "Series shares charge (Q); parallel shares voltage (V)."
+      }
     },
     {
       "heading": "7. Energy Stored & Dielectric Insertion",
       "body": "Stored energy is $U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV$ (unit: J) and energy density is $u_E = \\frac{1}{2}\\varepsilon_0 E^2$ (J/m³). Energy lost when sharing charge between $(C_1, V_1)$ and $(C_2, V_2)$ is $\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2$. Mini example: filling an isolated capacitor with $K = 4$ keeps $Q$ fixed, dropping energy to $U_0/4$.",
-      "keyPoint": "Trap: Always check if the battery stays connected ($V$ fixed -> $U = \\frac{1}{2}CV^2$) or is disconnected ($Q$ fixed -> $U = Q^2/2C$)."
+      "keyPoint": "Trap: Always check if the battery stays connected ($V$ fixed -> $U = \\frac{1}{2}CV^2$) or is disconnected ($Q$ fixed -> $U = Q^2/2C$).",
+      "diagram": {
+        "src": "/diagrams/electrostatics/es-capacitor.png",
+        "alt": "Parallel plate capacitor showing inner-surface charges and uniform field",
+        "caption": "Opposite charges sit on the inner facing surfaces; E = σ/ε₀."
+      }
     }
   ],
   "cheatSheet": {
     "formulas": [
-      { "label": "Coulomb's Law", "tex": "F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}", "note": "Point charges in vacuum (N)" },
-      { "label": "Electric Field (Point)", "tex": "E = \\frac{kQ}{r^2}", "note": "N/C or V/m" },
-      { "label": "Dipole Field (Axial / Eq.)", "tex": "E_{\\text{ax}} = \\frac{2kp}{r^3},\\quad E_{\\text{eq}} = \\frac{kp}{r^3}", "note": "Short dipole, r >> a" },
-      { "label": "Line / Sheet Field", "tex": "E_{\\text{line}} = \\frac{\\lambda}{2\\pi\\varepsilon_0 r},\\quad E_{\\text{sheet}} = \\frac{\\sigma}{2\\varepsilon_0}", "note": "Infinite symmetry" },
-      { "label": "Conductor Surface Field", "tex": "E = \\frac{\\sigma}{\\varepsilon_0}", "note": "Just outside conductor" },
-      { "label": "Gauss's Law", "tex": "\\Phi_E = \\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q_{\\text{enc}}}{\\varepsilon_0}", "note": "Closed surface (V·m)" },
-      { "label": "Potential-Field Link", "tex": "E = -\\frac{dV}{dr}", "note": "Signed scalar V (Volt)" },
-      { "label": "Capacitor (Partial Slab)", "tex": "C = \\frac{\\varepsilon_0 A}{d - t + t/K}", "note": "Slab thickness t <= d (F)" },
-      { "label": "Energy & Density", "tex": "U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C},\\quad u_E = \\frac{1}{2}\\varepsilon_0 E^2", "note": "J and J/m³" }
+      {
+        "label": "Coulomb's Law",
+        "tex": "F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}",
+        "note": "Point charges in vacuum (N)"
+      },
+      {
+        "label": "Electric Field (Point)",
+        "tex": "E = \\frac{kQ}{r^2}",
+        "note": "N/C or V/m"
+      },
+      {
+        "label": "Dipole Field (Axial / Eq.)",
+        "tex": "E_{\\text{ax}} = \\frac{2kp}{r^3},\\quad E_{\\text{eq}} = \\frac{kp}{r^3}",
+        "note": "Short dipole, r >> a"
+      },
+      {
+        "label": "Line / Sheet Field",
+        "tex": "E_{\\text{line}} = \\frac{\\lambda}{2\\pi\\varepsilon_0 r},\\quad E_{\\text{sheet}} = \\frac{\\sigma}{2\\varepsilon_0}",
+        "note": "Infinite symmetry"
+      },
+      {
+        "label": "Conductor Surface Field",
+        "tex": "E = \\frac{\\sigma}{\\varepsilon_0}",
+        "note": "Just outside conductor"
+      },
+      {
+        "label": "Gauss's Law",
+        "tex": "\\Phi_E = \\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q_{\\text{enc}}}{\\varepsilon_0}",
+        "note": "Closed surface (V·m)"
+      },
+      {
+        "label": "Potential-Field Link",
+        "tex": "E = -\\frac{dV}{dr}",
+        "note": "Signed scalar V (Volt)"
+      },
+      {
+        "label": "Capacitor (Partial Slab)",
+        "tex": "C = \\frac{\\varepsilon_0 A}{d - t + t/K}",
+        "note": "Slab thickness t <= d (F)"
+      },
+      {
+        "label": "Energy & Density",
+        "tex": "U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C},\\quad u_E = \\frac{1}{2}\\varepsilon_0 E^2",
+        "note": "J and J/m³"
+      },
+      {
+        "label": "Cube Flux Shortcuts",
+        "note": "Symmetry-based Gauss law shortcuts",
+        "tex": "\\Phi_{\\text{centre}} = \\frac{q}{\\varepsilon_0},\\; \\Phi_{\\text{face}} = \\frac{q}{6\\varepsilon_0},\\; \\Phi_{\\text{corner}} = \\frac{q}{8\\varepsilon_0}"
+      },
+      {
+        "label": "Dipole (General Angle θ)",
+        "note": "Short dipole (r ≫ a)",
+        "tex": "E = \\frac{kp}{r^3}\\sqrt{1 + 3\\cos^2\\theta},\\quad V = \\frac{kp\\cos\\theta}{r^2}"
+      },
+      {
+        "label": "Solid Sphere Potential (Inside)",
+        "note": "Uniform non-conducting sphere",
+        "tex": "V_{\\text{in}} = \\frac{kQ(3R^2 - r^2)}{2R^3}"
+      },
+      {
+        "label": "Merging n Identical Drops",
+        "note": "Volume and charge conserved",
+        "tex": "V\\prime = n^{2/3}V,\\quad C\\prime = n^{1/3}C"
+      },
+      {
+        "label": "Force Between Capacitor Plates",
+        "note": "One plate in field of the other",
+        "tex": "F = \\frac{Q^2}{2\\varepsilon_0 A}"
+      }
     ],
     "quickTable": {
-      "headers": ["Case", "Hollow Shell (r < R)", "Solid Non-Conducting (r < R)"],
+      "headers": [
+        "Case",
+        "Hollow Shell (r < R)",
+        "Solid Non-Conducting (r < R)"
+      ],
       "rows": [
-        ["Electric Field E", "0", "kQr / R³"],
-        ["Potential V", "kQ / R (constant)", "kQ(3R² - r²) / (2R³)"],
-        ["Battery Disconnected (K)", "Q fixed, V -> V/K", "U -> U/K"],
-        ["Battery Connected (K)", "V fixed, Q -> KQ", "U -> KU"]
+        [
+          "Electric Field E",
+          "0",
+          "kQr / R³"
+        ],
+        [
+          "Potential V",
+          "kQ / R (constant)",
+          "kQ(3R² - r²) / (2R³)"
+        ],
+        [
+          "Battery Disconnected (K)",
+          "Q fixed, V -> V/K",
+          "U -> U/K"
+        ],
+        [
+          "Battery Connected (K)",
+          "V fixed, Q -> KQ",
+          "U -> KU"
+        ]
       ]
     }
   },

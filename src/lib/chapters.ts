@@ -1,3 +1,4 @@
+import { CONTENT_CHAPTERS_RAW } from "./content-registry";
 import { ChapterContentSchema, type ChapterContent } from "@/types/content";
 
 const RAW_CHAPTERS: ChapterContent[] = [
@@ -562,7 +563,17 @@ const RAW_CHAPTERS: ChapterContent[] = [
   },
 ];
 
-export const CHAPTER_CONTENT_LIST: ChapterContent[] = RAW_CHAPTERS.map((c) =>
+const CONTENT_CHAPTER_KEYS = new Set(
+  CONTENT_CHAPTERS_RAW.map((c) => {
+    const item = c as { subject?: string; slug?: string };
+    return `${item.subject}/${item.slug}`;
+  })
+);
+
+export const CHAPTER_CONTENT_LIST: ChapterContent[] = [
+  ...CONTENT_CHAPTERS_RAW,
+  ...RAW_CHAPTERS.filter((c) => !CONTENT_CHAPTER_KEYS.has(`${c.subject}/${c.slug}`)),
+].map((c) =>
   ChapterContentSchema.parse(c)
 );
 

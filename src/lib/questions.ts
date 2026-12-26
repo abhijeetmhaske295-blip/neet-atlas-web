@@ -1,3 +1,4 @@
+import { CONTENT_QUESTIONS_RAW } from "./content-registry";
 import { QuestionSchema, type Question } from "@/types/content";
 
 const RAW_QUESTIONS: Question[] = [
@@ -475,6 +476,18 @@ const RAW_QUESTIONS: Question[] = [
   },
 ];
 
-export const QUESTIONS: Question[] = RAW_QUESTIONS.map((q) =>
+const CONTENT_QUESTION_CHAPTER_KEYS = new Set(
+  CONTENT_QUESTIONS_RAW.map((q) => {
+    const item = q as { subject?: string; chapterSlug?: string };
+    return `${item.subject}/${item.chapterSlug}`;
+  })
+);
+
+export const QUESTIONS: Question[] = [
+  ...CONTENT_QUESTIONS_RAW,
+  ...RAW_QUESTIONS.filter(
+    (q) => !CONTENT_QUESTION_CHAPTER_KEYS.has(`${q.subject}/${q.chapterSlug}`)
+  ),
+].map((q) =>
   QuestionSchema.parse(q)
 );

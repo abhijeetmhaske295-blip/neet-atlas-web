@@ -86,6 +86,25 @@ export default function ChapterTabs({ chapter }: { chapter: ChapterContent }) {
                   <MathText text={section.keyPoint} />
                 </div>
               )}
+              {section.diagram && (
+                <figure className="mt-4 overflow-hidden border border-black/10 bg-white p-3">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={section.diagram.src}
+                    alt={section.diagram.alt}
+                    className="mx-auto max-h-[360px] w-auto object-contain"
+                    loading="lazy"
+                  />
+                  {section.diagram.caption && (
+                    <figcaption
+                      className="mt-2 border-t border-black/10 pt-2 text-center text-xs"
+                      style={{ color: "#57534e" }}
+                    >
+                      {section.diagram.caption}
+                    </figcaption>
+                  )}
+                </figure>
+              )}
             </article>
           ))}
         </div>
@@ -137,7 +156,7 @@ export default function ChapterTabs({ chapter }: { chapter: ChapterContent }) {
               <table className="w-full border-collapse text-sm">
                 <thead>
                   <tr
-                    className="border-b text-left text-xs uppercase tracking-wide"
+                    className="border-b text-left text-xs font-medium tracking-wide"
                     style={{
                       borderColor: "var(--rule-strong)",
                       color: "var(--ink-muted)",
@@ -163,7 +182,7 @@ export default function ChapterTabs({ chapter }: { chapter: ChapterContent }) {
                           className="py-3 pr-4"
                           style={{ color: "var(--ink-secondary)" }}
                         >
-                          {cell}
+                          <MathText text={cell} />
                         </td>
                       ))}
                     </tr>
