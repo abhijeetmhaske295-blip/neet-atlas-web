@@ -1,0 +1,122 @@
+{
+  "subject": "physics",
+  "slug": "kinematics",
+  "title": "Kinematics",
+  "classLevel": 11,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Distance, Displacement & Uniform Acceleration",
+      "body": "Distance $\\ge |\\text{displacement}|$. For constant acceleration only: $v = u + at$, $s = ut + \\frac{1}{2}at^2$, $v^2 = u^2 + 2as$, and $s_n = u + \\frac{a}{2}(2n-1)$. From rest in equal time intervals, distances grow in ratio $1 : 3 : 5 : 7$. Free fall from height $h$: $t = \\sqrt{2h/g}$, $v = \\sqrt{2gh}$. Equal-distance average speed is $\\frac{2v_1 v_2}{v_1 + v_2}$; equal-time average speed is $\\frac{v_1 + v_2}{2}$.",
+      "keyPoint": "Convert km/h to m/s by multiplying by $5/18$. At the peak of a vertical throw, $v = 0$ but $a = g \\ne 0$."
+    },
+    {
+      "heading": "Motion Graphs (x–t, v–t, a–t)",
+      "body": "In an **x–t** graph, slope gives velocity. In a **v–t** graph, slope gives acceleration and area gives displacement (sum absolute areas for total distance). In an **a–t** graph, area gives change in velocity $\\Delta v$.",
+      "keyPoint": "Area under a v–t curve with negative lobes gives NET displacement — add magnitudes for distance.",
+      "diagram": {
+        "src": "/diagrams/kinematics/kin-graphs.webp",
+        "alt": "Position-time, velocity-time, and acceleration-time motion graphs",
+        "caption": "Slope of x–t = v; slope of v–t = a; area under v–t = displacement."
+      }
+    },
+    {
+      "heading": "Vectors & Components",
+      "body": "Two vectors at angle $\\theta$ have resultant $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$ at angle $\\tan\\alpha = \\frac{B\\sin\\theta}{A + B\\cos\\theta}$. Scalar dot product: $\\vec{A}\\cdot\\vec{B} = AB\\cos\\theta$. Vector cross product: $|\\vec{A}\\times\\vec{B}| = AB\\sin\\theta$.",
+      "keyPoint": "Resolve oblique vectors into orthogonal components before adding or equating.",
+      "diagram": {
+        "src": "/diagrams/kinematics/kin-vectors.webp",
+        "alt": "Vector addition parallelogram and orthogonal component resolution",
+        "caption": "A_x = A cos θ, A_y = A sin θ; dot product gives scalar projection."
+      }
+    },
+    {
+      "heading": "Projectile Motion",
+      "body": "Ignoring air resistance, horizontal velocity remains constant ($u\\cos\\theta$) while vertical acceleration is $g$ downwards. Time of flight $T = \\frac{2u\\sin\\theta}{g}$, max height $H = \\frac{u^2\\sin^2\\theta}{2g}$, range $R = \\frac{u^2\\sin 2\\theta}{g}$ (max at $45^\\circ$). Handy identity: $R\\tan\\theta = 4H$. Complementary angles $\\theta$ and $90^\\circ - \\theta$ share the same range.",
+      "keyPoint": "At the highest point of a projectile, speed is $u\\cos\\theta$ (minimum, NOT zero) and acceleration is still $g$.",
+      "diagram": {
+        "src": "/diagrams/kinematics/kin-projectile.webp",
+        "alt": "Parabolic projectile trajectory showing range R, max height H, and launch angle",
+        "caption": "R tan θ = 4H; maximum range at θ = 45°; same range for θ and 90° − θ."
+      }
+    },
+    {
+      "heading": "Relative Velocity & River Crossing",
+      "body": "Relative velocity is $\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B$. Across a river of width $d$ (swimmer $v$, current $u$): for **shortest time**, swim straight across ($t = d/v$, drift $= ud/v$). For **shortest path** ($v > u$), aim upstream at $\\sin\\theta = u/v$ ($t = d/\\sqrt{v^2 - u^2}$). For rain falling vertically, tilt umbrella forward at $\\tan\\theta = v_{\\text{man}}/v_{\\text{rain}}$.",
+      "keyPoint": "Shortest time means aiming straight across; shortest path means aiming upstream.",
+      "diagram": {
+        "src": "/diagrams/kinematics/kin-river.webp",
+        "alt": "River crossing vector diagrams for shortest time and shortest path",
+        "caption": "Shortest time: straight across (t = d/v). Shortest path: sin θ = u/v."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Kinematic Equations",
+        "tex": "v = u+at,\\; s = ut+\\frac{1}{2}at^2,\\; v^2 = u^2+2as",
+        "note": "Constant acceleration only"
+      },
+      {
+        "label": "nth Second Distance",
+        "tex": "s_n = u + \\frac{a}{2}(2n - 1)",
+        "note": "From rest: ratio 1:3:5:7"
+      },
+      {
+        "label": "Average Speed",
+        "tex": "v_{\\text{eq dist}} = \\frac{2v_1v_2}{v_1+v_2},\\quad v_{\\text{eq time}} = \\frac{v_1+v_2}{2}",
+        "note": "Harmonic vs arithmetic mean"
+      },
+      {
+        "label": "Projectile T, H, R",
+        "tex": "T = \\frac{2u\\sin\\theta}{g},\\; H = \\frac{u^2\\sin^2\\theta}{2g},\\; R = \\frac{u^2\\sin 2\\theta}{g}",
+        "note": "R tan θ = 4H"
+      },
+      {
+        "label": "Horizontal Throw",
+        "tex": "t = \\sqrt{\\frac{2h}{g}},\\quad R = u\\sqrt{\\frac{2h}{g}}",
+        "note": "From height h"
+      },
+      {
+        "label": "Centripetal Acceleration",
+        "tex": "a_c = \\frac{v^2}{r} = \\omega^2 r",
+        "note": "Constant speed ≠ zero accel."
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Graph",
+        "Slope Gives",
+        "Area Gives"
+      ],
+      "rows": [
+        [
+          "x–t",
+          "Velocity",
+          "—"
+        ],
+        [
+          "v–t",
+          "Acceleration",
+          "Displacement"
+        ],
+        [
+          "a–t",
+          "Jerk (da/dt)",
+          "Change in velocity (Δv)"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Physics Part I (Class XI)",
+    "chapterLabel": "Chapters 2 & 3: Motion in a Straight Line & Plane",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Sign convention and slope/area interpretation of x–t, v–t, and a–t graphs",
+      "Projectile motion identities (R tan θ = 4H, complementary angles)",
+      "Relative velocity in rain–man and river–swimmer problems"
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "subject": "physics",
+  "slug": "kinetic-theory-of-gases",
+  "title": "Kinetic Theory of Gases",
+  "classLevel": 11,
+  "isHighYield": false,
+  "shortNotes": [
+    {
+      "heading": "Ideal Gas Equation & Pressure",
+      "body": "Ideal gas law: $PV = nRT = Nk_B T$ (also $P = \\rho RT / M$), with $R = 8.314\\text{ J/(mol}\\cdot\\text{K)}$ and $k_B = 1.38\\times 10^{-23}\\text{ J/K}$. Kinetic pressure is $P = \\frac{1}{3}\\rho v_{\\text{rms}}^2 = \\frac{2}{3} E_{\\text{trans}}/V$. Average translational kinetic energy per molecule is $\\frac{3}{2}k_B T$ — it depends **only on absolute temperature $T$**.",
+      "keyPoint": "Always convert °C to kelvin and molar mass $M$ to kg/mol before plugging in.",
+      "diagram": {
+        "src": "/diagrams/kinetic-theory-of-gases/kt-gas-laws.webp",
+        "alt": "Ideal gas laws curves for Boyle and Charles laws",
+        "caption": "Boyle: PV = const (fixed T). Charles: V ∝ T (fixed P)."
+      }
+    },
+    {
+      "heading": "Maxwell Speed Distribution",
+      "body": "For molar mass $M$ (kg/mol) at kelvin temperature $T$: most probable $v_{mp} = \\sqrt{\\frac{2RT}{M}}$, average $v_{\\text{avg}} = \\sqrt{\\frac{8RT}{\\pi M}}$, and RMS $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$. Their ratio is $1.41 : 1.60 : 1.73$ ($v_{mp} < v_{\\text{avg}} < v_{\\text{rms}}$).",
+      "keyPoint": "Equal temperature means equal average translational KE — NOT equal molecular speeds.",
+      "diagram": {
+        "src": "/diagrams/kinetic-theory-of-gases/kt-maxwell.webp",
+        "alt": "Maxwell-Boltzmann speed distribution showing v_mp, v_avg, and v_rms",
+        "caption": "v_mp < v_avg < v_rms; curve flattens and shifts right as T rises."
+      }
+    },
+    {
+      "heading": "Degrees of Freedom, γ & Mean Free Path",
+      "body": "By equipartition, each degree of freedom holds $\\frac{1}{2}k_B T$ per molecule: $U = \\frac{f}{2}nRT$, $C_V = \\frac{fR}{2}$, and $\\gamma = 1 + \\frac{2}{f}$. Monatomic: $f=3, \\gamma=5/3$; rigid diatomic: $f=5, \\gamma=7/5$; non-linear polyatomic: $f=6, \\gamma=4/3$. Mean free path: $\\lambda = \\frac{1}{\\sqrt{2}\\pi d^2 n} = \\frac{k_B T}{\\sqrt{2}\\pi d^2 P}$.",
+      "keyPoint": "At constant volume, number density $n$ is fixed, so mean free path does NOT change with $T$.",
+      "diagram": {
+        "src": "/diagrams/kinetic-theory-of-gases/kt-dof.webp",
+        "alt": "Translational and rotational degrees of freedom for gas molecules",
+        "caption": "Monatomic f=3, rigid diatomic f=5, non-linear polyatomic f=6."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Ideal Gas & Pressure",
+        "tex": "PV = nRT,\\quad P = \\frac{1}{3}\\rho v_{\\text{rms}}^2",
+        "note": "R = 8.314 J/(mol·K)"
+      },
+      {
+        "label": "Translational KE",
+        "tex": "\\bar{K} = \\frac{3}{2}k_B T",
+        "note": "Per molecule; T in K"
+      },
+      {
+        "label": "Three Gas Speeds",
+        "tex": "v_{mp}:v_{\\text{avg}}:v_{\\text{rms}} = \\sqrt{2}:\\sqrt{\\frac{8}{\\pi}}:\\sqrt{3}",
+        "note": "1.41 : 1.60 : 1.73"
+      },
+      {
+        "label": "Internal Energy & γ",
+        "tex": "U = \\frac{f}{2}nRT,\\quad C_V = \\frac{fR}{2},\\quad \\gamma = 1 + \\frac{2}{f}",
+        "note": "f = 3, 5, 6"
+      },
+      {
+        "label": "Mean Free Path",
+        "tex": "\\lambda = \\frac{1}{\\sqrt{2}\\pi d^2 n} = \\frac{k_B T}{\\sqrt{2}\\pi d^2 P}",
+        "note": "Const. V → indep. of T"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Gas Type",
+        "f",
+        "C_V",
+        "γ = C_P / C_V"
+      ],
+      "rows": [
+        [
+          "Monatomic (He, Ar)",
+          "3",
+          "3R / 2",
+          "5 / 3"
+        ],
+        [
+          "Diatomic rigid (O₂, N₂)",
+          "5",
+          "5R / 2",
+          "7 / 5"
+        ],
+        [
+          "Polyatomic non-linear",
+          "6",
+          "3R",
+          "4 / 3"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Physics Part II (Class XI)",
+    "chapterLabel": "Chapter 12: Kinetic Theory",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Three speeds ratio and T/M scaling of v_rms",
+      "Degrees of freedom, equipartition theorem, and γ values",
+      "Mean free path dependence on pressure, temperature, and volume"
+    ]
+  }
+}

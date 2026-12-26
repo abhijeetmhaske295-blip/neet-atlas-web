@@ -1,0 +1,130 @@
+{
+  "subject": "physics",
+  "slug": "electromagnetic-waves",
+  "title": "Electromagnetic Waves",
+  "classLevel": 12,
+  "isHighYield": false,
+  "shortNotes": [
+    {
+      "heading": "Displacement Current & Ampere–Maxwell Law",
+      "body": "A time-varying electric flux acts as displacement current $I_d = \\varepsilon_0 \\frac{d\\phi_E}{dt}$. Inside a charging capacitor, $I_d$ equals the conduction current $I_c$ flowing in the connecting wires, completing Ampere–Maxwell's law: $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0(I_c + I_d)$.",
+      "keyPoint": "Conduction current flows in wires; displacement current exists in the gap between capacitor plates.",
+      "diagram": {
+        "src": "/diagrams/electromagnetic-waves/emw-capacitor.webp",
+        "alt": "Charging capacitor illustrating displacement current between plates",
+        "caption": "Inside the gap: I_d = ε₀ dφ_E/dt equals conduction current I in the wires."
+      }
+    },
+    {
+      "heading": "Properties of EM Waves",
+      "body": "Produced by accelerating charges, EM waves require no medium and travel at $c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}} = 3\\times 10^8\\text{ m/s}$ in vacuum ($v = c/\\sqrt{\\mu_r\\varepsilon_r}$ in a medium). They are transverse with $\\vec{E}\\perp\\vec{B}\\perp$ direction of propagation (along $\\vec{E}\\times\\vec{B}$). $E$ and $B$ oscillate **in phase** with $E_0 = cB_0$. Average energy density is $u = \\frac{1}{2}\\varepsilon_0 E_0^2$ (shared equally), intensity is $I = \\frac{1}{2}\\varepsilon_0 c E_0^2$, and radiation pressure is $I/c$ (absorbed) or $2I/c$ (reflected).",
+      "keyPoint": "E and B are strictly IN PHASE — not 90° apart in phase — and EM waves are undeflected by electric or magnetic fields.",
+      "diagram": {
+        "src": "/diagrams/electromagnetic-waves/emw-wave.webp",
+        "alt": "Orthogonal electric and magnetic fields of a propagating EM wave",
+        "caption": "E ⊥ B ⊥ propagation direction (along E × B); E₀ = cB₀."
+      }
+    },
+    {
+      "heading": "Electromagnetic Spectrum",
+      "body": "Ordered by increasing frequency (decreasing wavelength): **Radio → Microwave → Infrared → Visible → Ultraviolet → X-rays → Gamma rays**. All travel at speed $c$ in vacuum. Entering a new medium leaves frequency unchanged while speed and wavelength scale down by $n$.",
+      "keyPoint": "Memorize the order by frequency AND wavelength — guaranteed quick +4 question in NEET.",
+      "diagram": {
+        "src": "/diagrams/electromagnetic-waves/emw-spectrum.webp",
+        "alt": "Electromagnetic spectrum ordered by wavelength and frequency",
+        "caption": "Radio (longest λ) to Gamma (highest frequency & energy)."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Displacement Current",
+        "tex": "I_d = \\varepsilon_0\\frac{d\\phi_E}{dt}",
+        "note": "Equals I_c in charging cap"
+      },
+      {
+        "label": "Wave Speed",
+        "tex": "c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}},\\quad v = \\frac{c}{\\sqrt{\\mu_r\\varepsilon_r}}",
+        "note": "3 × 10⁸ m/s in vacuum"
+      },
+      {
+        "label": "Field Ratio",
+        "tex": "\\frac{E_0}{B_0} = c",
+        "note": "Direction along E × B"
+      },
+      {
+        "label": "Energy Density & Intensity",
+        "tex": "u = \\frac{1}{2}\\varepsilon_0 E_0^2,\\quad I = \\frac{1}{2}\\varepsilon_0 c E_0^2",
+        "note": "50% E, 50% B"
+      },
+      {
+        "label": "Momentum & Pressure",
+        "tex": "p = \\frac{U}{c}\\; (\\text{abs.}),\\quad p = \\frac{2U}{c}\\; (\\text{refl.})",
+        "note": "Pressure: I/c or 2I/c"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Wave",
+        "Wavelength",
+        "Source",
+        "Main Use"
+      ],
+      "rows": [
+        [
+          "Radio",
+          "> 0.1 m",
+          "Oscillating aerials",
+          "Radio & TV"
+        ],
+        [
+          "Microwave",
+          "1 mm – 0.1 m",
+          "Klystron / magnetron",
+          "Radar & ovens"
+        ],
+        [
+          "Infrared",
+          "700 nm – 1 mm",
+          "Hot bodies / vibrations",
+          "Remotes & heat"
+        ],
+        [
+          "Visible",
+          "400 – 700 nm",
+          "Electron transitions",
+          "Vision"
+        ],
+        [
+          "UV",
+          "1 – 400 nm",
+          "Sun / hot arcs",
+          "Water purification"
+        ],
+        [
+          "X-rays",
+          "0.001 – 1 nm",
+          "Fast e⁻ on target",
+          "Bone imaging"
+        ],
+        [
+          "Gamma",
+          "< 0.001 nm",
+          "Nuclear decay",
+          "Cancer therapy"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Physics Part I (Class XII)",
+    "chapterLabel": "Chapter 8: Electromagnetic Waves",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Displacement current inside a charging capacitor",
+      "Transverse nature, E × B direction, and E₀ = cB₀",
+      "EM spectrum wavelength ranges, sources, and practical uses"
+    ]
+  }
+}

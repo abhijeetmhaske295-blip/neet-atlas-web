@@ -1,0 +1,362 @@
+[
+  {
+    "id": "phy-ktg-001",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Easy",
+    "conceptTag": "RMS Temperature",
+    "status": "verified",
+    "stem": "To double the RMS speed of a gas initially at $27^\\circ\\text{C}$, it must be heated to:",
+    "options": [
+      "$54^\\circ\\text{C}$",
+      "$327^\\circ\\text{C}$",
+      "$600^\\circ\\text{C}$",
+      "$927^\\circ\\text{C}$"
+    ],
+    "correctIndex": 3,
+    "hint": "Convert $27^\\circ\\text{C}$ to $300\\text{ K}$ and quadruple $T$.",
+    "solutionSteps": [
+      "$T_2 = 4 \\times 300 = 1200\\text{ K} = 927^\\circ\\text{C}$."
+    ]
+  },
+  {
+    "id": "phy-ktg-002",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Easy",
+    "conceptTag": "RMS Ratio",
+    "status": "verified",
+    "stem": "At the same temperature, the ratio of $v_{\\text{rms}}$ of $\\text{O}_2$ ($M = 32$) to that of $\\text{H}_2$ ($M = 2$) is:",
+    "options": [
+      "$1 : 16$",
+      "$1 : 4$",
+      "$4 : 1$",
+      "$1 : 2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $v_{\\text{rms}} \\propto 1/\\sqrt{M}$.",
+    "solutionSteps": [
+      "$\\sqrt{2/32} = \\sqrt{1/16} = 1 : 4$."
+    ]
+  },
+  {
+    "id": "phy-ktg-003",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Easy",
+    "conceptTag": "Monatomic Gamma",
+    "status": "verified",
+    "stem": "The adiabatic index $\\gamma = C_P / C_V$ for a monatomic ideal gas is:",
+    "options": [
+      "$4/3$",
+      "$7/5$",
+      "$5/3$",
+      "$3/2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\gamma = 1 + 2/f$ with $f = 3$.",
+    "solutionSteps": [
+      "$\\gamma = 1 + 2/3 = 5/3$."
+    ]
+  },
+  {
+    "id": "phy-ktg-004",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Easy",
+    "conceptTag": "Diatomic Gamma",
+    "status": "verified",
+    "stem": "For a rigid diatomic gas ($f = 5$), $\\gamma$ equals:",
+    "options": [
+      "$4/3$",
+      "$7/5$",
+      "$5/3$",
+      "$5/2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\gamma = 1 + 2/5$.",
+    "solutionSteps": [
+      "$\\gamma = 7/5 = 1.4$."
+    ]
+  },
+  {
+    "id": "phy-ktg-005",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Easy",
+    "conceptTag": "Speed Ordering",
+    "status": "verified",
+    "stem": "For any ideal gas at temperature $T$, which ordering of speeds is correct?",
+    "options": [
+      "$v_{\\text{rms}} < v_{\\text{avg}} < v_{mp}$",
+      "$v_{mp} < v_{\\text{avg}} < v_{\\text{rms}}$",
+      "$v_{\\text{avg}} < v_{mp} < v_{\\text{rms}}$",
+      "All three are equal"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare $\\sqrt{2}, \\sqrt{8/\\pi}, \\sqrt{3}$.",
+    "solutionSteps": [
+      "$1.41 < 1.60 < 1.73 \\implies v_{mp} < v_{\\text{avg}} < v_{\\text{rms}}$."
+    ]
+  },
+  {
+    "id": "phy-ktg-006",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Easy",
+    "conceptTag": "Translational KE",
+    "status": "verified",
+    "stem": "The average translational kinetic energy of an ideal gas molecule at absolute temperature $T$ depends ONLY on:",
+    "options": [
+      "Molar mass",
+      "Pressure",
+      "Temperature $T$",
+      "Volume"
+    ],
+    "correctIndex": 2,
+    "hint": "$\\bar{K} = \\frac{3}{2}k_B T$.",
+    "solutionSteps": [
+      "At equal $T$, every gas has the same average translational KE per molecule."
+    ]
+  },
+  {
+    "id": "phy-ktg-007",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Medium",
+    "conceptTag": "Internal Energy",
+    "status": "verified",
+    "stem": "The internal energy of $2\\text{ mol}$ of a monatomic ideal gas at $300\\text{ K}$ ($R = 8.314\\text{ J/mol}\\cdot\\text{K}$) is closest to:",
+    "options": [
+      "$3.74\\text{ kJ}$",
+      "$4.99\\text{ kJ}$",
+      "$7.48\\text{ kJ}$",
+      "$12.5\\text{ kJ}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $U = \\frac{3}{2}nRT$.",
+    "solutionSteps": [
+      "$U = 1.5 \\times 2 \\times 8.314 \\times 300 \\approx 7.48\\text{ kJ}$."
+    ]
+  },
+  {
+    "id": "phy-ktg-008",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Medium",
+    "conceptTag": "Mean Free Path",
+    "status": "verified",
+    "stem": "If the pressure of an ideal gas is halved at constant temperature, the mean free path of its molecules:",
+    "options": [
+      "Halves",
+      "Doubles",
+      "Quadruples",
+      "Remains unchanged"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\lambda = k_B T / (\\sqrt{2}\\pi d^2 P)$.",
+    "solutionSteps": [
+      "At fixed $T$, $\\lambda \\propto 1/P$, so halving $P$ doubles $\\lambda$."
+    ]
+  },
+  {
+    "id": "phy-ktg-009",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Medium",
+    "conceptTag": "Mean Free Path Const V",
+    "status": "verified",
+    "stem": "An ideal gas is heated inside a rigid sealed container (constant volume). Its mean free path:",
+    "options": [
+      "Increases linearly with $T$",
+      "Decreases with $T$",
+      "Remains unchanged",
+      "Increases as $\\sqrt{T}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Check number density $n = N/V$.",
+    "solutionSteps": [
+      "At constant $V$, $n$ is fixed, so $\\lambda = 1/(\\sqrt{2}\\pi d^2 n)$ does not change."
+    ]
+  },
+  {
+    "id": "phy-ktg-010",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Medium",
+    "conceptTag": "Degrees of Freedom",
+    "status": "verified",
+    "stem": "A rigid non-linear polyatomic gas molecule has how many degrees of freedom?",
+    "options": [
+      "$3$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "correctIndex": 2,
+    "hint": "3 translational + 3 rotational.",
+    "solutionSteps": [
+      "Non-linear rigid molecules have $f = 6$, giving $C_V = 3R$ and $\\gamma = 4/3$."
+    ]
+  },
+  {
+    "id": "phy-ktg-011",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Medium",
+    "conceptTag": "Equipartition",
+    "status": "verified",
+    "stem": "According to the equipartition theorem, the energy per molecule per degree of freedom at temperature $T$ is:",
+    "options": [
+      "$\\frac{1}{4}k_B T$",
+      "$\\frac{1}{2}k_B T$",
+      "$k_B T$",
+      "$\\frac{3}{2}k_B T$"
+    ],
+    "correctIndex": 1,
+    "hint": "3 translational degrees give $\\frac{3}{2}k_B T$.",
+    "solutionSteps": [
+      "Each quadratic degree of freedom contributes $\\frac{1}{2}k_B T$."
+    ]
+  },
+  {
+    "id": "phy-ktg-012",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Medium",
+    "conceptTag": "Pressure & KE",
+    "status": "verified",
+    "stem": "The pressure of an ideal gas equals what fraction of its translational kinetic energy per unit volume?",
+    "options": [
+      "$1/3$",
+      "$1/2$",
+      "$2/3$",
+      "$3/2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare $P = \\frac{1}{3}\\rho v_{\\text{rms}}^2$ with $\\frac{1}{2}\\rho v_{\\text{rms}}^2$.",
+    "solutionSteps": [
+      "$P = \\frac{2}{3} E_{\\text{trans}}/V$."
+    ]
+  },
+  {
+    "id": "phy-ktg-013",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Medium",
+    "conceptTag": "Solid Molar Heat",
+    "status": "verified",
+    "stem": "By the law of Dulong and Petit, the molar specific heat of most solids at room temperature is approximately:",
+    "options": [
+      "$R$",
+      "$3R/2$",
+      "$5R/2$",
+      "$3R$"
+    ],
+    "correctIndex": 3,
+    "hint": "3 vibrational modes × $R$ per mode.",
+    "solutionSteps": [
+      "Each atom has 3 vibrational modes (6 quadratic terms), giving $C_V \\approx 3R$."
+    ]
+  },
+  {
+    "id": "phy-ktg-014",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Medium",
+    "conceptTag": "Vibrational Mode",
+    "status": "verified",
+    "stem": "Adding one active vibrational mode contributes how much energy per molecule?",
+    "options": [
+      "$\\frac{1}{2}k_B T$",
+      "$k_B T$",
+      "$\\frac{3}{2}k_B T$",
+      "$2k_B T$"
+    ],
+    "correctIndex": 1,
+    "hint": "Counts as 2 degrees of freedom (KE + PE).",
+    "solutionSteps": [
+      "One vibrational mode adds $2 \\times \\frac{1}{2}k_B T = k_B T$."
+    ]
+  },
+  {
+    "id": "phy-ktg-015",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Hard",
+    "conceptTag": "Mixture CV",
+    "status": "verified",
+    "stem": "When $1\\text{ mol}$ of a monatomic gas ($C_V = 3R/2$) mixes with $1\\text{ mol}$ of a diatomic gas ($C_V = 5R/2$), the mixture's $C_V$ is:",
+    "options": [
+      "$3R/2$",
+      "$2R$",
+      "$5R/2$",
+      "$4R$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use mole-weighted average.",
+    "solutionSteps": [
+      "$C_V = \\frac{1(3R/2) + 1(5R/2)}{2} = 2R$."
+    ]
+  },
+  {
+    "id": "phy-ktg-016",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Hard",
+    "conceptTag": "Mixture Gamma",
+    "status": "verified",
+    "stem": "For the above equimolar mixture ($C_V = 2R$), the adiabatic index $\\gamma = C_P/C_V$ is:",
+    "options": [
+      "$1.33$",
+      "$1.40$",
+      "$1.50$",
+      "$1.67$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $C_P = C_V + R$.",
+    "solutionSteps": [
+      "$C_P = 3R$, so $\\gamma = 3R / 2R = 1.50$."
+    ]
+  },
+  {
+    "id": "phy-ktg-017",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Hard",
+    "conceptTag": "Same T KE Comparison",
+    "status": "verified",
+    "stem": "Equal numbers of $\\text{H}_2$ and $\\text{O}_2$ molecules are mixed at $300\\text{ K}$. The ratio of their average translational kinetic energies per molecule is:",
+    "options": [
+      "$1 : 16$",
+      "$1 : 4$",
+      "$1 : 1$",
+      "$16 : 1$"
+    ],
+    "correctIndex": 2,
+    "hint": "Depends only on $T$.",
+    "solutionSteps": [
+      "Both share $T = 300\\text{ K}$, so their average translational KE ratio is $1 : 1$."
+    ]
+  },
+  {
+    "id": "phy-ktg-018",
+    "subject": "physics",
+    "chapterSlug": "kinetic-theory-of-gases",
+    "difficulty": "Hard",
+    "conceptTag": "Diameter Scaling",
+    "status": "verified",
+    "stem": "If the molecular diameter $d$ doubles at fixed number density $n$, the mean free path becomes:",
+    "options": [
+      "Double",
+      "Half",
+      "One-fourth",
+      "Unchanged"
+    ],
+    "correctIndex": 2,
+    "hint": "$\\lambda \\propto 1/d^2$.",
+    "solutionSteps": [
+      "Doubling $d$ quadruples collision cross-section, cutting $\\lambda$ to $1/4$."
+    ]
+  }
+]

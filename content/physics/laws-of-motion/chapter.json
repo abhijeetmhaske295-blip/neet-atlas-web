@@ -1,0 +1,132 @@
+{
+  "subject": "physics",
+  "slug": "laws-of-motion",
+  "title": "Laws of Motion",
+  "classLevel": 11,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Newton's Laws, Momentum & Impulse",
+      "body": "First law defines inertia (measured by mass). Second law gives $\\vec{F} = \\frac{d\\vec{p}}{dt}$ ($= m\\vec{a}$ for constant mass). Third law forces act in equal, opposite pairs on **different** bodies so they never cancel. Impulse $J = F\\Delta t = \\Delta p$ equals area under the $F$–$t$ curve. Gun recoil: $V = mv/M$. Rocket thrust $= u\\,\\frac{dm}{dt}$.",
+      "keyPoint": "Action and reaction NEVER cancel each other because they act on two separate objects."
+    },
+    {
+      "heading": "Free-Body Diagrams: Incline, Atwood & Lift",
+      "body": "Draw only the forces acting ON the chosen body and solve $\\Sigma F = ma$ per axis. Atwood machine: $a = \\frac{(m_1 - m_2)g}{m_1 + m_2}$, $T = \\frac{2m_1 m_2 g}{m_1 + m_2}$. Smooth incline: $a = g\\sin\\theta$. Rough incline sliding down: $a = g(\\sin\\theta - \\mu_k\\cos\\theta)$. Lift accelerating up: $N = m(g+a)$; down: $N = m(g-a)$.",
+      "keyPoint": "A lift moving at constant velocity has $a = 0$, so the scale reads exactly $mg$.",
+      "diagram": {
+        "src": "/diagrams/laws-of-motion/lom-atwood.webp",
+        "alt": "Atwood pulley machine with two hanging masses m1 and m2",
+        "caption": "Atwood: a = (m₁ − m₂)g/(m₁ + m₂), T = 2m₁m₂g/(m₁ + m₂)."
+      }
+    },
+    {
+      "heading": "Friction & Angle of Repose",
+      "body": "Static friction adjusts to oppose impending motion: $0 \\le f_s \\le \\mu_s N$ (it is NOT always $\\mu_s N$!). Once sliding starts, kinetic friction is constant: $f_k = \\mu_k N$. Usually $\\mu_s > \\mu_k > \\mu_r$. Angle of repose satisfies $\\tan\\theta = \\mu_s$.",
+      "keyPoint": "If applied force is less than $\\mu_s N$, static friction equals the applied force — the block stays put.",
+      "diagram": {
+        "src": "/diagrams/laws-of-motion/lom-friction.webp",
+        "alt": "Friction force plotted against applied force showing static and kinetic regions",
+        "caption": "Static friction rises linearly to μ_s N, then drops slightly to kinetic μ_k N."
+      }
+    },
+    {
+      "heading": "Inclined Plane Motion",
+      "body": "Resolve weight into $mg\\sin\\theta$ parallel and $mg\\cos\\theta$ perpendicular to the slope. Going down a rough plane: $a = g(\\sin\\theta - \\mu_k\\cos\\theta)$; sliding up (retardation): $a = g(\\sin\\theta + \\mu_k\\cos\\theta)$.",
+      "keyPoint": "Normal force on an incline is $mg\\cos\\theta$, NOT $mg$.",
+      "diagram": {
+        "src": "/diagrams/laws-of-motion/lom-incline.webp",
+        "alt": "Block on a rough inclined plane with resolved weight components and friction",
+        "caption": "Always resolve mg along (sin θ) and perpendicular to (cos θ) the incline."
+      }
+    },
+    {
+      "heading": "Apparent Weight in a Lift",
+      "body": "Inside an elevator accelerating upward at $a$, normal reaction is $N = m(g+a)$; accelerating downward, $N = m(g-a)$. In free fall ($a = g$), $N = 0$ (weightlessness).",
+      "keyPoint": "Direction of acceleration matters — NOT direction of velocity.",
+      "diagram": {
+        "src": "/diagrams/laws-of-motion/lom-lift.webp",
+        "alt": "Person standing on a weighing scale inside an accelerating elevator",
+        "caption": "Scale reads N = m(g + a) accelerating up; m(g − a) accelerating down."
+      }
+    },
+    {
+      "heading": "Circular Motion & Banking of Roads",
+      "body": "Centripetal force $\\frac{mv^2}{r}$ is the NET inward force, not a separate force. Level curve: $v_{\\max} = \\sqrt{\\mu_s rg}$. Smooth banked road: $v = \\sqrt{rg\\tan\\theta}$. Vertical circle (string): minimum speed at top is $\\sqrt{gr}$ and at bottom is $\\sqrt{5gr}$.",
+      "keyPoint": "Banking lets a vehicle turn safely even without friction at $v = \\sqrt{rg\\tan\\theta}$.",
+      "diagram": {
+        "src": "/diagrams/laws-of-motion/lom-banking.webp",
+        "alt": "Car on a banked curved road with normal reaction components",
+        "caption": "Smooth banked road: tan θ = v² / (rg)."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Force & Impulse",
+        "tex": "F = ma,\\quad J = F\\Delta t = \\Delta p",
+        "note": "Area under F–t curve"
+      },
+      {
+        "label": "Atwood Machine",
+        "tex": "a = \\frac{(m_1-m_2)g}{m_1+m_2},\\quad T = \\frac{2m_1m_2g}{m_1+m_2}",
+        "note": "Light smooth pulley"
+      },
+      {
+        "label": "Rough Incline",
+        "tex": "a_{\\text{down}} = g(\\sin\\theta - \\mu_k\\cos\\theta)",
+        "note": "Repose: tan θ = μ_s"
+      },
+      {
+        "label": "Apparent Weight",
+        "tex": "N = m(g \\pm a)",
+        "note": "+ up accel; − down accel"
+      },
+      {
+        "label": "Level & Banked Curves",
+        "tex": "v_{\\text{level}} = \\sqrt{\\mu_s rg},\\quad v_{\\text{bank}} = \\sqrt{rg\\tan\\theta}",
+        "note": "Smooth banked road"
+      },
+      {
+        "label": "Vertical Circle (String)",
+        "tex": "v_{\\text{top}} = \\sqrt{gr},\\quad v_{\\text{bot}} = \\sqrt{5gr}",
+        "note": "Minimum speeds"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Situation",
+        "Key Formula"
+      ],
+      "rows": [
+        [
+          "Static friction",
+          "0 ≤ f_s ≤ μ_s N (self-adjusting)"
+        ],
+        [
+          "Kinetic friction",
+          "f_k = μ_k N"
+        ],
+        [
+          "Table + hanging mass m₁",
+          "a = m₁g/(m₁ + m₂)"
+        ],
+        [
+          "Recoil of gun",
+          "V = mv / M"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Physics Part I (Class XI)",
+    "chapterLabel": "Chapter 4: Laws of Motion",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Free-body diagrams for connected blocks, pulleys, and lifts",
+      "Self-adjusting nature of static friction vs constant kinetic friction",
+      "Circular motion on level and banked curved roads"
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "subject": "physics",
+  "slug": "gravitation",
+  "title": "Gravitation",
+  "classLevel": 11,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Universal Law & Kepler's Laws",
+      "body": "Newton's law gives $F = \\frac{Gm_1 m_2}{r^2}$ ($G = 6.67\\times 10^{-11}\\text{ N}\\cdot\\text{m}^2/\\text{kg}^2$), always attractive and medium-independent. **Kepler's laws**: (1) elliptical orbits with Sun at one focus; (2) equal areas swept in equal times ($dA/dt = L/2m$, angular momentum conserved, $v_p r_p = v_a r_a$); (3) $T^2 \\propto a^3$.",
+      "keyPoint": "Always measure $r$ from the planet's CENTRE, not its surface.",
+      "diagram": {
+        "src": "/diagrams/gravitation/grav-kepler.webp",
+        "alt": "Elliptical orbit showing Kepler's equal-area law and perihelion/aphelion",
+        "caption": "Equal areas in equal times: fastest at perihelion, slowest at aphelion."
+      }
+    },
+    {
+      "heading": "Variation of g with Height, Depth & Latitude",
+      "body": "Surface gravity is $g = \\frac{GM}{R^2} = \\frac{4}{3}\\pi G\\rho R$. At height $h$: $g' = \\frac{g}{(1+h/R)^2}$ (for $h \\ll R$, $g(1 - 2h/R)$). At depth $d$: $g' = g(1 - d/R)$. With latitude $\\lambda$: $g' = g - R\\omega^2\\cos^2\\lambda$.",
+      "keyPoint": "Gravity is ZERO at Earth's centre, yet gravitational potential is NON-zero and minimum there.",
+      "diagram": {
+        "src": "/diagrams/gravitation/grav-g-graph.webp",
+        "alt": "Graph of acceleration due to gravity g versus distance r from Earth's centre",
+        "caption": "Linear increase inside (r < R); inverse-square decay outside (r > R)."
+      }
+    },
+    {
+      "heading": "Potential, Escape Speed & Satellites",
+      "body": "Potential $V = -\\frac{GM}{r}$; energy $U = -\\frac{GMm}{r}$. Raising mass $m$ to height $h$: $\\Delta U = \\frac{mgh}{1 + h/R}$. Escape speed $v_e = \\sqrt{2gR} \\approx 11.2\\text{ km/s}$ (independent of launch direction/mass). Orbital speed $v_o = \\sqrt{GM/r} = v_e/\\sqrt{2}$ (~$7.9\\text{ km/s}$ near surface, $T \\approx 84.6\\text{ min}$). Total satellite energy: $E = -K = U/2 = -\\frac{GMm}{2r}$. Geostationary satellite: $T = 24\\text{ h}$, equatorial, west to east, $h \\approx 36{,}000\\text{ km}$.",
+      "keyPoint": "Moving a satellite to a higher orbit LOWERS its orbital speed while RAISING its total energy.",
+      "diagram": {
+        "src": "/diagrams/gravitation/grav-orbit.webp",
+        "alt": "Circular satellite orbit around Earth at distance r = R + h",
+        "caption": "v_e = √2 v_o; binding energy = GMm/(2r) = −E."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Height & Depth g",
+        "tex": "g_h = \\frac{g}{(1+h/R)^2},\\quad g_d = g\\left(1 - \\frac{d}{R}\\right)",
+        "note": "h ≪ R: g(1 − 2h/R)"
+      },
+      {
+        "label": "Potential & Raising ΔU",
+        "tex": "V = -\\frac{GM}{r},\\quad \\Delta U = \\frac{mgh}{1+h/R}",
+        "note": "mgh only for h ≪ R"
+      },
+      {
+        "label": "Escape & Orbital Speed",
+        "tex": "v_e = \\sqrt{2gR},\\quad v_o = \\sqrt{\\frac{GM}{r}} = \\frac{v_e}{\\sqrt{2}}",
+        "note": "Earth: 11.2 & 7.9 km/s"
+      },
+      {
+        "label": "Kepler's Third Law",
+        "tex": "T^2 = \\frac{4\\pi^2 r^3}{GM}",
+        "note": "T² ∝ r³"
+      },
+      {
+        "label": "Satellite Energy",
+        "tex": "K = \\frac{GMm}{2r},\\; U = -\\frac{GMm}{r},\\; E = -K = \\frac{U}{2}",
+        "note": "BE = +GMm/(2r)"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Location",
+        "Gravity g'",
+        "Speed / Period"
+      ],
+      "rows": [
+        [
+          "Surface (r = R)",
+          "g",
+          "v_o ≈ 7.9 km/s, T ≈ 84.6 min"
+        ],
+        [
+          "Height h = R",
+          "g / 4",
+          "ΔU = mgR / 2"
+        ],
+        [
+          "Depth d = R/2",
+          "g / 2",
+          "Linear with r"
+        ],
+        [
+          "Geostationary",
+          "h ≈ 36,000 km",
+          "T = 24 h (equatorial, W→E)"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Physics Part I (Class XI)",
+    "chapterLabel": "Chapter 7: Gravitation",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "g variation graphs inside and outside Earth",
+      "Escape vs orbital speed and satellite energy ratios (E = −K = U/2)",
+      "Kepler's T² ∝ a³ scaling and geostationary orbit conditions"
+    ]
+  }
+}

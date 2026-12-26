@@ -1,0 +1,482 @@
+[
+  {
+    "id": "phy-lom-001",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Easy",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "The inertia of a body depends on its",
+    "options": [
+      "speed",
+      "mass",
+      "acceleration",
+      "shape"
+    ],
+    "correctIndex": 1,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "Mass is the measure of inertia."
+    ]
+  },
+  {
+    "id": "phy-lom-002",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Easy",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "Force needed to give a 5 kg body an acceleration of 2 m/s²:",
+    "options": [
+      "10 N",
+      "2.5 N",
+      "7 N",
+      "20 N"
+    ],
+    "correctIndex": 0,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "F = ma = 5 × 2 = 10 N."
+    ]
+  },
+  {
+    "id": "phy-lom-003",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Easy",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "Action and reaction forces",
+    "options": [
+      "act on the same body",
+      "cancel each other",
+      "act on different bodies",
+      "differ in size"
+    ],
+    "correctIndex": 2,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "They are equal and opposite but act on two different bodies."
+    ]
+  },
+  {
+    "id": "phy-lom-004",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Easy",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "Impulse is equal to the change in",
+    "options": [
+      "velocity",
+      "kinetic energy",
+      "acceleration",
+      "momentum"
+    ],
+    "correctIndex": 3,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "J = FΔt = Δp."
+    ]
+  },
+  {
+    "id": "phy-lom-005",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Easy",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "A 60 kg person is in a lift moving up at constant velocity (g = 10 m/s²). The scale reads",
+    "options": [
+      "0 N",
+      "600 N",
+      "660 N",
+      "540 N"
+    ],
+    "correctIndex": 1,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "a = 0, so N = mg = 600 N."
+    ]
+  },
+  {
+    "id": "phy-lom-006",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Medium",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "A 50 kg person is in a lift accelerating up at 2 m/s² (g = 10 m/s²). Normal force:",
+    "options": [
+      "400 N",
+      "500 N",
+      "600 N",
+      "100 N"
+    ],
+    "correctIndex": 2,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "N = m(g + a) = 50 × 12 = 600 N."
+    ]
+  },
+  {
+    "id": "phy-lom-007",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Medium",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "Masses 3 kg and 2 kg hang over a smooth light pulley (g = 10 m/s²). Acceleration:",
+    "options": [
+      "2 m/s²",
+      "1 m/s²",
+      "5 m/s²",
+      "10 m/s²"
+    ],
+    "correctIndex": 0,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "a = (3 − 2) × 10 / 5 = 2 m/s²."
+    ]
+  },
+  {
+    "id": "phy-lom-008",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Medium",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "In the same 3 kg and 2 kg pulley system, the string tension is",
+    "options": [
+      "20 N",
+      "30 N",
+      "50 N",
+      "24 N"
+    ],
+    "correctIndex": 3,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "T = 2(3)(2)(10)/5 = 24 N."
+    ]
+  },
+  {
+    "id": "phy-lom-009",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Medium",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "A 10 kg block at rest (μs = 0.5, μk = 0.4, g = 10 m/s²) is pushed horizontally with 30 N. Friction force:",
+    "options": [
+      "50 N",
+      "30 N",
+      "40 N",
+      "0 N"
+    ],
+    "correctIndex": 1,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "Limiting friction is 50 N. Since 30 N is less, the block stays at rest and friction is 30 N."
+    ]
+  },
+  {
+    "id": "phy-lom-010",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Medium",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "A 0.2 kg ball hits a wall at 10 m/s and rebounds at 10 m/s. Magnitude of impulse:",
+    "options": [
+      "0",
+      "2 N s",
+      "4 N s",
+      "20 N s"
+    ],
+    "correctIndex": 2,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "Δp = 0.2 × (10 + 10) = 4 N s."
+    ]
+  },
+  {
+    "id": "phy-lom-011",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Hard",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "A block slides down a 30° incline with μk = 1/(2√3), g = 10 m/s². Acceleration:",
+    "options": [
+      "2.5 m/s²",
+      "5 m/s²",
+      "7.5 m/s²",
+      "1.25 m/s²"
+    ],
+    "correctIndex": 0,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "a = g(sin30 − μ cos30) = 10(0.5 − 0.25) = 2.5 m/s²."
+    ]
+  },
+  {
+    "id": "phy-lom-012",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Hard",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "Blocks of 2 kg and 3 kg touch on a smooth floor. 20 N pushes the 2 kg block towards the 3 kg block. Contact force:",
+    "options": [
+      "8 N",
+      "20 N",
+      "10 N",
+      "12 N"
+    ],
+    "correctIndex": 3,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "a = 20/5 = 4 m/s². Contact force = 3 × 4 = 12 N."
+    ]
+  },
+  {
+    "id": "phy-lom-013",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Hard",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "A smooth road of radius 40 m is banked at 45° (g = 10 m/s²). Safe speed:",
+    "options": [
+      "10 m/s",
+      "20 m/s",
+      "40 m/s",
+      "400 m/s"
+    ],
+    "correctIndex": 1,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "v = √(rg tanθ) = √400 = 20 m/s."
+    ]
+  },
+  {
+    "id": "phy-lom-014",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Hard",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "A 3 kg bomb at rest splits into three 1 kg pieces. Two move at right angles at 3 m/s and 4 m/s. Speed of the third:",
+    "options": [
+      "1 m/s",
+      "7 m/s",
+      "5 m/s",
+      "3.5 m/s"
+    ],
+    "correctIndex": 2,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "Its momentum balances the other two: √(3² + 4²) = 5 kg m/s, so v = 5 m/s."
+    ]
+  },
+  {
+    "id": "phy-lom-015",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Hard",
+    "conceptTag": "Laws of Motion",
+    "status": "verified",
+    "stem": "Minimum horizontal force to hold a 2 kg block against a vertical wall (μ = 0.4, g = 10 m/s²):",
+    "options": [
+      "50 N",
+      "8 N",
+      "20 N",
+      "80 N"
+    ],
+    "correctIndex": 0,
+    "hint": "Draw a quick free-body diagram and apply ΣF = ma.",
+    "solutionSteps": [
+      "Friction μF must equal mg: F = 20/0.4 = 50 N."
+    ]
+  },
+  {
+    "id": "phy-lom-016",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Easy",
+    "conceptTag": "Impulse",
+    "status": "verified",
+    "stem": "A $0.15\\text{ kg}$ ball moving at $20\\text{ m/s}$ is stopped by a player in $0.1\\text{ s}$. The average force applied is:",
+    "options": [
+      "$15\\text{ N}$",
+      "$30\\text{ N}$",
+      "$45\\text{ N}$",
+      "$60\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $F = \\Delta p / \\Delta t$.",
+    "solutionSteps": [
+      "$F = \\frac{0.15 \\times 20}{0.1} = 30\\text{ N}$."
+    ]
+  },
+  {
+    "id": "phy-lom-017",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Easy",
+    "conceptTag": "Gun Recoil",
+    "status": "verified",
+    "stem": "A $4\\text{ kg}$ gun fires a $20\\text{ g}$ bullet at $200\\text{ m/s}$. The recoil speed of the gun is:",
+    "options": [
+      "$0.5\\text{ m/s}$",
+      "$1.0\\text{ m/s}$",
+      "$2.0\\text{ m/s}$",
+      "$4.0\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $MV = mv$.",
+    "solutionSteps": [
+      "$V = \\frac{0.02 \\times 200}{4} = 1.0\\text{ m/s}$."
+    ]
+  },
+  {
+    "id": "phy-lom-018",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Easy",
+    "conceptTag": "Level Curve",
+    "status": "verified",
+    "stem": "Maximum safe speed on a flat circular road of radius $20\\text{ m}$ with $\\mu_s = 0.5$ ($g = 10\\text{ m/s}^2$) is:",
+    "options": [
+      "$5\\text{ m/s}$",
+      "$10\\text{ m/s}$",
+      "$14.1\\text{ m/s}$",
+      "$20\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $v = \\sqrt{\\mu_s rg}$.",
+    "solutionSteps": [
+      "$v = \\sqrt{0.5 \\times 20 \\times 10} = 10\\text{ m/s}$."
+    ]
+  },
+  {
+    "id": "phy-lom-019",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Medium",
+    "conceptTag": "Kinetic Friction",
+    "status": "verified",
+    "stem": "A $2\\text{ kg}$ block is pushed horizontally with $10\\text{ N}$ across a floor with $\\mu_k = 0.2$ ($g = 10\\text{ m/s}^2$). Its acceleration is:",
+    "options": [
+      "$1\\text{ m/s}^2$",
+      "$2\\text{ m/s}^2$",
+      "$3\\text{ m/s}^2$",
+      "$5\\text{ m/s}^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Subtract $f_k = \\mu_k mg$ before dividing by $m$.",
+    "solutionSteps": [
+      "$a = \\frac{10 - 0.2(20)}{2} = \\frac{6}{2} = 3\\text{ m/s}^2$."
+    ]
+  },
+  {
+    "id": "phy-lom-020",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Medium",
+    "conceptTag": "Angle of Repose",
+    "status": "verified",
+    "stem": "A block just begins to slide down an incline when the angle reaches $45^\\circ$. The coefficient of static friction $\\mu_s$ is:",
+    "options": [
+      "$0.5$",
+      "$0.71$",
+      "$1.0$",
+      "$1.73$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\mu_s = \\tan\\theta$.",
+    "solutionSteps": [
+      "$\\mu_s = \\tan 45^\\circ = 1.0$."
+    ]
+  },
+  {
+    "id": "phy-lom-021",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Medium",
+    "conceptTag": "Vertical Circle",
+    "status": "verified",
+    "stem": "Minimum speed required at the lowest point to complete a vertical circle on a string of length $r$ is:",
+    "options": [
+      "$\\sqrt{gr}$",
+      "$\\sqrt{2gr}$",
+      "$\\sqrt{3gr}$",
+      "$\\sqrt{5gr}$"
+    ],
+    "correctIndex": 3,
+    "hint": "Top needs $\\sqrt{gr}$; add energy conservation.",
+    "solutionSteps": [
+      "Bottom minimum speed is $\\sqrt{5gr}$."
+    ]
+  },
+  {
+    "id": "phy-lom-022",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Medium",
+    "conceptTag": "Lift Free Fall",
+    "status": "verified",
+    "stem": "If the cable of an elevator snaps and it falls freely, a weighing scale under a $60\\text{ kg}$ passenger reads:",
+    "options": [
+      "$0\\text{ N}$",
+      "$300\\text{ N}$",
+      "$600\\text{ N}$",
+      "$1200\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $N = m(g - a)$ with $a = g$.",
+    "solutionSteps": [
+      "$N = 60(g - g) = 0\\text{ N}$ (weightlessness)."
+    ]
+  },
+  {
+    "id": "phy-lom-023",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Hard",
+    "conceptTag": "Table + Hanging Mass",
+    "status": "verified",
+    "stem": "A $2\\text{ kg}$ block rests on a smooth table connected via a pulley to a hanging $3\\text{ kg}$ mass ($g = 10\\text{ m/s}^2$). The system acceleration is:",
+    "options": [
+      "$2\\text{ m/s}^2$",
+      "$4\\text{ m/s}^2$",
+      "$6\\text{ m/s}^2$",
+      "$10\\text{ m/s}^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $a = \\frac{m_1 g}{m_1 + m_2}$.",
+    "solutionSteps": [
+      "$a = \\frac{3 \\times 10}{3 + 2} = 6\\text{ m/s}^2$."
+    ]
+  },
+  {
+    "id": "phy-lom-024",
+    "subject": "physics",
+    "chapterSlug": "laws-of-motion",
+    "difficulty": "Hard",
+    "conceptTag": "Smooth Incline",
+    "status": "verified",
+    "stem": "A block slides down a frictionless $30^\\circ$ incline ($g = 10\\text{ m/s}^2$). Its acceleration is:",
+    "options": [
+      "$2.5\\text{ m/s}^2$",
+      "$5\\text{ m/s}^2$",
+      "$8.66\\text{ m/s}^2$",
+      "$10\\text{ m/s}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $a = g\\sin 30^\\circ$.",
+    "solutionSteps": [
+      "$a = 10 \\times 0.5 = 5\\text{ m/s}^2$."
+    ]
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "phy-grav-001",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Easy",
+    "conceptTag": "Height Variation",
+    "status": "verified",
+    "stem": "At a height $h = R$ (one Earth radius) above Earth's surface, the acceleration due to gravity becomes:",
+    "options": [
+      "$g/2$",
+      "$g/4$",
+      "$g/8$",
+      "$g$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $g' = g/(1+h/R)^2$.",
+    "solutionSteps": [
+      "$g' = g/(1+1)^2 = g/4$."
+    ]
+  },
+  {
+    "id": "phy-grav-002",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Easy",
+    "conceptTag": "Depth Variation",
+    "status": "verified",
+    "stem": "At a depth $d = R/2$ below Earth's surface (uniform density), gravity is:",
+    "options": [
+      "$g/4$",
+      "$g/2$",
+      "$3g/4$",
+      "$g$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $g' = g(1 - d/R)$.",
+    "solutionSteps": [
+      "$g' = g(1 - 1/2) = g/2$."
+    ]
+  },
+  {
+    "id": "phy-grav-003",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Easy",
+    "conceptTag": "Escape Speed",
+    "status": "verified",
+    "stem": "The escape speed from Earth's surface is approximately:",
+    "options": [
+      "$7.9\\text{ km/s}$",
+      "$9.8\\text{ km/s}$",
+      "$11.2\\text{ km/s}$",
+      "$16.0\\text{ km/s}$"
+    ],
+    "correctIndex": 2,
+    "hint": "$v_e = \\sqrt{2gR}$.",
+    "solutionSteps": [
+      "Earth's escape speed is approximately $11.2\\text{ km/s}$."
+    ]
+  },
+  {
+    "id": "phy-grav-004",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Easy",
+    "conceptTag": "Kepler 2nd Law",
+    "status": "verified",
+    "stem": "Kepler's second law (equal areas in equal times) is a direct consequence of conservation of:",
+    "options": [
+      "Linear momentum",
+      "Angular momentum",
+      "Kinetic energy",
+      "Mass"
+    ],
+    "correctIndex": 1,
+    "hint": "Gravitational force is central (zero torque).",
+    "solutionSteps": [
+      "$dA/dt = L/(2m) = \\text{constant}$."
+    ]
+  },
+  {
+    "id": "phy-grav-005",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Easy",
+    "conceptTag": "Earth Centre",
+    "status": "verified",
+    "stem": "At the exact centre of a uniform solid Earth, the acceleration due to gravity is:",
+    "options": [
+      "$g$",
+      "$g/2$",
+      "$0$",
+      "$\\infty$"
+    ],
+    "correctIndex": 2,
+    "hint": "Set $d = R$ in $g(1 - d/R)$.",
+    "solutionSteps": [
+      "Symmetry cancels all pulls, giving $g = 0$ (though potential is non-zero)."
+    ]
+  },
+  {
+    "id": "phy-grav-006",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Easy",
+    "conceptTag": "Geostationary",
+    "status": "verified",
+    "stem": "The orbital time period of a geostationary satellite is:",
+    "options": [
+      "$84.6\\text{ min}$",
+      "$12\\text{ h}$",
+      "$24\\text{ h}$",
+      "$365\\text{ days}$"
+    ],
+    "correctIndex": 2,
+    "hint": "It stays fixed over one point on Earth's equator.",
+    "solutionSteps": [
+      "Geostationary satellites match Earth's rotation: $T = 24\\text{ h}$."
+    ]
+  },
+  {
+    "id": "phy-grav-007",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Easy",
+    "conceptTag": "Escape vs Orbital",
+    "status": "verified",
+    "stem": "At the same orbital distance $r$, the ratio of escape speed to orbital speed ($v_e / v_o$) is:",
+    "options": [
+      "$1/\\sqrt{2}$",
+      "$1$",
+      "$\\sqrt{2}$",
+      "$2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare $\\sqrt{2GM/r}$ and $\\sqrt{GM/r}$.",
+    "solutionSteps": [
+      "$v_e = \\sqrt{2}\\,v_o$."
+    ]
+  },
+  {
+    "id": "phy-grav-008",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Medium",
+    "conceptTag": "Kepler 3rd Law",
+    "status": "verified",
+    "stem": "If the orbital radius of a satellite becomes $4$ times larger, its time period becomes:",
+    "options": [
+      "$2$ times",
+      "$4$ times",
+      "$8$ times",
+      "$16$ times"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $T \\propto r^{3/2}$.",
+    "solutionSteps": [
+      "$T'/T = 4^{3/2} = 8$ times."
+    ]
+  },
+  {
+    "id": "phy-grav-009",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Medium",
+    "conceptTag": "Density Scaling",
+    "status": "verified",
+    "stem": "A planet has the same average density as Earth but twice its radius. Its surface gravity and escape speed are:",
+    "options": [
+      "Both double",
+      "Both quadruple",
+      "g doubles, v_e quadruples",
+      "Unchanged"
+    ],
+    "correctIndex": 0,
+    "hint": "Both $g \\propto \\rho R$ and $v_e \\propto R\\sqrt{\\rho}$.",
+    "solutionSteps": [
+      "Doubling $R$ at constant $\\rho$ doubles both $g$ and $v_e$."
+    ]
+  },
+  {
+    "id": "phy-grav-010",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Medium",
+    "conceptTag": "Raising Mass",
+    "status": "verified",
+    "stem": "The work required to raise a mass $m$ from Earth's surface to a height $h = R$ is:",
+    "options": [
+      "$mgR/4$",
+      "$mgR/2$",
+      "$mgR$",
+      "$2mgR$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\Delta U = \\frac{mgh}{1 + h/R}$.",
+    "solutionSteps": [
+      "$\\Delta U = \\frac{mgR}{1 + 1} = \\frac{mgR}{2}$."
+    ]
+  },
+  {
+    "id": "phy-grav-011",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Medium",
+    "conceptTag": "Satellite Energy",
+    "status": "verified",
+    "stem": "If a satellite's kinetic energy in orbit is $K$, its gravitational potential energy $U$ and total energy $E$ are:",
+    "options": [
+      "$-2K$ and $-K$",
+      "$-K$ and $-2K$",
+      "$+2K$ and $+K$",
+      "$-K$ and $+K$"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $E = -K = U/2$.",
+    "solutionSteps": [
+      "$U = -2K$ and $E = K + U = -K$."
+    ]
+  },
+  {
+    "id": "phy-grav-012",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Medium",
+    "conceptTag": "Escape Direction",
+    "status": "verified",
+    "stem": "Ignoring air resistance, the escape speed of a projectile projected at $60^\\circ$ to the horizontal compared with $90^\\circ$ is:",
+    "options": [
+      "Smaller",
+      "Larger",
+      "Identical",
+      "Half"
+    ],
+    "correctIndex": 2,
+    "hint": "Escape speed is found from energy conservation.",
+    "solutionSteps": [
+      "Escape speed depends only on $M$ and $R$, independent of launch direction."
+    ]
+  },
+  {
+    "id": "phy-grav-013",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Medium",
+    "conceptTag": "Higher Orbit",
+    "status": "verified",
+    "stem": "When a satellite is boosted to a higher circular orbit, its orbital speed and total energy respectively:",
+    "options": [
+      "Increase, increase",
+      "Decrease, increase",
+      "Decrease, decrease",
+      "Increase, decrease"
+    ],
+    "correctIndex": 1,
+    "hint": "$v_o \\propto 1/\\sqrt{r}$ while $E = -GMm/(2r)$ becomes less negative.",
+    "solutionSteps": [
+      "Speed drops, while total energy increases (less negative)."
+    ]
+  },
+  {
+    "id": "phy-grav-014",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Medium",
+    "conceptTag": "Small Height",
+    "status": "verified",
+    "stem": "At a small height $h \\ll R$ above Earth, the fractional drop in $g$ is approximately:",
+    "options": [
+      "$h/R$",
+      "$2h/R$",
+      "$h^2/R^2$",
+      "$h/(2R)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $g_h \\approx g(1 - 2h/R)$.",
+    "solutionSteps": [
+      "At height $h$, $g$ drops twice as fast as at depth $d = h$: $\\Delta g/g = 2h/R$."
+    ]
+  },
+  {
+    "id": "phy-grav-015",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Medium",
+    "conceptTag": "Rotation Effect",
+    "status": "verified",
+    "stem": "Because of Earth's rotation, the apparent reduction in $g$ is MAXIMUM at the:",
+    "options": [
+      "North pole",
+      "South pole",
+      "Equator",
+      "$45^\\circ$ latitude"
+    ],
+    "correctIndex": 2,
+    "hint": "Check $\\cos^2\\lambda$ in $g' = g - R\\omega^2\\cos^2\\lambda$.",
+    "solutionSteps": [
+      "At the equator $\\lambda = 0^\\circ$, so $\\cos^2\\lambda = 1$ (maximum reduction)."
+    ]
+  },
+  {
+    "id": "phy-grav-016",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Hard",
+    "conceptTag": "Weightlessness",
+    "status": "verified",
+    "stem": "Astronauts inside an orbiting space station experience weightlessness primarily because:",
+    "options": [
+      "Gravity is zero at that altitude",
+      "Both astronaut and station are in continuous free fall",
+      "Air pressure cancels gravity",
+      "The station shields them from Earth's mass"
+    ],
+    "correctIndex": 1,
+    "hint": "Gravity is still roughly $90\\%$ of surface $g$ in low Earth orbit.",
+    "solutionSteps": [
+      "Zero normal reaction occurs because both fall together toward Earth in orbit."
+    ]
+  },
+  {
+    "id": "phy-grav-017",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Hard",
+    "conceptTag": "Equal g Height/Depth",
+    "status": "verified",
+    "stem": "For small $h, d \\ll R$, the acceleration due to gravity at height $h$ equals that at depth $d$ when:",
+    "options": [
+      "$d = h$",
+      "$d = 2h$",
+      "$d = h/2$",
+      "$d = 4h$"
+    ],
+    "correctIndex": 1,
+    "hint": "Equate $1 - 2h/R = 1 - d/R$.",
+    "solutionSteps": [
+      "$2h/R = d/R \\implies d = 2h$."
+    ]
+  },
+  {
+    "id": "phy-grav-018",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Hard",
+    "conceptTag": "Kepler Inverse",
+    "status": "verified",
+    "stem": "If a planet's orbital period becomes $8$ times Earth's year, its orbital radius in AU is:",
+    "options": [
+      "$2\\text{ AU}$",
+      "$4\\text{ AU}$",
+      "$8\\text{ AU}$",
+      "$16\\text{ AU}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $r \\propto T^{2/3}$.",
+    "solutionSteps": [
+      "$r = 8^{2/3} = 4\\text{ AU}$."
+    ]
+  },
+  {
+    "id": "phy-grav-019",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Hard",
+    "conceptTag": "Near-Surface Period",
+    "status": "verified",
+    "stem": "The orbital period of a satellite skimming just above Earth's surface is closest to:",
+    "options": [
+      "$42\\text{ min}$",
+      "$84.6\\text{ min}$",
+      "$120\\text{ min}$",
+      "$24\\text{ h}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $T = 2\\pi\\sqrt{R/g}$.",
+    "solutionSteps": [
+      "For Earth, $2\\pi\\sqrt{R/g} \\approx 84.6\\text{ minutes}$."
+    ]
+  },
+  {
+    "id": "phy-grav-020",
+    "subject": "physics",
+    "chapterSlug": "gravitation",
+    "difficulty": "Hard",
+    "conceptTag": "Potential Sign",
+    "status": "verified",
+    "stem": "Gravitational potential on the surface of Earth of mass $M$ and radius $R$ is:",
+    "options": [
+      "$0$",
+      "$+GM/R$",
+      "$-GM/R$",
+      "$-GM/R^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Gravitational attraction makes potential negative relative to infinity.",
+    "solutionSteps": [
+      "$V = -GM/R$ (negative because work is released moving from $\\infty$)."
+    ]
+  }
+]

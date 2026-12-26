@@ -1,0 +1,122 @@
+{
+  "subject": "physics",
+  "slug": "oscillations-and-waves",
+  "title": "Oscillations and Waves",
+  "classLevel": 11,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "SHM Equations, Energy & Timing Shortcuts",
+      "body": "Simple harmonic motion obeys $a = -\\omega^2 x$ with $x = A\\sin(\\omega t + \\phi)$, $v = \\pm\\omega\\sqrt{A^2 - x^2}$, $v_{\\max} = \\omega A$, $a_{\\max} = \\omega^2 A$. Velocity leads displacement by $\\pi/2$; acceleration leads by $\\pi$. Energy: $K = \\frac{1}{2}m\\omega^2(A^2 - x^2)$, $U = \\frac{1}{2}m\\omega^2 x^2$, total $E = \\frac{1}{2}m\\omega^2 A^2$. $K = U$ at $x = \\pm A/\\sqrt{2}$.",
+      "keyPoint": "Time from $0 \\to A/2$ is $T/12$, while from $A/2 \\to A$ is $T/6$ (particle slows near extremes!).",
+      "diagram": {
+        "src": "/diagrams/oscillations-and-waves/osc-shm.webp",
+        "alt": "Displacement, velocity, and acceleration curves for SHM",
+        "caption": "v leads x by π/2; a is π out of phase with x."
+      }
+    },
+    {
+      "heading": "Springs, Pendulum & Wave Motion",
+      "body": "Spring period $T = 2\\pi\\sqrt{m/k}$ (series: $1/k = 1/k_1 + 1/k_2$; parallel: $k = k_1 + k_2$; cut into $n$ equal parts: each has $nk$). Simple pendulum: $T = 2\\pi\\sqrt{L/g_{\\text{eff}}}$ (independent of bob mass!). Waves: $v = f\\lambda$, $y = A\\sin(kx - \\omega t)$ moving along $+x$. String: $v = \\sqrt{T/\\mu}$. Sound: $v = \\sqrt{\\gamma RT/M}$.",
+      "keyPoint": "Reflection at a fixed end gives a $\\pi$ phase flip; at a free end, zero phase change.",
+      "diagram": {
+        "src": "/diagrams/oscillations-and-waves/osc-standing.webp",
+        "alt": "Standing wave harmonics on a fixed string showing nodes and antinodes",
+        "caption": "Adjacent nodes are λ/2 apart; node to adjacent antinode is λ/4."
+      }
+    },
+    {
+      "heading": "Organ Pipes & Resonance Tube",
+      "body": "An **open pipe** supports ALL harmonics ($f_n = \\frac{nv}{2L}$); a **closed pipe** supports ONLY ODD harmonics ($f_n = \\frac{(2n-1)v}{4L}$). First overtone of an open pipe is the 2nd harmonic; of a closed pipe is the 3rd harmonic. In a resonance tube, $v = 2f(l_2 - l_1)$ and end correction $e = \\frac{l_2 - 3l_1}{2}$.",
+      "keyPoint": "For identical length $L$, an open pipe's fundamental frequency is TWICE that of a closed pipe.",
+      "diagram": {
+        "src": "/diagrams/oscillations-and-waves/osc-organ-pipes.webp",
+        "alt": "Standing wave patterns in open and closed organ pipes",
+        "caption": "Open end = displacement antinode; closed end = displacement node."
+      }
+    },
+    {
+      "heading": "Beats & Tuning Forks",
+      "body": "Two waves of slightly different frequencies produce periodic loudness pulses at beat frequency $f_{\\text{beat}} = |f_1 - f_2|$. Loading a tuning fork prong with **wax** increases inertia and **lowers** its frequency; **filing** removes mass and **raises** its frequency.",
+      "keyPoint": "Wax lowers frequency; filing raises frequency — classic NEET beats question.",
+      "diagram": {
+        "src": "/diagrams/oscillations-and-waves/osc-beats.webp",
+        "alt": "Beat waveform envelope created by two close frequencies",
+        "caption": "Beat frequency equals |f₁ − f₂|."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "SHM Speed & Energy",
+        "tex": "v = \\omega\\sqrt{A^2-x^2},\\quad E = \\frac{1}{2}m\\omega^2 A^2",
+        "note": "K = U at x = ±A/√2"
+      },
+      {
+        "label": "Spring & Pendulum",
+        "tex": "T_s = 2\\pi\\sqrt{\\frac{m}{k}},\\quad T_p = 2\\pi\\sqrt{\\frac{L}{g_{\\text{eff}}}}",
+        "note": "Cut n parts → k' = nk"
+      },
+      {
+        "label": "Wave Speed",
+        "tex": "v = f\\lambda = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{\\gamma RT}{M}}",
+        "note": "f unchanged across media"
+      },
+      {
+        "label": "Open / Closed Pipes",
+        "tex": "f_{\\text{open}} = \\frac{nv}{2L},\\quad f_{\\text{closed}} = \\frac{(2n-1)v}{4L}",
+        "note": "Closed: odd harmonics only"
+      },
+      {
+        "label": "Resonance Tube",
+        "tex": "v = 2f(l_2 - l_1),\\quad e = \\frac{l_2 - 3l_1}{2}",
+        "note": "End correction e ≈ 0.6r"
+      },
+      {
+        "label": "Beats",
+        "tex": "f_{\\text{beat}} = |f_1 - f_2|",
+        "note": "Wax ↓ f; file ↑ f"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Feature",
+        "Open Pipe",
+        "Closed Pipe"
+      ],
+      "rows": [
+        [
+          "Fundamental",
+          "v / (2L)",
+          "v / (4L)"
+        ],
+        [
+          "Harmonics",
+          "All (1, 2, 3, ...)",
+          "Odd only (1, 3, 5, ...)"
+        ],
+        [
+          "1st Overtone",
+          "2nd harmonic",
+          "3rd harmonic"
+        ],
+        [
+          "pth Overtone",
+          "(p + 1)v / (2L)",
+          "(2p + 1)v / (4L)"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Physics Part II (Class XI)",
+    "chapterLabel": "Chapters 13 & 14: Oscillations & Waves",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "SHM phase relations, timing fractions (T/12 vs T/6), and energy split",
+      "Spring cutting & series/parallel constants, pendulum in accelerating lift",
+      "Organ pipes harmonics/overtones, resonance tube, and beat wax/file problems"
+    ]
+  }
+}

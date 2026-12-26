@@ -1,0 +1,362 @@
+[
+  {
+    "id": "phy-emw-001",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Easy",
+    "conceptTag": "Field Ratio",
+    "status": "verified",
+    "stem": "In a plane EM wave in vacuum, the peak electric field is $E_0 = 30\\text{ V/m}$. The peak magnetic field $B_0$ is:",
+    "options": [
+      "$10^{-8}\\text{ T}$",
+      "$10^{-7}\\text{ T}$",
+      "$10^{-6}\\text{ T}$",
+      "$9 \\times 10^9\\text{ T}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $B_0 = E_0 / c$.",
+    "solutionSteps": [
+      "$B_0 = \\frac{30}{3\\times 10^8} = 10^{-7}\\text{ T}$."
+    ]
+  },
+  {
+    "id": "phy-emw-002",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Easy",
+    "conceptTag": "Wavelength",
+    "status": "verified",
+    "stem": "The wavelength of a $100\\text{ MHz}$ electromagnetic wave in vacuum is:",
+    "options": [
+      "$0.3\\text{ m}$",
+      "$3\\text{ m}$",
+      "$30\\text{ m}$",
+      "$300\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\lambda = c / f$.",
+    "solutionSteps": [
+      "$\\lambda = \\frac{3\\times 10^8}{10^8} = 3\\text{ m}$."
+    ]
+  },
+  {
+    "id": "phy-emw-003",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Easy",
+    "conceptTag": "Spectrum Order",
+    "status": "verified",
+    "stem": "Which of the following electromagnetic waves has the HIGHEST frequency?",
+    "options": [
+      "Microwaves",
+      "Ultraviolet",
+      "X-rays",
+      "Gamma rays"
+    ],
+    "correctIndex": 3,
+    "hint": "Highest frequency comes from nuclear transitions.",
+    "solutionSteps": [
+      "Gamma rays have the shortest wavelength and highest frequency in the EM spectrum."
+    ]
+  },
+  {
+    "id": "phy-emw-004",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Easy",
+    "conceptTag": "Phase Relation",
+    "status": "verified",
+    "stem": "In a plane EM wave travelling in vacuum, the phase difference between the oscillating electric and magnetic fields is:",
+    "options": [
+      "$0^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctIndex": 0,
+    "hint": "They reach maxima and zeroes simultaneously.",
+    "solutionSteps": [
+      "$\u000bec{E}$ and $\u000bec{B}$ are perpendicular in space but oscillate in phase ($0^\\circ$)."
+    ]
+  },
+  {
+    "id": "phy-emw-005",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Easy",
+    "conceptTag": "Source of EM Waves",
+    "status": "verified",
+    "stem": "Electromagnetic waves are produced by:",
+    "options": [
+      "Stationary charges",
+      "Charges moving with constant velocity",
+      "Accelerating charges",
+      "Steady currents"
+    ],
+    "correctIndex": 2,
+    "hint": "A time-varying current/velocity radiates.",
+    "solutionSteps": [
+      "Only accelerating (e.g. oscillating) charges radiate EM waves."
+    ]
+  },
+  {
+    "id": "phy-emw-006",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Easy",
+    "conceptTag": "Vacuum Speed",
+    "status": "verified",
+    "stem": "Which EM wave travels fastest in vacuum?",
+    "options": [
+      "Gamma rays",
+      "X-rays",
+      "Radio waves",
+      "All travel at the same speed $c$"
+    ],
+    "correctIndex": 3,
+    "hint": "Vacuum speed is independent of frequency.",
+    "solutionSteps": [
+      "All EM waves propagate at $c = 3\\times 10^8\\text{ m/s}$ in vacuum."
+    ]
+  },
+  {
+    "id": "phy-emw-007",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Medium",
+    "conceptTag": "Speed in Medium",
+    "status": "verified",
+    "stem": "An EM wave enters a non-magnetic dielectric medium ($\\mu_r = 1$, $\\varepsilon_r = 4$). Its speed in the medium is:",
+    "options": [
+      "$0.75 \\times 10^8\\text{ m/s}$",
+      "$1.5 \\times 10^8\\text{ m/s}$",
+      "$3 \\times 10^8\\text{ m/s}$",
+      "$6 \\times 10^8\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $v = c / \\sqrt{\\mu_r\\varepsilon_r}$.",
+    "solutionSteps": [
+      "$v = \\frac{3\\times 10^8}{\\sqrt{4}} = 1.5\\times 10^8\\text{ m/s}$."
+    ]
+  },
+  {
+    "id": "phy-emw-008",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Medium",
+    "conceptTag": "Propagation Direction",
+    "status": "verified",
+    "stem": "If $\\vec{E}$ points along $+\\hat{i}$ and $\\vec{B}$ points along $+\\hat{j}$, the EM wave propagates along:",
+    "options": [
+      "$+\\hat{i}$",
+      "$+\\hat{j}$",
+      "$+\\hat{k}$",
+      "$-\\hat{k}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $\\vec{E}\\times\\vec{B}$.",
+    "solutionSteps": [
+      "$\\hat{i}\\times\\hat{j} = +\\hat{k}$."
+    ]
+  },
+  {
+    "id": "phy-emw-009",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Medium",
+    "conceptTag": "Displacement Current",
+    "status": "verified",
+    "stem": "A parallel-plate capacitor is being charged by a steady current of $2\\text{ A}$. The displacement current between the plates is:",
+    "options": [
+      "$0\\text{ A}$",
+      "$1\\text{ A}$",
+      "$2\\text{ A}$",
+      "$4\\text{ A}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Continuity requires $I_d = I_c$.",
+    "solutionSteps": [
+      "The displacement current equals the conduction current, $2\\text{ A}$."
+    ]
+  },
+  {
+    "id": "phy-emw-010",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Medium",
+    "conceptTag": "Energy Split",
+    "status": "verified",
+    "stem": "In a plane EM wave in vacuum, the ratio of average electric energy density to average magnetic energy density is:",
+    "options": [
+      "$1 : 2$",
+      "$1 : 1$",
+      "$2 : 1$",
+      "$c : 1$"
+    ],
+    "correctIndex": 1,
+    "hint": "Energy is shared equally between E and B.",
+    "solutionSteps": [
+      "$u_E = u_B$, so the ratio is $1 : 1$."
+    ]
+  },
+  {
+    "id": "phy-emw-011",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Medium",
+    "conceptTag": "Spectrum Uses",
+    "status": "verified",
+    "stem": "Which radiation is produced by a klystron or magnetron tube and used in radar systems?",
+    "options": [
+      "Infrared",
+      "Microwaves",
+      "Ultraviolet",
+      "X-rays"
+    ],
+    "correctIndex": 1,
+    "hint": "Wavelength range is $1\\text{ mm}$ to $0.1\\text{ m}$.",
+    "solutionSteps": [
+      "Microwaves are generated by klystrons/magnetrons and used in radar and ovens."
+    ]
+  },
+  {
+    "id": "phy-emw-012",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Medium",
+    "conceptTag": "Radiation Momentum",
+    "status": "verified",
+    "stem": "An EM wave carries energy $U$ and strikes a perfectly reflecting surface normally. The momentum transferred to the surface is:",
+    "options": [
+      "$U/(2c)$",
+      "$U/c$",
+      "$2U/c$",
+      "$Uc$"
+    ],
+    "correctIndex": 2,
+    "hint": "Direction reverses on reflection, doubling momentum change.",
+    "solutionSteps": [
+      "$\\Delta p = p_f - p_i = U/c - (-U/c) = 2U/c$."
+    ]
+  },
+  {
+    "id": "phy-emw-013",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Medium",
+    "conceptTag": "EM Intensity",
+    "status": "verified",
+    "stem": "A plane EM wave has peak electric field $E_0 = 100\\text{ V/m}$ in vacuum ($\\varepsilon_0 = 8.85\\times 10^{-12}$). Its average intensity is closest to:",
+    "options": [
+      "$6.6\\text{ W/m}^2$",
+      "$13.3\\text{ W/m}^2$",
+      "$26.6\\text{ W/m}^2$",
+      "$53.1\\text{ W/m}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $I = \\frac{1}{2}\\varepsilon_0 c E_0^2$.",
+    "solutionSteps": [
+      "$I = 0.5 \\times 8.85\\times 10^{-12} \\times 3\\times 10^8 \\times 10^4 \\approx 13.3\\text{ W/m}^2$."
+    ]
+  },
+  {
+    "id": "phy-emw-014",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Medium",
+    "conceptTag": "Spectrum Order",
+    "status": "verified",
+    "stem": "Which sequence is in strictly INCREASING order of wavelength?",
+    "options": [
+      "Radio < IR < Visible < UV",
+      "Gamma < X-rays < UV < Visible",
+      "Visible < UV < X-rays < IR",
+      "IR < Microwave < UV < Gamma"
+    ],
+    "correctIndex": 1,
+    "hint": "Gamma is shortest, radio is longest.",
+    "solutionSteps": [
+      "$\\lambda$: Gamma < X-rays < UV < Visible < IR < Microwave < Radio."
+    ]
+  },
+  {
+    "id": "phy-emw-015",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Hard",
+    "conceptTag": "Units Check",
+    "status": "verified",
+    "stem": "The dimensional formula of $\\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$ is identical to that of:",
+    "options": [
+      "Acceleration",
+      "Velocity",
+      "Momentum",
+      "Energy"
+    ],
+    "correctIndex": 1,
+    "hint": "It equals the speed of light $c$.",
+    "solutionSteps": [
+      "$c = 1/\\sqrt{\\mu_0\\varepsilon_0}$ has dimensions $[LT^{-1}]$ (velocity)."
+    ]
+  },
+  {
+    "id": "phy-emw-016",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Hard",
+    "conceptTag": "Deflection",
+    "status": "verified",
+    "stem": "When X-rays pass through a region containing strong electric and magnetic fields, they:",
+    "options": [
+      "Bend toward the positive plate",
+      "Bend toward the negative plate",
+      "Follow a circular path",
+      "Pass undeflected"
+    ],
+    "correctIndex": 3,
+    "hint": "X-rays are uncharged EM waves.",
+    "solutionSteps": [
+      "EM waves carry no charge and are unaffected by electric or magnetic fields."
+    ]
+  },
+  {
+    "id": "phy-emw-017",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Hard",
+    "conceptTag": "Frequency Invariance",
+    "status": "verified",
+    "stem": "When visible light passes from air into glass, which quantity stays strictly constant?",
+    "options": [
+      "Speed",
+      "Wavelength",
+      "Frequency",
+      "Intensity"
+    ],
+    "correctIndex": 2,
+    "hint": "Source sets frequency; medium sets speed and wavelength.",
+    "solutionSteps": [
+      "Frequency stays invariant across boundaries while speed and wavelength drop by $n$."
+    ]
+  },
+  {
+    "id": "phy-emw-018",
+    "subject": "physics",
+    "chapterSlug": "electromagnetic-waves",
+    "difficulty": "Hard",
+    "conceptTag": "Radiation Pressure",
+    "status": "verified",
+    "stem": "If EM waves of intensity $I$ strike a completely absorbing black surface normally, the radiation pressure exerted is:",
+    "options": [
+      "$I/(2c)$",
+      "$I/c$",
+      "$2I/c$",
+      "$Ic$"
+    ],
+    "correctIndex": 1,
+    "hint": "Absorbing surface receives momentum $U/c$ per unit time and area.",
+    "solutionSteps": [
+      "Radiation pressure for total absorption is $P = I/c$."
+    ]
+  }
+]
