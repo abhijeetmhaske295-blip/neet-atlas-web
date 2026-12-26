@@ -2,7 +2,7 @@
   {
     "id": "chem-sbc-001",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Moles",
     "status": "verified",
@@ -22,7 +22,7 @@
   {
     "id": "chem-sbc-002",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "STP Volume",
     "status": "verified",
@@ -42,7 +42,7 @@
   {
     "id": "chem-sbc-003",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Vapour Density",
     "status": "verified",
@@ -62,7 +62,7 @@
   {
     "id": "chem-sbc-004",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Avogadro",
     "status": "verified",
@@ -82,7 +82,7 @@
   {
     "id": "chem-sbc-005",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Medium",
     "conceptTag": "Atom Count",
     "status": "verified",
@@ -102,7 +102,7 @@
   {
     "id": "chem-sbc-006",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "STP Trap",
     "status": "verified",
@@ -122,7 +122,7 @@
   {
     "id": "chem-sbc-007",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Dilution",
     "status": "verified",
@@ -142,7 +142,7 @@
   {
     "id": "chem-sbc-008",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Molality",
     "status": "verified",
@@ -162,7 +162,7 @@
   {
     "id": "chem-sbc-009",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Molar Mass",
     "status": "verified",
@@ -182,7 +182,7 @@
   {
     "id": "chem-sbc-010",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Empirical",
     "status": "verified",
@@ -202,7 +202,7 @@
   {
     "id": "chem-sbc-011",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Medium",
     "conceptTag": "Limiting Reagent",
     "status": "verified",
@@ -222,7 +222,7 @@
   {
     "id": "chem-sbc-012",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Laws",
     "status": "verified",
@@ -242,7 +242,7 @@
   {
     "id": "chem-sbc-013",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Laws",
     "status": "verified",
@@ -262,7 +262,7 @@
   {
     "id": "chem-sbc-014",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Moles",
     "status": "verified",
@@ -282,7 +282,7 @@
   {
     "id": "chem-sbc-015",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Molarity",
     "status": "verified",
@@ -302,7 +302,7 @@
   {
     "id": "chem-sbc-016",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Temperature",
     "status": "verified",
@@ -322,7 +322,7 @@
   {
     "id": "chem-sbc-017",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Medium",
     "conceptTag": "Molecular Formula",
     "status": "verified",
@@ -342,7 +342,7 @@
   {
     "id": "chem-sbc-018",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Pure Substance",
     "status": "verified",
@@ -362,7 +362,7 @@
   {
     "id": "chem-sbc-019",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Moles",
     "status": "verified",
@@ -382,7 +382,7 @@
   {
     "id": "chem-sbc-020",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Sig Figs",
     "status": "verified",
@@ -402,7 +402,7 @@
   {
     "id": "chem-sbc-021",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "STP",
     "status": "verified",
@@ -422,7 +422,7 @@
   {
     "id": "chem-sbc-022",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Mass Percent",
     "status": "verified",
@@ -442,7 +442,7 @@
   {
     "id": "chem-sbc-023",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Medium",
     "conceptTag": "Mixing",
     "status": "verified",
@@ -462,7 +462,7 @@
   {
     "id": "chem-sbc-024",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Atomic Mass",
     "status": "verified",
@@ -482,7 +482,7 @@
   {
     "id": "chem-sbc-025",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Limiting Reagent",
     "status": "verified",
@@ -502,7 +502,7 @@
   {
     "id": "chem-sbc-026",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "SI Units",
     "status": "verified",
@@ -522,7 +522,7 @@
   {
     "id": "chem-sbc-027",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Laws",
     "status": "verified",
@@ -542,7 +542,7 @@
   {
     "id": "chem-sbc-028",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Medium",
     "conceptTag": "Mole Fraction",
     "status": "verified",
@@ -562,7 +562,7 @@
   {
     "id": "chem-sbc-029",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Moles",
     "status": "verified",
@@ -582,7 +582,7 @@
   {
     "id": "chem-sbc-030",
     "subject": "chemistry",
-    "chapterSlug": "some-basic-concepts",
+    "chapterSlug": "basic-concepts-chemistry",
     "difficulty": "Easy",
     "conceptTag": "Molar Mass",
     "status": "verified",

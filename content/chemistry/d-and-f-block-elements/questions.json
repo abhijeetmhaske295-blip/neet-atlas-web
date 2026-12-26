@@ -2,7 +2,7 @@
   {
     "id": "chem-df-001",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Transition Definition",
     "status": "verified",
@@ -22,7 +22,7 @@
   {
     "id": "chem-df-002",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Oxidation State",
     "status": "verified",
@@ -42,7 +42,7 @@
   {
     "id": "chem-df-003",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "KMnO₄",
     "status": "verified",
@@ -62,7 +62,7 @@
   {
     "id": "chem-df-004",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Medium",
     "conceptTag": "n-Factor",
     "status": "verified",
@@ -82,7 +82,7 @@
   {
     "id": "chem-df-005",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Medium",
     "conceptTag": "n-Factor",
     "status": "verified",
@@ -102,7 +102,7 @@
   {
     "id": "chem-df-006",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Configuration",
     "status": "verified",
@@ -122,7 +122,7 @@
   {
     "id": "chem-df-007",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Lanthanoid Contraction",
     "status": "verified",
@@ -142,7 +142,7 @@
   {
     "id": "chem-df-008",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Medium",
     "conceptTag": "Lanthanoid Contraction",
     "status": "verified",
@@ -162,7 +162,7 @@
   {
     "id": "chem-df-009",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Lanthanoids",
     "status": "verified",
@@ -182,7 +182,7 @@
   {
     "id": "chem-df-010",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "KMnO₄ Titrations",
     "status": "verified",
@@ -202,7 +202,7 @@
   {
     "id": "chem-df-011",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Colourless Ions",
     "status": "verified",
@@ -222,7 +222,7 @@
   {
     "id": "chem-df-012",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Medium",
     "conceptTag": "Magnetic Moment",
     "status": "verified",
@@ -242,7 +242,7 @@
   {
     "id": "chem-df-013",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Dichromate",
     "status": "verified",
@@ -262,7 +262,7 @@
   {
     "id": "chem-df-014",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Oxidation State",
     "status": "verified",
@@ -282,7 +282,7 @@
   {
     "id": "chem-df-015",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Medium",
     "conceptTag": "Actinoids",
     "status": "verified",
@@ -302,7 +302,7 @@
   {
     "id": "chem-df-016",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Oxidation State",
     "status": "verified",
@@ -322,7 +322,7 @@
   {
     "id": "chem-df-017",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Magnetic Moment",
     "status": "verified",
@@ -342,7 +342,7 @@
   {
     "id": "chem-df-018",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Magnetic Moment",
     "status": "verified",
@@ -362,7 +362,7 @@
   {
     "id": "chem-df-019",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Trends",
     "status": "verified",
@@ -382,7 +382,7 @@
   {
     "id": "chem-df-020",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Trends",
     "status": "verified",
@@ -402,7 +402,7 @@
   {
     "id": "chem-df-021",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Medium",
     "conceptTag": "Dichromate",
     "status": "verified",
@@ -422,7 +422,7 @@
   {
     "id": "chem-df-022",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Medium",
     "conceptTag": "Alloy",
     "status": "verified",
@@ -442,7 +442,7 @@
   {
     "id": "chem-df-023",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "f-Block",
     "status": "verified",
@@ -462,7 +462,7 @@
   {
     "id": "chem-df-024",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "f-Block",
     "status": "verified",
@@ -482,7 +482,7 @@
   {
     "id": "chem-df-025",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Medium",
     "conceptTag": "Catalysts",
     "status": "verified",
@@ -502,7 +502,7 @@
   {
     "id": "chem-df-026",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Configuration",
     "status": "verified",
@@ -522,7 +522,7 @@
   {
     "id": "chem-df-027",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Medium",
     "conceptTag": "Lanthanoids",
     "status": "verified",
@@ -542,7 +542,7 @@
   {
     "id": "chem-df-028",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Interstitial",
     "status": "verified",
@@ -562,7 +562,7 @@
   {
     "id": "chem-df-029",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "KMnO₄",
     "status": "verified",
@@ -582,7 +582,7 @@
   {
     "id": "chem-df-030",
     "subject": "chemistry",
-    "chapterSlug": "d-and-f-block",
+    "chapterSlug": "d-and-f-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Magnetic Moment",
     "status": "verified",

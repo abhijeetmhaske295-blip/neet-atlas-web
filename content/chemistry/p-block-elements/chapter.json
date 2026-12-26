@@ -1,6 +1,6 @@
 {
   "subject": "chemistry",
-  "slug": "p-block",
+  "slug": "p-block-elements",
   "title": "The p-Block Elements",
   "classLevel": 12,
   "isHighYield": true,
@@ -13,7 +13,7 @@
       "heading": "Group 13 (B, Al, Ga, In, Tl)",
       "body": "- Boron is a non-metal; its trihalides are electron deficient. Lewis acidity: BF₃ < BCl₃ < BBr₃.\n- AlCl₃ exists as a dimer. Al₂O₃ is amphoteric.",
       "diagram": {
-        "src": "/diagrams/chemistry/p-block/pb-diborane.webp",
+        "src": "/diagrams/chemistry/p-block-elements/pb-diborane.webp",
         "alt": "Bridge bonding structure of diborane B2H6",
         "caption": "Diborane has two 3c–2e banana bonds."
       }
@@ -22,7 +22,7 @@
       "heading": "Group 14 (C, Si, Ge, Sn, Pb)",
       "body": "- Catenation: C ≫ Si > Ge ≈ Sn.\n- CO₂ is a molecular gas; SiO₂ is a network solid.\n- SiCl₄ hydrolyses; CCl₄ does not (no d orbitals on C).\n- Allotropes: diamond (sp³), graphite (sp², conducts), fullerene.",
       "diagram": {
-        "src": "/diagrams/chemistry/p-block/pb-allotropes.webp",
+        "src": "/diagrams/chemistry/p-block-elements/pb-allotropes.webp",
         "alt": "Carbon allotropes: diamond, graphite, and fullerene",
         "caption": "Structure of carbon allotropes."
       }
@@ -31,7 +31,7 @@
       "heading": "Group 15 (N, P, As, Sb, Bi)",
       "body": "- N₂ has a very strong triple bond. N cannot form NCl₅.\n- Hydride basicity: NH₃ > PH₃ > AsH₃ > SbH₃ > BiH₃.\n- Basicity of oxoacids = number of O–H groups.",
       "diagram": {
-        "src": "/diagrams/chemistry/p-block/pb-oxoacids.webp",
+        "src": "/diagrams/chemistry/p-block-elements/pb-oxoacids.webp",
         "alt": "Oxoacids of phosphorus highlighting P-H bonds",
         "caption": "P–H bonds confer reducing power."
       }
@@ -52,7 +52,7 @@
       "heading": "Hydride boiling points",
       "body": "NH₃, H₂O and HF are unusually high because of hydrogen bonding.",
       "diagram": {
-        "src": "/diagrams/chemistry/p-block/pb-boiling.webp",
+        "src": "/diagrams/chemistry/p-block-elements/pb-boiling.webp",
         "alt": "Hydride boiling point trends across Groups 15, 16, and 17",
         "caption": "Anomalous boiling points of NH₃, H₂O, and HF."
       }

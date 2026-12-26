@@ -1,6 +1,6 @@
 {
   "subject": "chemistry",
-  "slug": "some-basic-concepts",
+  "slug": "basic-concepts-chemistry",
   "title": "Some Basic Concepts of Chemistry",
   "classLevel": 11,
   "isHighYield": true,
@@ -9,7 +9,7 @@
       "heading": "Matter",
       "body": "An **element** has one kind of atom. A **compound** has elements combined in a fixed ratio.",
       "diagram": {
-        "src": "/diagrams/chemistry/some-basic-concepts/sbc-matter.webp",
+        "src": "/diagrams/chemistry/basic-concepts-chemistry/sbc-matter.webp",
         "alt": "Classification of matter into pure substances and mixtures",
         "caption": "Classification of matter."
       }
@@ -22,7 +22,7 @@
       "heading": "Atomic mass and the mole",
       "body": "- 1 u = 1/12 of the mass of a carbon-12 atom = 1.66 × 10⁻²⁴ g.\n- Average atomic mass = Σ(isotope mass × fraction).\n- 1 mole = 6.022 × 10²³ particles.\n\nMolar volume of an ideal gas: 22.4 L at 273 K and 1 atm (22.7 L at 273 K and 1 bar).",
       "diagram": {
-        "src": "/diagrams/chemistry/some-basic-concepts/sbc-mole.webp",
+        "src": "/diagrams/chemistry/basic-concepts-chemistry/sbc-mole.webp",
         "alt": "Mole concept conversion map connecting mass, particles, and gas volume",
         "caption": "Central mole conversion hub."
       }
@@ -35,7 +35,7 @@
       "heading": "Stoichiometry",
       "body": "Balance the equation, convert to moles, then use the coefficient ratio.\n\n**Limiting reagent:** the one with the smallest (moles / coefficient). It decides the product.",
       "diagram": {
-        "src": "/diagrams/chemistry/some-basic-concepts/sbc-limiting.webp",
+        "src": "/diagrams/chemistry/basic-concepts-chemistry/sbc-limiting.webp",
         "alt": "Visual analogy for limiting reagent and excess reactant",
         "caption": "Limiting reagent dictates maximum product formed."
       }

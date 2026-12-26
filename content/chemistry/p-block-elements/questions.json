@@ -2,7 +2,7 @@
   {
     "id": "chem-pb-001",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 13",
     "status": "verified",
@@ -22,7 +22,7 @@
   {
     "id": "chem-pb-002",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Diborane",
     "status": "verified",
@@ -42,7 +42,7 @@
   {
     "id": "chem-pb-003",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 17",
     "status": "verified",
@@ -62,7 +62,7 @@
   {
     "id": "chem-pb-004",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 17",
     "status": "verified",
@@ -82,7 +82,7 @@
   {
     "id": "chem-pb-005",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 17",
     "status": "verified",
@@ -102,7 +102,7 @@
   {
     "id": "chem-pb-006",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 15",
     "status": "verified",
@@ -122,7 +122,7 @@
   {
     "id": "chem-pb-007",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Medium",
     "conceptTag": "Oxoacids",
     "status": "verified",
@@ -142,7 +142,7 @@
   {
     "id": "chem-pb-008",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Medium",
     "conceptTag": "Oxoacids",
     "status": "verified",
@@ -162,7 +162,7 @@
   {
     "id": "chem-pb-009",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 16",
     "status": "verified",
@@ -182,7 +182,7 @@
   {
     "id": "chem-pb-010",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 15",
     "status": "verified",
@@ -202,7 +202,7 @@
   {
     "id": "chem-pb-011",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 14",
     "status": "verified",
@@ -222,7 +222,7 @@
   {
     "id": "chem-pb-012",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Medium",
     "conceptTag": "Group 13",
     "status": "verified",
@@ -242,7 +242,7 @@
   {
     "id": "chem-pb-013",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 18",
     "status": "verified",
@@ -262,7 +262,7 @@
   {
     "id": "chem-pb-014",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Medium",
     "conceptTag": "Group 15",
     "status": "verified",
@@ -282,7 +282,7 @@
   {
     "id": "chem-pb-015",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 14",
     "status": "verified",
@@ -302,7 +302,7 @@
   {
     "id": "chem-pb-016",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 13",
     "status": "verified",
@@ -322,7 +322,7 @@
   {
     "id": "chem-pb-017",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 13",
     "status": "verified",
@@ -342,7 +342,7 @@
   {
     "id": "chem-pb-018",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 14",
     "status": "verified",
@@ -362,7 +362,7 @@
   {
     "id": "chem-pb-019",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 14",
     "status": "verified",
@@ -382,7 +382,7 @@
   {
     "id": "chem-pb-020",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 15",
     "status": "verified",
@@ -402,7 +402,7 @@
   {
     "id": "chem-pb-021",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 15",
     "status": "verified",
@@ -422,7 +422,7 @@
   {
     "id": "chem-pb-022",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 16",
     "status": "verified",
@@ -442,7 +442,7 @@
   {
     "id": "chem-pb-023",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 16",
     "status": "verified",
@@ -462,7 +462,7 @@
   {
     "id": "chem-pb-024",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 17",
     "status": "verified",
@@ -482,7 +482,7 @@
   {
     "id": "chem-pb-025",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 17",
     "status": "verified",
@@ -502,7 +502,7 @@
   {
     "id": "chem-pb-026",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 17",
     "status": "verified",
@@ -522,7 +522,7 @@
   {
     "id": "chem-pb-027",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 18",
     "status": "verified",
@@ -542,7 +542,7 @@
   {
     "id": "chem-pb-028",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Medium",
     "conceptTag": "Group 18",
     "status": "verified",
@@ -562,7 +562,7 @@
   {
     "id": "chem-pb-029",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 13",
     "status": "verified",
@@ -582,7 +582,7 @@
   {
     "id": "chem-pb-030",
     "subject": "chemistry",
-    "chapterSlug": "p-block",
+    "chapterSlug": "p-block-elements",
     "difficulty": "Easy",
     "conceptTag": "Group 15",
     "status": "verified",

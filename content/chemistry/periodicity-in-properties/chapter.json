@@ -1,6 +1,6 @@
 {
   "subject": "chemistry",
-  "slug": "periodicity",
+  "slug": "periodicity-in-properties",
   "title": "Classification of Elements and Periodicity",
   "classLevel": 11,
   "isHighYield": true,
@@ -13,7 +13,7 @@
       "heading": "The long form table",
       "body": "- 7 periods, 18 groups. Period number = highest n.\n- s-block: ns¹⁻² · p-block: ns² np¹⁻⁶ · d-block: (n−1)d¹⁻¹⁰ ns⁰⁻² · f-block: (n−2)f¹⁻¹⁴ (n−1)d⁰⁻¹ ns²\n- Group: s-block = ns electrons; p-block = 10 + valence electrons.\n- Names for Z > 100 use digit roots: 0 nil, 1 un, 2 bi, 3 tri, 4 quad, 5 pent, 6 hex, 7 sept, 8 oct, 9 enn. Z = 120 is unbinilium (Ubn).",
       "diagram": {
-        "src": "/diagrams/chemistry/periodicity/pt-table.webp",
+        "src": "/diagrams/chemistry/periodicity-in-properties/pt-table.webp",
         "alt": "Long form periodic table blocks s, p, d, and f",
         "caption": "s-, p-, d-, and f-block layout."
       }
@@ -22,7 +22,7 @@
       "heading": "Trends",
       "body": "| Property | Across a period | Down a group |\n|---|---|---|\n| Atomic radius | decreases | increases |\n| Ionisation enthalpy | generally increases | decreases |\n| Electron gain enthalpy | generally more negative | generally less negative |\n| Electronegativity | increases | decreases |\n| Metallic character | decreases | increases |\n\n- Cation < parent atom < anion.\n- **Isoelectronic:** N³⁻ > O²⁻ > F⁻ > Na⁺ > Mg²⁺ > Al³⁺.",
       "diagram": {
-        "src": "/diagrams/chemistry/periodicity/pt-radius.webp",
+        "src": "/diagrams/chemistry/periodicity-in-properties/pt-radius.webp",
         "alt": "Atomic and ionic radius trends across periods and down groups",
         "caption": "Atomic radius decreases across a period, increases down a group."
       }
@@ -31,7 +31,7 @@
       "heading": "Ionisation enthalpy",
       "body": "- Exceptions: B < Be and Al < Mg (p electron is easier to remove); O < N and S < P (half-filled stability).\n- A very large jump in successive values shows that a noble gas core has been reached.",
       "diagram": {
-        "src": "/diagrams/chemistry/periodicity/pt-ie.webp",
+        "src": "/diagrams/chemistry/periodicity-in-properties/pt-ie.webp",
         "alt": "First ionisation enthalpy anomalies in Periods 2 and 3",
         "caption": "Be > B and N > O peaks due to stable subshells."
       }

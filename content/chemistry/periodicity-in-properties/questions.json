@@ -2,7 +2,7 @@
   {
     "id": "chem-per-001",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "IE₁ Anomaly",
     "status": "verified",
@@ -22,7 +22,7 @@
   {
     "id": "chem-per-002",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Electron Gain",
     "status": "verified",
@@ -42,7 +42,7 @@
   {
     "id": "chem-per-003",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Electronegativity",
     "status": "verified",
@@ -62,7 +62,7 @@
   {
     "id": "chem-per-004",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Isoelectronic",
     "status": "verified",
@@ -82,7 +82,7 @@
   {
     "id": "chem-per-005",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Medium",
     "conceptTag": "Isoelectronic",
     "status": "verified",
@@ -102,7 +102,7 @@
   {
     "id": "chem-per-006",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Medium",
     "conceptTag": "IE₁ Period 3",
     "status": "verified",
@@ -122,7 +122,7 @@
   {
     "id": "chem-per-007",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Group 13 Size",
     "status": "verified",
@@ -142,7 +142,7 @@
   {
     "id": "chem-per-008",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Oxides",
     "status": "verified",
@@ -162,7 +162,7 @@
   {
     "id": "chem-per-009",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Oxides",
     "status": "verified",
@@ -182,7 +182,7 @@
   {
     "id": "chem-per-010",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Diagonal",
     "status": "verified",
@@ -202,7 +202,7 @@
   {
     "id": "chem-per-011",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Diagonal",
     "status": "verified",
@@ -222,7 +222,7 @@
   {
     "id": "chem-per-012",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Medium",
     "conceptTag": "IE Successive",
     "status": "verified",
@@ -242,7 +242,7 @@
   {
     "id": "chem-per-013",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Periods",
     "status": "verified",
@@ -262,7 +262,7 @@
   {
     "id": "chem-per-014",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Noble Gases",
     "status": "verified",
@@ -282,7 +282,7 @@
   {
     "id": "chem-per-015",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Mendeleev",
     "status": "verified",
@@ -302,7 +302,7 @@
   {
     "id": "chem-per-016",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Blocks",
     "status": "verified",
@@ -322,7 +322,7 @@
   {
     "id": "chem-per-017",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Blocks",
     "status": "verified",
@@ -342,7 +342,7 @@
   {
     "id": "chem-per-018",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Metallic",
     "status": "verified",
@@ -362,7 +362,7 @@
   {
     "id": "chem-per-019",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Acidic Oxides",
     "status": "verified",
@@ -382,7 +382,7 @@
   {
     "id": "chem-per-020",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Medium",
     "conceptTag": "IUPAC Naming",
     "status": "verified",
@@ -402,7 +402,7 @@
   {
     "id": "chem-per-021",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Radius",
     "status": "verified",
@@ -422,7 +422,7 @@
   {
     "id": "chem-per-022",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Radius",
     "status": "verified",
@@ -442,7 +442,7 @@
   {
     "id": "chem-per-023",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Medium",
     "conceptTag": "Electron Gain",
     "status": "verified",
@@ -462,7 +462,7 @@
   {
     "id": "chem-per-024",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Halogens",
     "status": "verified",
@@ -482,7 +482,7 @@
   {
     "id": "chem-per-025",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Electronegativity",
     "status": "verified",
@@ -502,7 +502,7 @@
   {
     "id": "chem-per-026",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Trends",
     "status": "verified",
@@ -522,7 +522,7 @@
   {
     "id": "chem-per-027",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Medium",
     "conceptTag": "Contraction",
     "status": "verified",
@@ -542,7 +542,7 @@
   {
     "id": "chem-per-028",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Screening",
     "status": "verified",
@@ -562,7 +562,7 @@
   {
     "id": "chem-per-029",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Easy",
     "conceptTag": "Blocks",
     "status": "verified",
@@ -582,7 +582,7 @@
   {
     "id": "chem-per-030",
     "subject": "chemistry",
-    "chapterSlug": "periodicity",
+    "chapterSlug": "periodicity-in-properties",
     "difficulty": "Medium",
     "conceptTag": "IE₁",
     "status": "verified",

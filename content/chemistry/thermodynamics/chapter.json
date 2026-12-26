@@ -1,6 +1,6 @@
 {
   "subject": "chemistry",
-  "slug": "chemical-thermodynamics",
+  "slug": "thermodynamics",
   "title": "Chemical Thermodynamics",
   "classLevel": 11,
   "isHighYield": true,
@@ -13,7 +13,7 @@
       "heading": "First law",
       "body": "**ΔU = q + w** (w = work done ON the system; physics uses the opposite sign for work)\n\n- Irreversible against constant pressure: w = −P_ext ΔV\n- Reversible isothermal: w = −2.303 nRT log(V₂/V₁)\n- Free expansion: w = 0",
       "diagram": {
-        "src": "/diagrams/chemistry/chemical-thermodynamics/ct-work.webp",
+        "src": "/diagrams/chemistry/thermodynamics/ct-work.webp",
         "alt": "P-V diagram comparing reversible and irreversible expansion work",
         "caption": "Work in reversible vs irreversible paths."
       }
@@ -22,7 +22,7 @@
       "heading": "Enthalpy",
       "body": "- H = U + PV. q_p = ΔH, q_v = ΔU.\n- ΔH = ΔU + Δn_g RT (Δn_g counts gas moles only)\n- C_p − C_v = R per mole of ideal gas.",
       "diagram": {
-        "src": "/diagrams/chemistry/chemical-thermodynamics/ct-profile.webp",
+        "src": "/diagrams/chemistry/thermodynamics/ct-profile.webp",
         "alt": "Exothermic and endothermic reaction enthalpy profiles",
         "caption": "Exothermic (ΔH < 0) vs endothermic (ΔH > 0)."
       }
@@ -35,7 +35,7 @@
       "heading": "Hess's law",
       "body": "The enthalpy change is the same whatever the route.",
       "diagram": {
-        "src": "/diagrams/chemistry/chemical-thermodynamics/ct-hess.webp",
+        "src": "/diagrams/chemistry/thermodynamics/ct-hess.webp",
         "alt": "Hess's law enthalpy cycle schematic",
         "caption": "Enthalpy is a state function independent of path."
       }
@@ -44,7 +44,7 @@
       "heading": "Entropy and Gibbs energy",
       "body": "- ΔS = q_rev/T. Entropy generally rises: solid < liquid < gas.\n- Second law: a spontaneous process has ΔS_total > 0.\n- ΔG = ΔH − TΔS. Spontaneous if ΔG < 0 (constant T, P); equilibrium if ΔG = 0.\n- ΔG° = −2.303 RT log K = −nFE°\n\n| ΔH | ΔS | Spontaneous |\n|---|---|---|\n| − | + | at all temperatures |\n| + | − | never |\n| − | − | at low T |\n| + | + | at high T |",
       "diagram": {
-        "src": "/diagrams/chemistry/chemical-thermodynamics/ct-gibbs.webp",
+        "src": "/diagrams/chemistry/thermodynamics/ct-gibbs.webp",
         "alt": "Spontaneity matrix based on signs of ΔH and ΔS",
         "caption": "Spontaneity conditions from ΔG = ΔH − TΔS."
       }

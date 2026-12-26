@@ -2,7 +2,7 @@
   {
     "id": "chem-ct-001",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Spontaneity",
     "status": "verified",
@@ -22,7 +22,7 @@
   {
     "id": "chem-ct-002",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Equilibrium",
     "status": "verified",
@@ -42,7 +42,7 @@
   {
     "id": "chem-ct-003",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Medium",
     "conceptTag": "ΔH vs ΔU",
     "status": "verified",
@@ -62,7 +62,7 @@
   {
     "id": "chem-ct-004",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Medium",
     "conceptTag": "First Law",
     "status": "verified",
@@ -82,7 +82,7 @@
   {
     "id": "chem-ct-005",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "State Function",
     "status": "verified",
@@ -102,7 +102,7 @@
   {
     "id": "chem-ct-006",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Medium",
     "conceptTag": "Crossover Temp",
     "status": "verified",
@@ -122,7 +122,7 @@
   {
     "id": "chem-ct-007",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Enthalpy",
     "status": "verified",
@@ -142,7 +142,7 @@
   {
     "id": "chem-ct-008",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Units",
     "status": "verified",
@@ -162,7 +162,7 @@
   {
     "id": "chem-ct-009",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Bond Enthalpy",
     "status": "verified",
@@ -182,7 +182,7 @@
   {
     "id": "chem-ct-010",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Intensive vs Extensive",
     "status": "verified",
@@ -202,7 +202,7 @@
   {
     "id": "chem-ct-011",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Medium",
     "conceptTag": "Spontaneity",
     "status": "verified",
@@ -222,7 +222,7 @@
   {
     "id": "chem-ct-012",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Standard Enthalpy",
     "status": "verified",
@@ -242,7 +242,7 @@
   {
     "id": "chem-ct-013",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Medium",
     "conceptTag": "Hess's Law",
     "status": "verified",
@@ -262,7 +262,7 @@
   {
     "id": "chem-ct-014",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Entropy",
     "status": "verified",
@@ -282,7 +282,7 @@
   {
     "id": "chem-ct-015",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Second Law",
     "status": "verified",
@@ -302,7 +302,7 @@
   {
     "id": "chem-ct-016",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Spontaneity",
     "status": "verified",
@@ -322,7 +322,7 @@
   {
     "id": "chem-ct-017",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Medium",
     "conceptTag": "Spontaneity",
     "status": "verified",
@@ -342,7 +342,7 @@
   {
     "id": "chem-ct-018",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "System Types",
     "status": "verified",
@@ -362,7 +362,7 @@
   {
     "id": "chem-ct-019",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Adiabatic",
     "status": "verified",
@@ -382,7 +382,7 @@
   {
     "id": "chem-ct-020",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Isothermal Free",
     "status": "verified",
@@ -402,7 +402,7 @@
   {
     "id": "chem-ct-021",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Medium",
     "conceptTag": "ΔH vs ΔU",
     "status": "verified",
@@ -422,7 +422,7 @@
   {
     "id": "chem-ct-022",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Entropy",
     "status": "verified",
@@ -442,7 +442,7 @@
   {
     "id": "chem-ct-023",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Medium",
     "conceptTag": "Gibbs–K",
     "status": "verified",
@@ -462,7 +462,7 @@
   {
     "id": "chem-ct-024",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Extensive",
     "status": "verified",
@@ -482,7 +482,7 @@
   {
     "id": "chem-ct-025",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Combustion",
     "status": "verified",
@@ -502,7 +502,7 @@
   {
     "id": "chem-ct-026",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Medium",
     "conceptTag": "Neutralization",
     "status": "verified",
@@ -522,7 +522,7 @@
   {
     "id": "chem-ct-027",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Third Law",
     "status": "verified",
@@ -542,7 +542,7 @@
   {
     "id": "chem-ct-028",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Medium",
     "conceptTag": "Work",
     "status": "verified",
@@ -562,7 +562,7 @@
   {
     "id": "chem-ct-029",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Easy",
     "conceptTag": "Spontaneity",
     "status": "verified",
@@ -582,7 +582,7 @@
   {
     "id": "chem-ct-030",
     "subject": "chemistry",
-    "chapterSlug": "chemical-thermodynamics",
+    "chapterSlug": "thermodynamics",
     "difficulty": "Hard",
     "conceptTag": "ΔH vs ΔU",
     "status": "verified",
