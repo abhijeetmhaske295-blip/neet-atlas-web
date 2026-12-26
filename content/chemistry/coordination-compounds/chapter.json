@@ -1,0 +1,122 @@
+{
+  "subject": "chemistry",
+  "slug": "coordination-compounds",
+  "title": "Coordination Compounds",
+  "classLevel": 12,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Basics",
+      "body": "- **Werner:** primary valency (ionisable, oxidation state) and secondary valency (non-ionisable, coordination number).\n- **Ligand:** donates an electron pair. Monodentate (Cl⁻, NH₃), didentate (en, C₂O₄²⁻), hexadentate (EDTA⁴⁻), ambidentate (NO₂⁻, SCN⁻).\n- Chelates are more stable.\n- Double salts break into all ions in water; complexes keep the coordination sphere."
+    },
+    {
+      "heading": "IUPAC naming",
+      "body": "1. Cation first, then anion.\n2. Ligands in alphabetical order (ignore di, tri), then the metal.\n3. Anionic ligands end in -ido; NH₃ is ammine, H₂O aqua, CO carbonyl.\n4. Anionic complex: metal ends in -ate (ferrate, cuprate, argentate).\n\nK₄[Fe(CN)₆] is potassium hexacyanidoferrate(II).",
+      "diagram": {
+        "src": "/diagrams/chemistry/coordination-compounds/cc-facmer.webp",
+        "alt": "Facial (fac) and meridional (mer) isomers of MA3B3",
+        "caption": "fac–mer isomerism in MA₃B₃ complexes."
+      }
+    },
+    {
+      "heading": "Isomerism",
+      "body": "- Structural: ionisation, solvate, linkage, coordination.\n- Stereo: geometrical and optical.",
+      "diagram": {
+        "src": "/diagrams/chemistry/coordination-compounds/cc-cistrans.webp",
+        "alt": "Cis and trans isomers of MA4B2 octahedral complex",
+        "caption": "Geometrical cis–trans isomerism."
+      }
+    },
+    {
+      "heading": "Valence bond theory",
+      "body": "| Complex | Hybridisation | Unpaired e⁻ | Shape |\n|---|---|---|---|\n| [Co(NH₃)₆]³⁺ | d²sp³ | 0 | octahedral |\n| [CoF₆]³⁻ | sp³d² | 4 | octahedral |\n| [Ni(CN)₄]²⁻ | dsp² | 0 | square planar |\n| [NiCl₄]²⁻ | sp³ | 2 | tetrahedral |\n| [Ni(CO)₄] | sp³ | 0 | tetrahedral |",
+      "diagram": {
+        "src": "/diagrams/chemistry/coordination-compounds/cc-optical.webp",
+        "alt": "Mirror-image optical isomers of tris(en) complex",
+        "caption": "Optical isomerism in M(en)₃."
+      }
+    },
+    {
+      "heading": "Crystal field theory",
+      "body": "- Octahedral CFSE = (−0.4 n_t2g + 0.6 n_eg)Δo, plus pairing energy.\n- Δt ≈ (4/9)Δo, so tetrahedral complexes are usually high spin.\n- Δo > P: low spin. Δo < P: high spin.\n- Series: I⁻ < Br⁻ < SCN⁻ < Cl⁻ < F⁻ < OH⁻ < C₂O₄²⁻ < H₂O < NCS⁻ < EDTA⁴⁻ < NH₃ < en < CN⁻ < CO\n- Colour comes from d–d transitions; the colour seen is complementary to the light absorbed.",
+      "diagram": {
+        "src": "/diagrams/chemistry/coordination-compounds/cc-cft.webp",
+        "alt": "Octahedral and tetrahedral d-orbital crystal field splitting",
+        "caption": "CFT splitting: Δt = (4/9) Δo."
+      }
+    },
+    {
+      "heading": "Carbonyls and uses",
+      "body": "Metal carbonyls have σ donation and π back bonding. Examples of complexes: haemoglobin (Fe), chlorophyll (Mg), vitamin B12 (Co), cisplatin (anticancer), EDTA (hardness of water)."
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Tetrahedral Splitting",
+        "tex": "\\Delta_t = \\frac{4}{9}\\,\\Delta_o",
+        "note": "Usually high-spin"
+      },
+      {
+        "label": "Spin-Only Magnetic",
+        "tex": "\\mu = \\sqrt{n(n+2)}\\text{ BM}",
+        "note": "n = unpaired d electrons"
+      },
+      {
+        "label": "Octahedral CFSE",
+        "tex": "\\text{CFSE} = (-0.4\\,n_{t_{2g}} + 0.6\\,n_{e_g})\\Delta_o",
+        "note": "Add pairing energy if paired"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Complex Type",
+        "Geometrical",
+        "Optical",
+        "Note"
+      ],
+      "rows": [
+        [
+          "$MA_4B_2$ (octahedral)",
+          "cis, trans",
+          "None",
+          "Classic pair"
+        ],
+        [
+          "$MA_3B_3$ (octahedral)",
+          "fac, mer",
+          "None",
+          "Same vs T-arrangement"
+        ],
+        [
+          "$[M(en)_3]$",
+          "None",
+          "d / l pair",
+          "Optically active"
+        ],
+        [
+          "$[M(en)_2Cl_2]$",
+          "cis, trans",
+          "Only cis",
+          "trans has symmetry plane"
+        ],
+        [
+          "Tetrahedral $MA_2B_2$",
+          "None",
+          "None",
+          "All positions adjacent"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Chemistry Part I — Class 12",
+    "chapterLabel": "Unit 5: Coordination Compounds",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Strong-field vs weak-field ligands (spectrochemical series)",
+      "Geometrical (cis/trans, fac/mer) and optical isomerism",
+      "Crystal field splitting (Δo vs Δt) and magnetic moment"
+    ]
+  }
+}

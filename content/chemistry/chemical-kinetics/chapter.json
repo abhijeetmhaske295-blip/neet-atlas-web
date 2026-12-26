@@ -1,0 +1,111 @@
+{
+  "subject": "chemistry",
+  "slug": "chemical-kinetics",
+  "title": "Chemical Kinetics",
+  "classLevel": 12,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Rate of reaction",
+      "body": "For aA + bB → cC: rate = −(1/a) d[A]/dt = −(1/b) d[B]/dt = (1/c) d[C]/dt\n\nRate depends on concentration, temperature, pressure (gases), surface area and catalyst."
+    },
+    {
+      "heading": "Rate law, order and molecularity",
+      "body": "Rate = k[A]ˣ[B]ʸ, order = x + y\n\n| Order | Molecularity |\n|---|---|\n| found by experiment | from an elementary step |\n| can be zero or a fraction | whole number: 1, 2, rarely 3 |\n| for the overall reaction | only for an elementary step |\n\n- Unit of k: (mol L⁻¹)¹⁻ⁿ s⁻¹\n- The slowest step decides the overall rate."
+    },
+    {
+      "heading": "Integrated rate equations",
+      "body": "| | Zero order | First order |\n|---|---|---|\n| Equation | [A] = [A]₀ − kt | k = (2.303/t) log([A]₀/[A]) |\n| Straight line | [A] vs t | ln[A] vs t |\n| Half-life | [A]₀/2k | 0.693/k |\n\n**Pseudo first order:** one reactant is in large excess, e.g. acid hydrolysis of an ester, inversion of cane sugar.",
+      "diagram": {
+        "src": "/diagrams/chemistry/chemical-kinetics/ck-order.webp",
+        "alt": "Concentration vs time plots for zero, first, and second order reactions",
+        "caption": "Characteristic kinetic plots for zero and first order."
+      }
+    },
+    {
+      "heading": "Temperature and activation energy",
+      "body": "- k = A e^(−Ea/RT)\n- log(k₂/k₁) = (Ea/2.303R)(1/T₁ − 1/T₂)\n- The rate often roughly doubles for a 10 K rise.",
+      "diagram": {
+        "src": "/diagrams/chemistry/chemical-kinetics/ck-arrhenius.webp",
+        "alt": "Arrhenius plot of ln k versus 1/T with slope -Ea/R",
+        "caption": "Slope of ln k vs 1/T gives −Ea/R."
+      }
+    },
+    {
+      "heading": "Collision theory and catalysts",
+      "body": "Rate = Z_AB × e^(−Ea/RT), with a steric factor P for orientation. A reaction needs enough energy and the right orientation.\n\nA catalyst gives a path with lower Ea. It does not change ΔH, ΔG or K.",
+      "diagram": {
+        "src": "/diagrams/chemistry/chemical-kinetics/ck-catalyst.webp",
+        "alt": "Energy profile showing lowered activation energy with a catalyst",
+        "caption": "Catalysts lower Ea without changing ΔH."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Zero-Order Integrated",
+        "tex": "[A] = [A]_0 - kt",
+        "note": "t₁/₂ = [A]₀ / (2k)"
+      },
+      {
+        "label": "First-Order Integrated",
+        "tex": "k = \\frac{2.303}{t}\\log\\frac{[A]_0}{[A]}",
+        "note": "t₁/₂ = 0.693 / k"
+      },
+      {
+        "label": "Half-Life Scaling",
+        "tex": "t_{1/2} \\propto [A]_0^{1-n}",
+        "note": "Independent of [A]₀ for n=1"
+      },
+      {
+        "label": "Arrhenius Equation",
+        "tex": "k = A e^{-E_a/RT}",
+        "note": "ln k vs 1/T slope = −Ea/R"
+      },
+      {
+        "label": "Two-Temp Arrhenius",
+        "tex": "\\log\\frac{k_2}{k_1} = \\frac{E_a}{2.303R}\\left(\\frac{T_2-T_1}{T_1 T_2}\\right)",
+        "note": "Use Kelvin & match J/kJ"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Order",
+        "Units of $k$",
+        "Half-life $t_{1/2}$",
+        "Linear Plot"
+      ],
+      "rows": [
+        [
+          "Zero ($n=0$)",
+          "$\\text{mol L}^{-1}\\text{ s}^{-1}$",
+          "$[A]_0/(2k)$",
+          "$[A]$ vs $t$"
+        ],
+        [
+          "First ($n=1$)",
+          "$\\text{s}^{-1}$",
+          "$0.693/k$",
+          "$\\log[A]$ vs $t$"
+        ],
+        [
+          "Second ($n=2$)",
+          "$\\text{L mol}^{-1}\\text{ s}^{-1}$",
+          "$1/(k[A]_0)$",
+          "$1/[A]$ vs $t$"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Chemistry Part I — Class 12",
+    "chapterLabel": "Unit 3: Chemical Kinetics",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Zero- and first-order integrated rate equations and half-lives",
+      "Units of rate constant k for nth-order reactions",
+      "Arrhenius equation plots and effect of catalyst on Ea"
+    ]
+  }
+}

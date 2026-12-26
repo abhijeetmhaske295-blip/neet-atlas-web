@@ -1,0 +1,115 @@
+{
+  "subject": "chemistry",
+  "slug": "equilibrium",
+  "title": "Equilibrium",
+  "classLevel": 11,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Dynamic equilibrium",
+      "body": "At equilibrium the forward and backward rates are equal. Concentrations stay constant but need not be equal.",
+      "diagram": {
+        "src": "/diagrams/chemistry/equilibrium/eq-time.webp",
+        "alt": "Forward and reverse rates converging at chemical equilibrium",
+        "caption": "At equilibrium, forward rate equals reverse rate."
+      }
+    },
+    {
+      "heading": "Equilibrium constant",
+      "body": "For aA + bB ⇌ cC + dD: Kc = [C]ᶜ[D]ᵈ / [A]ᵃ[B]ᵇ\n- Kp = Kc(RT)^Δn, with Δn = gas moles of products − reactants.\n- Pure solids and liquids are left out.\n- Reverse reaction: 1/K. Multiply by n: Kⁿ. Add reactions: multiply K values.\n- K depends only on temperature (for a given equation). A catalyst does not change it.\n- ΔG° = −2.303 RT log K\n\n**Reaction quotient Q:** Q < K goes forward, Q > K goes backward, Q = K is equilibrium."
+    },
+    {
+      "heading": "Le Chatelier's principle",
+      "body": "| Change | Shift |\n|---|---|\n| Add reactant | forward |\n| Raise pressure (by lowering volume) | towards fewer gas moles |\n| Raise temperature | in the endothermic direction |\n| Inert gas, constant V | none |\n| Inert gas, constant P | towards more gas moles |\n| Catalyst | none |\n\n# Part B: Ionic equilibrium"
+    },
+    {
+      "heading": "Acids and bases",
+      "body": "- Arrhenius: gives H⁺ or OH⁻. Brønsted: proton donor or acceptor. Lewis: electron pair acceptor or donor.\n- Kw = [H⁺][OH⁻] = 10⁻¹⁴ at 298 K. pH = −log[H⁺], pH + pOH = 14.\n- Weak acid: α = √(Ka/C), [H⁺] = √(KaC) (small α).\n- Conjugate pair: Ka × Kb = Kw.",
+      "diagram": {
+        "src": "/diagrams/chemistry/equilibrium/eq-titration.webp",
+        "alt": "pH titration curve showing equivalence point jump",
+        "caption": "Acid–base titration curve & indicator range."
+      }
+    },
+    {
+      "heading": "Salt hydrolysis (298 K)",
+      "body": "| Salt from | pH |\n|---|---|\n| Strong acid + strong base | 7 |\n| Weak acid + strong base | 7 + ½(pKa + log C) |\n| Strong acid + weak base | 7 − ½(pKb + log C) |\n| Weak acid + weak base | 7 + ½(pKa − pKb) |"
+    },
+    {
+      "heading": "Buffers",
+      "body": "- Acidic: pH = pKa + log([salt]/[acid])\n- Basic: pOH = pKb + log([salt]/[base])"
+    },
+    {
+      "heading": "Solubility product",
+      "body": "- AB: Ksp = s². AB₂: Ksp = 4s³. AB₃: Ksp = 27s⁴.\n- Precipitate forms when ionic product > Ksp.\n- A common ion lowers solubility."
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Kp and Kc",
+        "tex": "K_p = K_c(RT)^{\\Delta n_g}",
+        "note": "R = 0.0831 L·bar/(mol·K)"
+      },
+      {
+        "label": "Weak Acid pH",
+        "tex": "[H^+] = \\sqrt{K_a C}",
+        "note": "pH = ½(pKa − log C)"
+      },
+      {
+        "label": "Conjugate Pair",
+        "tex": "pK_a + pK_b = 14",
+        "note": "At 298 K"
+      },
+      {
+        "label": "Henderson Buffer",
+        "tex": "\\text{pH} = pK_a + \\log\\frac{[\\text{Salt}]}{[\\text{Acid}]}",
+        "note": "Acidic buffer"
+      },
+      {
+        "label": "Solubility Product",
+        "tex": "AB:\\ K_{sp}=s^2,\\quad AB_2:\\ K_{sp}=4s^3",
+        "note": "Compare using s, not Ksp!"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Salt Type",
+        "Hydrolysis Result",
+        "pH at 298 K"
+      ],
+      "rows": [
+        [
+          "Strong acid + Strong base",
+          "None",
+          "$= 7$"
+        ],
+        [
+          "Weak acid + Strong base",
+          "Basic",
+          "$> 7$"
+        ],
+        [
+          "Strong acid + Weak base",
+          "Acidic",
+          "$< 7$"
+        ],
+        [
+          "Weak acid + Weak base",
+          "Depends on $pK_a, pK_b$",
+          "$7 + \\frac{1}{2}(pK_a - pK_b)$"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Chemistry Part I — Class 11",
+    "chapterLabel": "Unit 6: Equilibrium",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Kp vs Kc and Le Chatelier's principle shifts",
+      "pH of weak acids, buffers, and 10⁻⁸ M HCl trap",
+      "Solubility product (Ksp) and common-ion effect"
+    ]
+  }
+}

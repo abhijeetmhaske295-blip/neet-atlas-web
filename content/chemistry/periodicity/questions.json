@@ -1,0 +1,602 @@
+[
+  {
+    "id": "chem-per-001",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "IE₁ Anomaly",
+    "status": "verified",
+    "stem": "The correct order of first ionisation enthalpy ($IE_1$) of B, Be, N, O is:",
+    "options": [
+      "B < Be < O < N",
+      "Be < B < N < O",
+      "B < Be < N < O",
+      "O < N < Be < B"
+    ],
+    "correctIndex": 0,
+    "hint": "Be (full $2s^2$) beats B; N (half-filled $2p^3$) beats O.",
+    "solutionSteps": [
+      "$IE_1$: $\\text{Li} < \\text{B} < \\text{Be} < \\text{C} < \\text{O} < \\text{N} < \\text{F} < \\text{Ne}$."
+    ]
+  },
+  {
+    "id": "chem-per-002",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Electron Gain",
+    "status": "verified",
+    "stem": "Which halogen has the most negative electron gain enthalpy?",
+    "options": [
+      "F",
+      "Cl",
+      "Br",
+      "I"
+    ],
+    "correctIndex": 1,
+    "hint": "Small $2p$ subshell of F causes repulsion.",
+    "solutionSteps": [
+      "Order of most negative $\\Delta_{eg}H$: $\\text{Cl} > \\text{F} > \\text{Br} > \\text{I}$."
+    ]
+  },
+  {
+    "id": "chem-per-003",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Electronegativity",
+    "status": "verified",
+    "stem": "The most electronegative element in the periodic table is:",
+    "options": [
+      "Cl",
+      "O",
+      "F",
+      "N"
+    ],
+    "correctIndex": 2,
+    "hint": "Pauling EN = 3.98.",
+    "solutionSteps": [
+      "$\\text{F} > \\text{O} > \\text{N} \\approx \\text{Cl}$."
+    ]
+  },
+  {
+    "id": "chem-per-004",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Isoelectronic",
+    "status": "verified",
+    "stem": "Which isoelectronic ion has the **smallest** radius?",
+    "options": [
+      "$\\text{N}^{3-}$",
+      "$\\text{O}^{2-}$",
+      "$\\text{F}^-$",
+      "$\\text{Al}^{3+}$"
+    ],
+    "correctIndex": 3,
+    "hint": "All have 10 electrons; more protons pull tighter.",
+    "solutionSteps": [
+      "$\\text{Al}^{3+}$ ($Z=13$) has the highest nuclear charge, so smallest radius."
+    ]
+  },
+  {
+    "id": "chem-per-005",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Medium",
+    "conceptTag": "Isoelectronic",
+    "status": "verified",
+    "stem": "Correct order of ionic radii for $\\text{O}^{2-}, \\text{F}^-, \\text{Na}^+, \\text{Mg}^{2+}$ is:",
+    "options": [
+      "$\\text{Mg}^{2+} > \\text{Na}^+ > \\text{F}^- > \\text{O}^{2-}$",
+      "$\\text{O}^{2-} > \\text{F}^- > \\text{Na}^+ > \\text{Mg}^{2+}$",
+      "$\\text{F}^- > \\text{O}^{2-} > \\text{Mg}^{2+} > \\text{Na}^+$",
+      "All equal"
+    ],
+    "correctIndex": 1,
+    "hint": "Higher negative charge = larger radius.",
+    "solutionSteps": [
+      "More protons shrink the 10-electron cloud."
+    ]
+  },
+  {
+    "id": "chem-per-006",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Medium",
+    "conceptTag": "IE₁ Period 3",
+    "status": "verified",
+    "stem": "Which element has a higher first ionisation enthalpy than Sulfur ($Z=16$)?",
+    "options": [
+      "Na",
+      "Mg",
+      "Al",
+      "P"
+    ],
+    "correctIndex": 3,
+    "hint": "Half-filled $3p^3$ subshell.",
+    "solutionSteps": [
+      "Phosphorus ($3p^3$) has higher $IE_1$ than Sulfur ($3p^4$)."
+    ]
+  },
+  {
+    "id": "chem-per-007",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Group 13 Size",
+    "status": "verified",
+    "stem": "Why is the atomic radius of Ga nearly equal to (slightly smaller than) Al?",
+    "options": [
+      "Lanthanoid contraction",
+      "Poor shielding by $3d$ electrons",
+      "Higher oxidation state",
+      "Full $4p$ shell"
+    ],
+    "correctIndex": 1,
+    "hint": "First transition series intervenes before Ga.",
+    "solutionSteps": [
+      "Poor shielding of ten $3d$ electrons increases $Z_{\\text{eff}}$ on Ga."
+    ]
+  },
+  {
+    "id": "chem-per-008",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Oxides",
+    "status": "verified",
+    "stem": "Which of the following is an **amphoteric** oxide?",
+    "options": [
+      "$\\text{Na}_2\\text{O}$",
+      "$\\text{Al}_2\\text{O}_3$",
+      "$\\text{SO}_3$",
+      "$\\text{CO}_2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Reacts with both HCl and NaOH.",
+    "solutionSteps": [
+      "$\\text{Al}_2\\text{O}_3$ and $\\text{ZnO}$ are classic amphoteric oxides."
+    ]
+  },
+  {
+    "id": "chem-per-009",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Oxides",
+    "status": "verified",
+    "stem": "Which oxide is **neutral**?",
+    "options": [
+      "$\\text{CO}$",
+      "$\\text{CO}_2$",
+      "$\\text{SO}_2$",
+      "$\\text{P}_4\\text{O}_{10}$"
+    ],
+    "correctIndex": 0,
+    "hint": "CO, NO, and $\\text{N}_2\\text{O}$ are neutral.",
+    "solutionSteps": [
+      "Carbon monoxide (CO) shows neither acidic nor basic character."
+    ]
+  },
+  {
+    "id": "chem-per-010",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Diagonal",
+    "status": "verified",
+    "stem": "Lithium shows diagonal similarity with:",
+    "options": [
+      "Be",
+      "Mg",
+      "Al",
+      "Si"
+    ],
+    "correctIndex": 1,
+    "hint": "Period 2 Group 1 ↔ Period 3 Group 2.",
+    "solutionSteps": [
+      "Similar charge-to-size ratio links Li and Mg."
+    ]
+  },
+  {
+    "id": "chem-per-011",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Diagonal",
+    "status": "verified",
+    "stem": "Beryllium shows a diagonal relationship with:",
+    "options": [
+      "Mg",
+      "B",
+      "Al",
+      "Li"
+    ],
+    "correctIndex": 2,
+    "hint": "Group 2 Period 2 ↔ Group 13 Period 3.",
+    "solutionSteps": [
+      "Be and Al both form amphoteric oxides and covalent chlorides."
+    ]
+  },
+  {
+    "id": "chem-per-012",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Medium",
+    "conceptTag": "IE Successive",
+    "status": "verified",
+    "stem": "A huge jump between $IE_2$ and $IE_3$ indicates the element belongs to:",
+    "options": [
+      "Group 1",
+      "Group 2",
+      "Group 13",
+      "Group 17"
+    ],
+    "correctIndex": 1,
+    "hint": "Two valence electrons easily lost.",
+    "solutionSteps": [
+      "After losing 2 electrons, it reaches a noble-gas core (Group 2)."
+    ]
+  },
+  {
+    "id": "chem-per-013",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Periods",
+    "status": "verified",
+    "stem": "How many elements are present in the 4th period of the periodic table?",
+    "options": [
+      "8",
+      "18",
+      "32",
+      "2"
+    ],
+    "correctIndex": 1,
+    "hint": "Fills $4s, 3d, 4p$.",
+    "solutionSteps": [
+      "$2 + 10 + 6 = 18$ elements."
+    ]
+  },
+  {
+    "id": "chem-per-014",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Noble Gases",
+    "status": "verified",
+    "stem": "Why do noble gas atomic radii appear larger than halogens in the same period?",
+    "options": [
+      "More protons",
+      "Measured as van der Waals radii",
+      "Less shielding",
+      "Ionic bonding"
+    ],
+    "correctIndex": 1,
+    "hint": "Do not compare van der Waals directly to covalent radii.",
+    "solutionSteps": [
+      "Noble gases don't normally form covalent bonds, so van der Waals radius is quoted."
+    ]
+  },
+  {
+    "id": "chem-per-015",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Mendeleev",
+    "status": "verified",
+    "stem": "Modern periodic law is based on:",
+    "options": [
+      "Atomic mass",
+      "Atomic number",
+      "Neutron number",
+      "Density"
+    ],
+    "correctIndex": 1,
+    "hint": "Moseley's X-ray work.",
+    "solutionSteps": [
+      "Properties are periodic functions of atomic number ($Z$)."
+    ]
+  },
+  {
+    "id": "chem-per-016",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Blocks",
+    "status": "verified",
+    "stem": "Elements of Groups 1 and 2 belong to which block?",
+    "options": [
+      "$s$-block",
+      "$p$-block",
+      "$d$-block",
+      "$f$-block"
+    ],
+    "correctIndex": 0,
+    "hint": "Last electron enters $s$-subshell.",
+    "solutionSteps": [
+      "Alkali and alkaline earth metals form the $s$-block."
+    ]
+  },
+  {
+    "id": "chem-per-017",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Blocks",
+    "status": "verified",
+    "stem": "Transition elements belong to the:",
+    "options": [
+      "$s$-block",
+      "$p$-block",
+      "$d$-block",
+      "$f$-block"
+    ],
+    "correctIndex": 2,
+    "hint": "Partially filled $d$-subshells.",
+    "solutionSteps": [
+      "Groups 3 to 12 make up the $d$-block."
+    ]
+  },
+  {
+    "id": "chem-per-018",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Metallic",
+    "status": "verified",
+    "stem": "Which element has the strongest metallic character among Li, Na, K, Cs?",
+    "options": [
+      "Li",
+      "Na",
+      "K",
+      "Cs"
+    ],
+    "correctIndex": 3,
+    "hint": "Largest radius, lowest $IE_1$.",
+    "solutionSteps": [
+      "Metallic character increases down Group 1 → Cs."
+    ]
+  },
+  {
+    "id": "chem-per-019",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Acidic Oxides",
+    "status": "verified",
+    "stem": "Across Period 3 from $\\text{Na}_2\\text{O}$ to $\\text{Cl}_2\\text{O}_7$, oxide character changes from:",
+    "options": [
+      "Acidic to basic",
+      "Basic to acidic",
+      "Neutral to basic",
+      "Unchanged"
+    ],
+    "correctIndex": 1,
+    "hint": "Metals give basic, non-metals give acidic oxides.",
+    "solutionSteps": [
+      "Transitions basic → amphoteric ($\\text{Al}_2\\text{O}_3$) → acidic."
+    ]
+  },
+  {
+    "id": "chem-per-020",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Medium",
+    "conceptTag": "IUPAC Naming",
+    "status": "verified",
+    "stem": "The IUPAC systematic name for element with atomic number $Z = 114$ is:",
+    "options": [
+      "Ununbium",
+      "Ununquadium",
+      "Ununhexium",
+      "Unnilquadium"
+    ],
+    "correctIndex": 1,
+    "hint": "1 = un, 4 = quad.",
+    "solutionSteps": [
+      "$114 \\to$ un-un-quad-ium."
+    ]
+  },
+  {
+    "id": "chem-per-021",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Radius",
+    "status": "verified",
+    "stem": "Cationic radius compared to its parent neutral atom is always:",
+    "options": [
+      "Larger",
+      "Smaller",
+      "Equal",
+      "Double"
+    ],
+    "correctIndex": 1,
+    "hint": "Less electron repulsion, higher $Z_{\\text{eff}}$.",
+    "solutionSteps": [
+      "Losing electrons shrinks the electron cloud."
+    ]
+  },
+  {
+    "id": "chem-per-022",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Radius",
+    "status": "verified",
+    "stem": "Anionic radius compared to its parent neutral atom is always:",
+    "options": [
+      "Larger",
+      "Smaller",
+      "Equal",
+      "Half"
+    ],
+    "correctIndex": 0,
+    "hint": "Added electron repulsion.",
+    "solutionSteps": [
+      "Gaining electrons expands the electron cloud."
+    ]
+  },
+  {
+    "id": "chem-per-023",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Medium",
+    "conceptTag": "Electron Gain",
+    "status": "verified",
+    "stem": "Which element has a **positive** first electron gain enthalpy?",
+    "options": [
+      "Cl",
+      "O",
+      "N",
+      "F"
+    ],
+    "correctIndex": 2,
+    "hint": "Stable half-filled $2p^3$ resists adding an electron.",
+    "solutionSteps": [
+      "Nitrogen (and noble gases, Be, Mg) have positive $\\Delta_{eg}H_1$."
+    ]
+  },
+  {
+    "id": "chem-per-024",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Halogens",
+    "status": "verified",
+    "stem": "Which element has the highest second ionisation enthalpy among Li, Be, B, C?",
+    "options": [
+      "Li",
+      "Be",
+      "B",
+      "C"
+    ],
+    "correctIndex": 0,
+    "hint": "Second electron comes from noble gas $1s^2$ core.",
+    "solutionSteps": [
+      "After losing 1 electron, $\\text{Li}^+$ has the stable $1s^2$ configuration."
+    ]
+  },
+  {
+    "id": "chem-per-025",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Electronegativity",
+    "status": "verified",
+    "stem": "Across a period from left to right, electronegativity generally:",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Remains constant",
+      "Becomes zero"
+    ],
+    "correctIndex": 0,
+    "hint": "Nuclear pull increases as radius shrinks.",
+    "solutionSteps": [
+      "Smaller atoms attract shared bonding electrons more strongly."
+    ]
+  },
+  {
+    "id": "chem-per-026",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Trends",
+    "status": "verified",
+    "stem": "Which element has the smallest atomic radius in Period 2 (excluding Ne)?",
+    "options": [
+      "Li",
+      "C",
+      "N",
+      "F"
+    ],
+    "correctIndex": 3,
+    "hint": "Rightmost reactive element.",
+    "solutionSteps": [
+      "Fluorine is the smallest atom in Period 2."
+    ]
+  },
+  {
+    "id": "chem-per-027",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Medium",
+    "conceptTag": "Contraction",
+    "status": "verified",
+    "stem": "Zr ($4d$) and Hf ($5d$) have nearly identical atomic radii due to:",
+    "options": [
+      "$d$-block contraction",
+      "Lanthanoid contraction",
+      "Inert-pair effect",
+      "Diagonal relationship"
+    ],
+    "correctIndex": 1,
+    "hint": "14 lanthanoids precede Hf.",
+    "solutionSteps": [
+      "Poor $4f$ shielding offsets the extra shell."
+    ]
+  },
+  {
+    "id": "chem-per-028",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Screening",
+    "status": "verified",
+    "stem": "The shielding effectiveness of subshells follows the order:",
+    "options": [
+      "$s < p < d < f$",
+      "$s > p > d > f$",
+      "$p > s > d > f$",
+      "All equal"
+    ],
+    "correctIndex": 1,
+    "hint": "Closest to nucleus shields best.",
+    "solutionSteps": [
+      "$s$ orbitals penetrate closest to the nucleus; $f$ shields poorest."
+    ]
+  },
+  {
+    "id": "chem-per-029",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Easy",
+    "conceptTag": "Blocks",
+    "status": "verified",
+    "stem": "General valence configuration of $p$-block elements (except He) is:",
+    "options": [
+      "$ns^1$",
+      "$ns^2$",
+      "$ns^2 np^{1-6}$",
+      "$(n-1)d^{1-10} ns^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Groups 13 to 18.",
+    "solutionSteps": [
+      "$p$-block fills the outer $np$ subshell."
+    ]
+  },
+  {
+    "id": "chem-per-030",
+    "subject": "chemistry",
+    "chapterSlug": "periodicity",
+    "difficulty": "Medium",
+    "conceptTag": "IE₁",
+    "status": "verified",
+    "stem": "Among Na, K, Rb, Cs, which has the **highest** first ionisation enthalpy?",
+    "options": [
+      "Na",
+      "K",
+      "Rb",
+      "Cs"
+    ],
+    "correctIndex": 0,
+    "hint": "Smallest radius in Group 1.",
+    "solutionSteps": [
+      "$IE_1$ decreases down the group, so Na is highest."
+    ]
+  }
+]

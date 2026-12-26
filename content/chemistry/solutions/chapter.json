@@ -1,0 +1,126 @@
+{
+  "subject": "chemistry",
+  "slug": "solutions",
+  "title": "Solutions",
+  "classLevel": 12,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Concentration",
+      "body": "- Mass %, volume %, ppm = (part/total) × 10⁶.\n- Mole fraction x_A = n_A/(n_A + n_B).\n- Molarity (per L solution, changes with T), molality (per kg solvent, does not)."
+    },
+    {
+      "heading": "Solubility of gases",
+      "body": "**Henry's law:** p = K_H x. Larger K_H means lower solubility. Gases are less soluble at higher temperature."
+    },
+    {
+      "heading": "Raoult's law",
+      "body": "- Volatile liquids: p_A = x_A p_A°, P = x_A p_A° + x_B p_B°\n- Vapour composition: y_A = p_A/P\n\n| | Ideal | Positive deviation | Negative deviation |\n|---|---|---|---|\n| A–B attraction | same as A–A, B–B | weaker | stronger |\n| ΔH_mix, ΔV_mix | 0 | positive | negative |\n| Example | benzene + toluene | ethanol + acetone | chloroform + acetone |\n\n**Azeotropes** boil without change of composition. Positive deviation gives minimum boiling (ethanol + water); negative gives maximum boiling (nitric acid + water).",
+      "diagram": {
+        "src": "/diagrams/chemistry/solutions/sol-raoult.webp",
+        "alt": "Vapour pressure plots for ideal and non-ideal solutions",
+        "caption": "Positive and negative deviations from Raoult's law."
+      }
+    },
+    {
+      "heading": "Colligative properties",
+      "body": "These depend on the number of solute particles.\n\n| Property | Formula (non-volatile solute) |\n|---|---|\n| Relative lowering of vapour pressure | (p° − p)/p° = x_solute |\n| Boiling point elevation | ΔT_b = iK_b m |\n| Freezing point depression | ΔT_f = iK_f m |\n| Osmotic pressure | π = iCRT |\n\nWater: K_b = 0.52, K_f = 1.86 K kg/mol.",
+      "diagram": {
+        "src": "/diagrams/chemistry/solutions/sol-phase.webp",
+        "alt": "Phase diagram showing boiling point elevation and freezing point depression",
+        "caption": "Non-volatile solute raises T_b and lowers T_f."
+      }
+    },
+    {
+      "heading": "Osmosis",
+      "body": "- Solvent moves through a semipermeable membrane towards the more concentrated solution.\n- Isotonic solutions have equal π. Cells shrink in hypertonic and swell in hypotonic solution.\n- Pressure greater than π causes reverse osmosis.",
+      "diagram": {
+        "src": "/diagrams/chemistry/solutions/sol-osmosis.webp",
+        "alt": "Osmosis and reverse osmosis across a semipermeable membrane",
+        "caption": "Applying P > π drives reverse osmosis."
+      }
+    },
+    {
+      "heading": "van't Hoff factor",
+      "body": "i = observed colligative property / calculated = normal molar mass / observed molar mass\n- Dissociation into n particles: i = 1 + (n − 1)α\n- Association of n molecules: i = 1 − α(1 − 1/n)"
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Henry's Law",
+        "tex": "p = K_H\\,x",
+        "note": "Higher K_H = lower solubility"
+      },
+      {
+        "label": "Raoult's Law",
+        "tex": "p_A = x_A\\,p_A^\\circ",
+        "note": "Ideal solution"
+      },
+      {
+        "label": "Boiling Elevation",
+        "tex": "\\Delta T_b = i\\,K_b\\,m",
+        "note": "Use molality m"
+      },
+      {
+        "label": "Freezing Depression",
+        "tex": "\\Delta T_f = i\\,K_f\\,m",
+        "note": "T_f = 0°C − ΔT_f (water)"
+      },
+      {
+        "label": "Osmotic Pressure",
+        "tex": "\\pi = iCRT",
+        "note": "Use molarity C & R = 0.0821"
+      },
+      {
+        "label": "van't Hoff (Dissoc.)",
+        "tex": "i = 1 + (n - 1)\\alpha",
+        "note": "Association: 1 − α(1 − 1/n)"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Solute (100% ionized)",
+        "$n$ ions",
+        "van't Hoff $i$"
+      ],
+      "rows": [
+        [
+          "Glucose / Urea / Sucrose",
+          "1",
+          "$1$"
+        ],
+        [
+          "NaCl / KCl",
+          "2",
+          "$2$"
+        ],
+        [
+          "$\\text{CaCl}_2$ / $\\text{Na}_2\\text{SO}_4$",
+          "3",
+          "$3$"
+        ],
+        [
+          "$\\text{AlCl}_3$ / $\\text{K}_3[\\text{Fe(CN)}_6]$",
+          "4",
+          "$4$"
+        ],
+        [
+          "Acetic acid in benzene (dimer)",
+          "—",
+          "$< 1$ ($\\approx 0.5$)"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Chemistry Part I — Class 12",
+    "chapterLabel": "Unit 1: Solutions",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Henry's law, Raoult's law, and ideal vs non-ideal deviations",
+      "Colligative properties: ΔTb, ΔTf, and osmotic pressure π",
+      "van't Hoff factor i for dissociation and association"
+    ]
+  }
+}

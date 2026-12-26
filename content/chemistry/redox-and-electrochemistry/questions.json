@@ -1,0 +1,602 @@
+[
+  {
+    "id": "chem-re-001",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Cell Potential",
+    "status": "verified",
+    "stem": "For a Daniell cell ($E^\\circ_{Cu^{2+}/Cu} = +0.34\\text{ V}$, $E^\\circ_{Zn^{2+}/Zn} = -0.76\\text{ V}$), $E^\\circ_{\\text{cell}}$ is:",
+    "options": [
+      "$0.42\\text{ V}$",
+      "$1.10\\text{ V}$",
+      "$-1.10\\text{ V}$",
+      "$0.76\\text{ V}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$.",
+    "solutionSteps": [
+      "$0.34 - (-0.76) = 1.10\\text{ V}$."
+    ]
+  },
+  {
+    "id": "chem-re-002",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Intensive Property",
+    "status": "verified",
+    "stem": "If a half-cell reaction is multiplied by 2, its standard electrode potential $E^\\circ$:",
+    "options": [
+      "Doubles",
+      "Halves",
+      "Remains unchanged",
+      "Squares"
+    ],
+    "correctIndex": 2,
+    "hint": "$E^\\circ$ is an intensive property.",
+    "solutionSteps": [
+      "Never multiply $E^\\circ$ when scaling stoichiometric coefficients."
+    ]
+  },
+  {
+    "id": "chem-re-003",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Medium",
+    "conceptTag": "Gibbs Energy",
+    "status": "verified",
+    "stem": "For the Daniell cell ($n=2, E^\\circ = 1.10\\text{ V}, F = 96500\\text{ C}$), $\\Delta G^\\circ$ is:",
+    "options": [
+      "$-106.2\\text{ kJ}$",
+      "$-212.3\\text{ kJ}$",
+      "$+212.3\\text{ kJ}$",
+      "$-53.1\\text{ kJ}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\Delta G^\\circ = -nFE^\\circ$.",
+    "solutionSteps": [
+      "$-2 \\times 96500 \\times 1.10 = -212{,}300\\text{ J} = -212.3\\text{ kJ}$."
+    ]
+  },
+  {
+    "id": "chem-re-004",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Cell Sign",
+    "status": "verified",
+    "stem": "In a **galvanic** cell, the anode is:",
+    "options": [
+      "Positive (reduction)",
+      "Negative (oxidation)",
+      "Positive (oxidation)",
+      "Negative (reduction)"
+    ],
+    "correctIndex": 1,
+    "hint": "Oxidation always occurs at the anode (AN OX).",
+    "solutionSteps": [
+      "Galvanic anode is negative; electrolytic anode is positive."
+    ]
+  },
+  {
+    "id": "chem-re-005",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Electron Flow",
+    "status": "verified",
+    "stem": "In a galvanic cell, electrons flow through the external wire from:",
+    "options": [
+      "Cathode to anode",
+      "Anode to cathode",
+      "Salt bridge to anode",
+      "Solution to wire"
+    ],
+    "correctIndex": 1,
+    "hint": "Generated at oxidation site.",
+    "solutionSteps": [
+      "Electrons move anode $\\to$ cathode; ions move in solution."
+    ]
+  },
+  {
+    "id": "chem-re-006",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Medium",
+    "conceptTag": "Molar Conductivity",
+    "status": "verified",
+    "stem": "If $\\kappa = 0.002\\text{ S cm}^{-1}$ for a $0.1\\text{ M}$ solution, molar conductivity $\\Lambda_m$ is:",
+    "options": [
+      "$2\\text{ S cm}^2\\text{mol}^{-1}$",
+      "$20\\text{ S cm}^2\\text{mol}^{-1}$",
+      "$200\\text{ S cm}^2\\text{mol}^{-1}$",
+      "$0.2\\text{ S cm}^2\\text{mol}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\Lambda_m = 1000\\kappa/M$.",
+    "solutionSteps": [
+      "$1000 \\times 0.002 / 0.1 = 20\\text{ S cm}^2\\text{mol}^{-1}$."
+    ]
+  },
+  {
+    "id": "chem-re-007",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Dilution Trend",
+    "status": "verified",
+    "stem": "On dilution, conductivity ($\\kappa$) generally ______ while molar conductivity ($\\Lambda_m$) ______:",
+    "options": [
+      "Increases, decreases",
+      "Decreases, increases",
+      "Both increase",
+      "Both decrease"
+    ],
+    "correctIndex": 1,
+    "hint": "Fewer ions per unit volume, yet more freedom.",
+    "solutionSteps": [
+      "$\\kappa$ drops due to fewer ions/mL; $\\Lambda_m$ rises for all electrolytes."
+    ]
+  },
+  {
+    "id": "chem-re-008",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Medium",
+    "conceptTag": "Faraday",
+    "status": "verified",
+    "stem": "Charge required to deposit $1\\text{ mol}$ of $\\text{Al}$ from $\\text{Al}^{3+}$ is:",
+    "options": [
+      "$1\\text{ F}$",
+      "$2\\text{ F}$",
+      "$3\\text{ F}$",
+      "$6\\text{ F}$"
+    ],
+    "correctIndex": 2,
+    "hint": "$\\text{Al}^{3+} + 3e^- \\to \\text{Al}$.",
+    "solutionSteps": [
+      "Requires 3 moles of electrons = 3 Faradays."
+    ]
+  },
+  {
+    "id": "chem-re-009",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Faraday Value",
+    "status": "verified",
+    "stem": "One Faraday ($1\\text{ F}$) is approximately:",
+    "options": [
+      "$9650\\text{ C/mol}$",
+      "$96500\\text{ C/mol}$",
+      "$6.022 \\times 10^{23}\\text{ C}$",
+      "$8.314\\text{ C}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Charge on 1 mole of electrons.",
+    "solutionSteps": [
+      "$1\\text{ F} = N_A \\cdot e \\approx 96500\\text{ C/mol}$."
+    ]
+  },
+  {
+    "id": "chem-re-010",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Redox",
+    "status": "verified",
+    "stem": "Oxidation is defined as:",
+    "options": [
+      "Gain of electrons",
+      "Loss of electrons",
+      "Decrease in oxidation number",
+      "Gain of hydrogen"
+    ],
+    "correctIndex": 1,
+    "hint": "OIL RIG.",
+    "solutionSteps": [
+      "Oxidation Is Loss (of electrons); Reduction Is Gain."
+    ]
+  },
+  {
+    "id": "chem-re-011",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Disproportionation",
+    "status": "verified",
+    "stem": "A reaction where the same element is both oxidized and reduced is called:",
+    "options": [
+      "Combustion",
+      "Neutralization",
+      "Disproportionation",
+      "Displacement"
+    ],
+    "correctIndex": 2,
+    "hint": "e.g., $2\\text{H}_2\\text{O}_2 \\to 2\\text{H}_2\\text{O} + \\text{O}_2$.",
+    "solutionSteps": [
+      "Oxygen goes from $-1$ to both $-2$ and $0$."
+    ]
+  },
+  {
+    "id": "chem-re-012",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Medium",
+    "conceptTag": "Oxidation Number",
+    "status": "verified",
+    "stem": "The oxidation state of Cr in $\\text{K}_2\\text{Cr}_2\\text{O}_7$ is:",
+    "options": [
+      "+3",
+      "+4",
+      "+6",
+      "+7"
+    ],
+    "correctIndex": 2,
+    "hint": "$2(+1) + 2x + 7(-2) = 0$.",
+    "solutionSteps": [
+      "$2x = 12 \\implies x = +6$."
+    ]
+  },
+  {
+    "id": "chem-re-013",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Medium",
+    "conceptTag": "Oxidation Number",
+    "status": "verified",
+    "stem": "The oxidation state of O in $\\text{H}_2\\text{O}_2$ is:",
+    "options": [
+      "$-2$",
+      "$-1$",
+      "$0$",
+      "$+2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Peroxide linkage O–O.",
+    "solutionSteps": [
+      "Peroxides have oxygen in the $-1$ oxidation state."
+    ]
+  },
+  {
+    "id": "chem-re-014",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Nernst",
+    "status": "verified",
+    "stem": "In the Nernst equation, pure solids and pure liquids have activity equal to:",
+    "options": [
+      "0",
+      "1",
+      "Concentration",
+      "10"
+    ],
+    "correctIndex": 1,
+    "hint": "Omitted from reaction quotient $Q$.",
+    "solutionSteps": [
+      "Pure solids/liquids are left out of $Q$."
+    ]
+  },
+  {
+    "id": "chem-re-015",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Fuel Cell",
+    "status": "verified",
+    "stem": "The main product of an $\\text{H}_2$–$\\text{O}_2$ fuel cell is:",
+    "options": [
+      "$\\text{CO}_2$",
+      "$\\text{H}_2\\text{O}$",
+      "$\\text{H}_2\\text{O}_2$",
+      "$\\text{CH}_4$"
+    ],
+    "correctIndex": 1,
+    "hint": "Clean pollution-free cell.",
+    "solutionSteps": [
+      "$2\\text{H}_2 + \\text{O}_2 \\to 2\\text{H}_2\\text{O}$."
+    ]
+  },
+  {
+    "id": "chem-re-016",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Medium",
+    "conceptTag": "Kohlrausch",
+    "status": "verified",
+    "stem": "Degree of dissociation $\\alpha$ of a weak electrolyte equals:",
+    "options": [
+      "$\\Lambda_m^\\circ / \\Lambda_m$",
+      "$\\Lambda_m / \\Lambda_m^\\circ$",
+      "$\\Lambda_m \\cdot \\Lambda_m^\\circ$",
+      "$\\kappa / M$"
+    ],
+    "correctIndex": 1,
+    "hint": "Always between 0 and 1.",
+    "solutionSteps": [
+      "$\\alpha = \\Lambda_m / \\Lambda_m^\\circ$."
+    ]
+  },
+  {
+    "id": "chem-re-017",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Salt Bridge",
+    "status": "verified",
+    "stem": "The primary function of a salt bridge is to:",
+    "options": [
+      "Produce electrons",
+      "Maintain electrical neutrality",
+      "Increase $E^\\circ$",
+      "Stop ion flow"
+    ],
+    "correctIndex": 1,
+    "hint": "Uses inert KCl or $\\text{KNO}_3$ agar gel.",
+    "solutionSteps": [
+      "Completes the inner circuit while keeping both half-cells neutral."
+    ]
+  },
+  {
+    "id": "chem-re-018",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Oxidation State",
+    "status": "verified",
+    "stem": "The oxidation state of F in any compound is always:",
+    "options": [
+      "$-1$",
+      "$+1$",
+      "$0$",
+      "$-2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Most electronegative element.",
+    "solutionSteps": [
+      "Fluorine never exhibits a positive oxidation state in compounds."
+    ]
+  },
+  {
+    "id": "chem-re-019",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "SHE",
+    "status": "verified",
+    "stem": "The standard electrode potential assigned to the Standard Hydrogen Electrode (SHE) is:",
+    "options": [
+      "$+1.00\\text{ V}$",
+      "$-1.00\\text{ V}$",
+      "$0.00\\text{ V}$",
+      "$+0.34\\text{ V}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Reference electrode.",
+    "solutionSteps": [
+      "Defined as exactly $0.00\\text{ V}$ at all temperatures."
+    ]
+  },
+  {
+    "id": "chem-re-020",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Medium",
+    "conceptTag": "Faraday",
+    "status": "verified",
+    "stem": "Passing $1\\text{ A}$ for $965\\text{ s}$ deposits how many grams of $\\text{Cu}$ ($M=63.5, n=2$)?",
+    "options": [
+      "$0.3175\\text{ g}$",
+      "$0.635\\text{ g}$",
+      "$1.27\\text{ g}$",
+      "$6.35\\text{ g}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$m = MIt/(nF)$.",
+    "solutionSteps": [
+      "$63.5 \\times 965 / (2 \\times 96500) = 63.5 / 200 = 0.3175\\text{ g}$."
+    ]
+  },
+  {
+    "id": "chem-re-021",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Reducing Agent",
+    "status": "verified",
+    "stem": "A species with a **very negative** reduction potential $E^\\circ$ is a:",
+    "options": [
+      "Strong oxidizing agent",
+      "Strong reducing agent",
+      "Inert metal",
+      "Weak electrolyte"
+    ],
+    "correctIndex": 1,
+    "hint": "Readily loses electrons (e.g., Li).",
+    "solutionSteps": [
+      "More negative $E^\\circ$ means easier oxidation → stronger reducing agent."
+    ]
+  },
+  {
+    "id": "chem-re-022",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Conductivity",
+    "status": "verified",
+    "stem": "SI unit of conductivity ($\\kappa$) is:",
+    "options": [
+      "$\\Omega$",
+      "$\\text{S m}^{-1}$",
+      "$\\text{S m}^2\\text{mol}^{-1}$",
+      "$\\text{S}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Reciprocal of resistivity ($\\Omega\\cdot\\text{m}$).",
+    "solutionSteps": [
+      "$\\kappa = 1/\\rho$ has SI unit $\\text{S m}^{-1}$."
+    ]
+  },
+  {
+    "id": "chem-re-023",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Corrosion",
+    "status": "verified",
+    "stem": "Rusting of iron is an electrochemical process where iron acts as the:",
+    "options": [
+      "Cathode",
+      "Anode",
+      "Salt bridge",
+      "Electrolyte"
+    ],
+    "correctIndex": 1,
+    "hint": "Fe gets oxidized to $\\text{Fe}^{2+}$.",
+    "solutionSteps": [
+      "Oxidation of Fe occurs at the anodic spot."
+    ]
+  },
+  {
+    "id": "chem-re-024",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Medium",
+    "conceptTag": "Lead Storage",
+    "status": "verified",
+    "stem": "During discharging of a lead storage battery, $\\text{H}_2\\text{SO}_4$ concentration:",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Stays constant",
+      "Becomes zero"
+    ],
+    "correctIndex": 1,
+    "hint": "Acid is consumed to form $\\text{PbSO}_4$.",
+    "solutionSteps": [
+      "Density of electrolyte falls during discharge."
+    ]
+  },
+  {
+    "id": "chem-re-025",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Galvanic",
+    "status": "verified",
+    "stem": "A reaction in a galvanic cell is spontaneous when:",
+    "options": [
+      "$E^\\circ_{\\text{cell}} < 0$",
+      "$E^\\circ_{\\text{cell}} > 0$",
+      "$\\Delta G^\\circ > 0$",
+      "$K < 1$"
+    ],
+    "correctIndex": 1,
+    "hint": "Since $\\Delta G^\\circ = -nFE^\\circ$.",
+    "solutionSteps": [
+      "Positive $E^\\circ_{\\text{cell}}$ gives negative $\\Delta G^\\circ$."
+    ]
+  },
+  {
+    "id": "chem-re-026",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Medium",
+    "conceptTag": "Nernst Equilibrium",
+    "status": "verified",
+    "stem": "At equilibrium, the cell potential $E_{\\text{cell}}$ equals:",
+    "options": [
+      "$E^\\circ_{\\text{cell}}$",
+      "$0$",
+      "$1.10\\text{ V}$",
+      "$-E^\\circ_{\\text{cell}}$"
+    ],
+    "correctIndex": 1,
+    "hint": "No driving force left.",
+    "solutionSteps": [
+      "Battery is dead when $E_{\\text{cell}} = 0$."
+    ]
+  },
+  {
+    "id": "chem-re-027",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Electrolysis",
+    "status": "verified",
+    "stem": "In an **electrolytic** cell, the anode is connected to which terminal of the battery?",
+    "options": [
+      "Positive",
+      "Negative",
+      "Ground",
+      "Neutral"
+    ],
+    "correctIndex": 0,
+    "hint": "Attracts negative anions.",
+    "solutionSteps": [
+      "Anode is positive in electrolytic cells."
+    ]
+  },
+  {
+    "id": "chem-re-028",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Oxidation State",
+    "status": "verified",
+    "stem": "The oxidation state of S in $\\text{H}_2\\text{SO}_4$ is:",
+    "options": [
+      "+2",
+      "+4",
+      "+6",
+      "−2"
+    ],
+    "correctIndex": 2,
+    "hint": "$2(+1) + x + 4(-2) = 0$.",
+    "solutionSteps": [
+      "$x = +6$."
+    ]
+  },
+  {
+    "id": "chem-re-029",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Medium",
+    "conceptTag": "Redox",
+    "status": "verified",
+    "stem": "Which species can act as both an oxidizing and reducing agent?",
+    "options": [
+      "$\\text{KMnO}_4$",
+      "$\\text{H}_2\\text{O}_2$",
+      "$\\text{F}_2$",
+      "$\\text{Li}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Intermediate oxidation state ($-1$).",
+    "solutionSteps": [
+      "O in $\\text{H}_2\\text{O}_2$ can be oxidized to $0$ or reduced to $-2$."
+    ]
+  },
+  {
+    "id": "chem-re-030",
+    "subject": "chemistry",
+    "chapterSlug": "redox-and-electrochemistry",
+    "difficulty": "Easy",
+    "conceptTag": "Dry Cell",
+    "status": "verified",
+    "stem": "In a common dry cell (Leclanché cell), the anode is made of:",
+    "options": [
+      "Carbon rod",
+      "Zinc container",
+      "Copper plate",
+      "Iron rod"
+    ],
+    "correctIndex": 1,
+    "hint": "Zinc gets oxidized.",
+    "solutionSteps": [
+      "The outer Zn casing serves as the negative anode."
+    ]
+  }
+]

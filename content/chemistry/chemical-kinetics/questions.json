@@ -1,0 +1,602 @@
+[
+  {
+    "id": "chem-ck-001",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "First Order",
+    "status": "verified",
+    "stem": "For a first-order reaction with $k = 0.0693\\text{ min}^{-1}$, the half-life is:",
+    "options": [
+      "$5\\text{ min}$",
+      "$10\\text{ min}$",
+      "$20\\text{ min}$",
+      "$100\\text{ min}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$t_{1/2} = 0.693/k$.",
+    "solutionSteps": [
+      "$t_{1/2} = 0.693 / 0.0693 = 10\\text{ min}$."
+    ]
+  },
+  {
+    "id": "chem-ck-002",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Units",
+    "status": "verified",
+    "stem": "The SI unit of the rate constant $k$ for a first-order reaction is:",
+    "options": [
+      "$\\text{mol L}^{-1}\\text{s}^{-1}$",
+      "$\\text{s}^{-1}$",
+      "$\\text{L mol}^{-1}\\text{s}^{-1}$",
+      "Dimensionless"
+    ],
+    "correctIndex": 1,
+    "hint": "Unit $= (\\text{mol/L})^{1-n}\\text{s}^{-1}$.",
+    "solutionSteps": [
+      "For $n=1$, $(\\text{mol/L})^0 \\text{s}^{-1} = \\text{s}^{-1}$."
+    ]
+  },
+  {
+    "id": "chem-ck-003",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Half-Life",
+    "status": "verified",
+    "stem": "For a first-order reaction, half-life $t_{1/2}$ is:",
+    "options": [
+      "Proportional to $[A]_0$",
+      "Inversely proportional to $[A]_0$",
+      "Independent of $[A]_0$",
+      "Proportional to $[A]_0^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Check $t_{1/2} = 0.693/k$.",
+    "solutionSteps": [
+      "Concentration does not appear in the first-order half-life formula."
+    ]
+  },
+  {
+    "id": "chem-ck-004",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Medium",
+    "conceptTag": "First Order",
+    "status": "verified",
+    "stem": "A first-order reaction takes $20\\text{ min}$ for $50\\%$ completion. Time for $75\\%$ completion is:",
+    "options": [
+      "$30\\text{ min}$",
+      "$40\\text{ min}$",
+      "$60\\text{ min}$",
+      "$80\\text{ min}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$75\\%$ done means $25\\%$ remains (2 half-lives).",
+    "solutionSteps": [
+      "$t_{75\\%} = 2 \\times t_{1/2} = 2 \\times 20 = 40\\text{ min}$."
+    ]
+  },
+  {
+    "id": "chem-ck-005",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Arrhenius",
+    "status": "verified",
+    "stem": "The slope of a plot of $\\ln k$ versus $1/T$ is:",
+    "options": [
+      "$-E_a/(2.303R)$",
+      "$-E_a/R$",
+      "$+E_a/R$",
+      "$-R/E_a$"
+    ],
+    "correctIndex": 1,
+    "hint": "Take natural log of $k = Ae^{-E_a/RT}$.",
+    "solutionSteps": [
+      "$\\ln k = \\ln A - (E_a/R)(1/T)$, so slope $= -E_a/R$."
+    ]
+  },
+  {
+    "id": "chem-ck-006",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Medium",
+    "conceptTag": "Arrhenius",
+    "status": "verified",
+    "stem": "The slope of a plot of $\\log_{10} k$ versus $1/T$ is:",
+    "options": [
+      "$-E_a/R$",
+      "$-E_a/(2.303R)$",
+      "$E_a/2.303$",
+      "$\\log A$"
+    ],
+    "correctIndex": 1,
+    "hint": "Divide natural-log slope by $2.303$.",
+    "solutionSteps": [
+      "Slope $= -E_a / (2.303R)$."
+    ]
+  },
+  {
+    "id": "chem-ck-007",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Catalyst",
+    "status": "verified",
+    "stem": "A catalyst speeds up a chemical reaction by:",
+    "options": [
+      "Increasing $\\Delta H$",
+      "Lowering the activation energy $E_a$",
+      "Increasing equilibrium constant $K$",
+      "Changing product energy"
+    ],
+    "correctIndex": 1,
+    "hint": "Provides an alternate pathway.",
+    "solutionSteps": [
+      "Catalysts lower the $E_a$ barrier without altering $\\Delta H$ or $K$."
+    ]
+  },
+  {
+    "id": "chem-ck-008",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Zero Order",
+    "status": "verified",
+    "stem": "For a zero-order reaction, half-life is given by:",
+    "options": [
+      "$0.693/k$",
+      "$[A]_0 / (2k)$",
+      "$1/(k[A]_0)$",
+      "$[A]_0 / k$"
+    ],
+    "correctIndex": 1,
+    "hint": "Set $[A] = [A]_0/2$ in $[A] = [A]_0 - kt$.",
+    "solutionSteps": [
+      "$t_{1/2} = [A]_0 / (2k)$."
+    ]
+  },
+  {
+    "id": "chem-ck-009",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Medium",
+    "conceptTag": "Rate Law",
+    "status": "verified",
+    "stem": "For the reaction $2A + B \\to C$, if rate $= k[A]^2[B]$, the overall order is:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 2,
+    "hint": "Sum the exponents in the rate law.",
+    "solutionSteps": [
+      "Order $= 2 + 1 = 3$."
+    ]
+  },
+  {
+    "id": "chem-ck-010",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Order vs Molecularity",
+    "status": "verified",
+    "stem": "Which statement is true about molecularity?",
+    "options": [
+      "Can be zero",
+      "Can be fractional",
+      "Always a positive integer for elementary steps",
+      "Read from overall equation"
+    ],
+    "correctIndex": 2,
+    "hint": "Counts colliding species in a single step.",
+    "solutionSteps": [
+      "Molecularity is defined only for elementary reactions and is always 1, 2, or 3."
+    ]
+  },
+  {
+    "id": "chem-ck-011",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Medium",
+    "conceptTag": "Units",
+    "status": "verified",
+    "stem": "Units of rate constant $k$ for a zero-order reaction are:",
+    "options": [
+      "$\\text{s}^{-1}$",
+      "$\\text{mol L}^{-1}\\text{s}^{-1}$",
+      "$\\text{L mol}^{-1}\\text{s}^{-1}$",
+      "$\\text{L}^2\\text{mol}^{-2}\\text{s}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Same units as reaction rate.",
+    "solutionSteps": [
+      "For $n=0$, rate $= k$, so units are $\\text{mol L}^{-1}\\text{s}^{-1}$."
+    ]
+  },
+  {
+    "id": "chem-ck-012",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Medium",
+    "conceptTag": "First Order",
+    "status": "verified",
+    "stem": "Time required for $99.9\\%$ completion of a first-order reaction is approximately how many half-lives?",
+    "options": [
+      "3",
+      "5",
+      "10",
+      "20"
+    ],
+    "correctIndex": 2,
+    "hint": "$\\log(1000) = 3$.",
+    "solutionSteps": [
+      "$t_{99.9\\%} = (2.303/k)(3) \\approx 10 \\times (0.693/k) = 10\\,t_{1/2}$."
+    ]
+  },
+  {
+    "id": "chem-ck-013",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Rate Comparison",
+    "status": "verified",
+    "stem": "For $N_2 + 3H_2 \\to 2NH_3$, the rate of reaction is:",
+    "options": [
+      "$-d[H_2]/dt$",
+      "$-\\frac{1}{3}d[H_2]/dt$",
+      "$+d[NH_3]/dt$",
+      "$-3d[H_2]/dt$"
+    ],
+    "correctIndex": 1,
+    "hint": "Divide by stoichiometric coefficient.",
+    "solutionSteps": [
+      "Rate $= -\\frac{1}{3}\\frac{d[H_2]}{dt} = +\\frac{1}{2}\\frac{d[NH_3]}{dt}$."
+    ]
+  },
+  {
+    "id": "chem-ck-014",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Hard",
+    "conceptTag": "Half-Life Scaling",
+    "status": "verified",
+    "stem": "If doubling initial concentration halves the half-life, the reaction order is:",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $t_{1/2} \\propto [A]_0^{1-n}$.",
+    "solutionSteps": [
+      "$1 - n = -1 \\implies n = 2$ (second order)."
+    ]
+  },
+  {
+    "id": "chem-ck-015",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Pseudo First Order",
+    "status": "verified",
+    "stem": "Acid hydrolysis of ethyl acetate in excess water is an example of:",
+    "options": [
+      "Zero-order reaction",
+      "Pseudo first-order reaction",
+      "Second-order reaction",
+      "Third-order reaction"
+    ],
+    "correctIndex": 1,
+    "hint": "Water concentration remains nearly constant.",
+    "solutionSteps": [
+      "Because $[H_2O]$ barely changes, it behaves as a first-order reaction."
+    ]
+  },
+  {
+    "id": "chem-ck-016",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Zero Order",
+    "status": "verified",
+    "stem": "For a zero-order reaction, the plot that yields a straight line is:",
+    "options": [
+      "$[A]$ vs $t$",
+      "$\\log[A]$ vs $t$",
+      "$1/[A]$ vs $t$",
+      "$[A]^2$ vs $t$"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $[A] = [A]_0 - kt$.",
+    "solutionSteps": [
+      "Linear in $t$ with slope $-k$."
+    ]
+  },
+  {
+    "id": "chem-ck-017",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "First Order",
+    "status": "verified",
+    "stem": "For a first-order reaction, the slope of $\\log_{10}[A]$ versus $t$ is:",
+    "options": [
+      "$-k$",
+      "$-k/2.303$",
+      "$+k$",
+      "$-2.303k$"
+    ],
+    "correctIndex": 1,
+    "hint": "From $\\log[A] = \\log[A]_0 - (k/2.303)t$.",
+    "solutionSteps": [
+      "Slope $= -k/2.303$."
+    ]
+  },
+  {
+    "id": "chem-ck-018",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Units",
+    "status": "verified",
+    "stem": "Units of rate constant $k$ for a second-order reaction are:",
+    "options": [
+      "$\\text{s}^{-1}$",
+      "$\\text{mol L}^{-1}\\text{s}^{-1}$",
+      "$\\text{L mol}^{-1}\\text{s}^{-1}$",
+      "$\\text{L}^2\\text{mol}^{-2}\\text{s}^{-1}$"
+    ],
+    "correctIndex": 2,
+    "hint": "$(\\text{mol/L})^{1-2}\\text{s}^{-1}$.",
+    "solutionSteps": [
+      "For $n=2$, units are $\\text{L mol}^{-1}\\text{s}^{-1}$."
+    ]
+  },
+  {
+    "id": "chem-ck-019",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Medium",
+    "conceptTag": "First Order",
+    "status": "verified",
+    "stem": "In a first-order reaction, the fraction remaining after 3 half-lives is:",
+    "options": [
+      "$1/2$",
+      "$1/4$",
+      "$1/8$",
+      "$1/16$"
+    ],
+    "correctIndex": 2,
+    "hint": "$(1/2)^3$.",
+    "solutionSteps": [
+      "After 3 half-lives, $1/2^3 = 1/8$ (12.5%) of the reactant remains."
+    ]
+  },
+  {
+    "id": "chem-ck-020",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Temperature Rule",
+    "status": "verified",
+    "stem": "For most chemical reactions, raising the temperature by $10^\\circ\\text{C}$ roughly ______ the rate constant:",
+    "options": [
+      "Halves",
+      "Doubles",
+      "Triples by 10×",
+      "Leaves unchanged"
+    ],
+    "correctIndex": 1,
+    "hint": "Temperature coefficient $\\approx 2\\text{–}3$.",
+    "solutionSteps": [
+      "Rate constant nearly doubles for every $10\\text{ K}$ rise."
+    ]
+  },
+  {
+    "id": "chem-ck-021",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Collision Theory",
+    "status": "verified",
+    "stem": "Effective collisions require molecules to possess energy at least equal to:",
+    "options": [
+      "Average kinetic energy",
+      "Threshold energy",
+      "Enthalpy of formation",
+      "Zero"
+    ],
+    "correctIndex": 1,
+    "hint": "Plus proper orientation.",
+    "solutionSteps": [
+      "Only collisions reaching threshold energy with proper orientation form products."
+    ]
+  },
+  {
+    "id": "chem-ck-022",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Medium",
+    "conceptTag": "Catalyst",
+    "status": "verified",
+    "stem": "Adding a catalyst changes which of the following?",
+    "options": [
+      "$\\Delta H$",
+      "$\\Delta G$",
+      "Activation energy $E_a$",
+      "Equilibrium constant $K$"
+    ],
+    "correctIndex": 2,
+    "hint": "Thermodynamic state functions stay unchanged.",
+    "solutionSteps": [
+      "A catalyst alters only the kinetic barrier ($E_a$)."
+    ]
+  },
+  {
+    "id": "chem-ck-023",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Medium",
+    "conceptTag": "Zero Order",
+    "status": "verified",
+    "stem": "If the initial concentration of a zero-order reaction is doubled, its half-life becomes:",
+    "options": [
+      "Half",
+      "Unchanged",
+      "Double",
+      "Four times"
+    ],
+    "correctIndex": 2,
+    "hint": "$t_{1/2} = [A]_0/(2k)$.",
+    "solutionSteps": [
+      "Directly proportional to $[A]_0$, so it doubles."
+    ]
+  },
+  {
+    "id": "chem-ck-024",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Rate Law",
+    "status": "verified",
+    "stem": "Which quantity is always determined **experimentally**?",
+    "options": [
+      "Stoichiometry",
+      "Order of reaction",
+      "Molar mass",
+      "Molecularity"
+    ],
+    "correctIndex": 1,
+    "hint": "Cannot be read from overall balanced equation.",
+    "solutionSteps": [
+      "Reaction order is purely experimental."
+    ]
+  },
+  {
+    "id": "chem-ck-025",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Order",
+    "status": "verified",
+    "stem": "Can the order of a chemical reaction be negative or fractional?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for zero order",
+      "Only for gas phase"
+    ],
+    "correctIndex": 0,
+    "hint": "Complex multi-step mechanisms allow it.",
+    "solutionSteps": [
+      "Unlike molecularity, order can be zero, positive, negative, or fractional."
+    ]
+  },
+  {
+    "id": "chem-ck-026",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Medium",
+    "conceptTag": "First Order",
+    "status": "verified",
+    "stem": "A first-order reaction is $50\\%$ complete in $30\\text{ min}$. What is its rate constant $k$?",
+    "options": [
+      "$0.0231\\text{ min}^{-1}$",
+      "$0.693\\text{ min}^{-1}$",
+      "$0.0462\\text{ min}^{-1}$",
+      "$0.231\\text{ min}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$k = 0.693 / t_{1/2}$.",
+    "solutionSteps": [
+      "$k = 0.693 / 30 = 0.0231\\text{ min}^{-1}$."
+    ]
+  },
+  {
+    "id": "chem-ck-027",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Arrhenius",
+    "status": "verified",
+    "stem": "In $k = A e^{-E_a/RT}$, the factor $e^{-E_a/RT}$ represents:",
+    "options": [
+      "Rate constant",
+      "Fraction of molecules with $E \\ge E_a$",
+      "Frequency of collision",
+      "Order of reaction"
+    ],
+    "correctIndex": 1,
+    "hint": "Boltzmann energy factor.",
+    "solutionSteps": [
+      "It gives the fraction of collisions having energy $\\ge E_a$."
+    ]
+  },
+  {
+    "id": "chem-ck-028",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Medium",
+    "conceptTag": "Radioactivity",
+    "status": "verified",
+    "stem": "Radioactive decay always follows which reaction order?",
+    "options": [
+      "Zero order",
+      "First order",
+      "Second order",
+      "Third order"
+    ],
+    "correctIndex": 1,
+    "hint": "Half-life is constant for a given isotope.",
+    "solutionSteps": [
+      "All radioactive decays obey first-order kinetics."
+    ]
+  },
+  {
+    "id": "chem-ck-029",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Easy",
+    "conceptTag": "Multi-step",
+    "status": "verified",
+    "stem": "In a complex multi-step reaction, the overall rate is governed by the:",
+    "options": [
+      "Fastest step",
+      "Slowest step",
+      "First step always",
+      "Last step always"
+    ],
+    "correctIndex": 1,
+    "hint": "Rate-determining step (RDS).",
+    "solutionSteps": [
+      "The slowest elementary step is the bottleneck (RDS)."
+    ]
+  },
+  {
+    "id": "chem-ck-030",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-kinetics",
+    "difficulty": "Medium",
+    "conceptTag": "Rate Comparison",
+    "status": "verified",
+    "stem": "For $2A \\to B$, if $A$ disappears at $0.4\\text{ mol L}^{-1}\\text{s}^{-1}$, the rate of formation of $B$ is:",
+    "options": [
+      "$0.8\\text{ mol L}^{-1}\\text{s}^{-1}$",
+      "$0.4\\text{ mol L}^{-1}\\text{s}^{-1}$",
+      "$0.2\\text{ mol L}^{-1}\\text{s}^{-1}$",
+      "$0.1\\text{ mol L}^{-1}\\text{s}^{-1}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Divide by coefficient 2.",
+    "solutionSteps": [
+      "$\\text{Rate} = -\\frac{1}{2}\\frac{d[A]}{dt} = +\\frac{d[B]}{dt} = 0.2\\text{ mol L}^{-1}\\text{s}^{-1}$."
+    ]
+  }
+]

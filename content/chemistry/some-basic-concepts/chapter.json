@@ -1,0 +1,121 @@
+{
+  "subject": "chemistry",
+  "slug": "some-basic-concepts",
+  "title": "Some Basic Concepts of Chemistry",
+  "classLevel": 11,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Matter",
+      "body": "An **element** has one kind of atom. A **compound** has elements combined in a fixed ratio.",
+      "diagram": {
+        "src": "/diagrams/chemistry/some-basic-concepts/sbc-matter.webp",
+        "alt": "Classification of matter into pure substances and mixtures",
+        "caption": "Classification of matter."
+      }
+    },
+    {
+      "heading": "Laws of chemical combination",
+      "body": "| Law | Statement |\n|---|---|\n| Conservation of mass | mass is neither created nor destroyed in a reaction |\n| Definite proportions | a compound always has the same mass ratio of elements |\n| Multiple proportions | masses of B combining with fixed A are in a simple ratio |\n| Gay-Lussac | reacting gas volumes are in a simple ratio |\n| Avogadro | equal volumes of gases (same T, P) have equal molecules |\n\n**Dalton's theory:** matter is made of atoms; atoms of an element are alike; atoms combine in whole-number ratios and are only rearranged in reactions. (Isotopes are an exception to \"alike\".)"
+    },
+    {
+      "heading": "Atomic mass and the mole",
+      "body": "- 1 u = 1/12 of the mass of a carbon-12 atom = 1.66 × 10⁻²⁴ g.\n- Average atomic mass = Σ(isotope mass × fraction).\n- 1 mole = 6.022 × 10²³ particles.\n\nMolar volume of an ideal gas: 22.4 L at 273 K and 1 atm (22.7 L at 273 K and 1 bar).",
+      "diagram": {
+        "src": "/diagrams/chemistry/some-basic-concepts/sbc-mole.webp",
+        "alt": "Mole concept conversion map connecting mass, particles, and gas volume",
+        "caption": "Central mole conversion hub."
+      }
+    },
+    {
+      "heading": "Composition and formulae",
+      "body": "- % of element = (mass of element in 1 mol / molar mass) × 100\n- **Empirical formula:** simplest ratio. Divide each % by atomic mass, then by the smallest.\n- **Molecular formula** = n × empirical, n = molar mass / empirical mass."
+    },
+    {
+      "heading": "Stoichiometry",
+      "body": "Balance the equation, convert to moles, then use the coefficient ratio.\n\n**Limiting reagent:** the one with the smallest (moles / coefficient). It decides the product.",
+      "diagram": {
+        "src": "/diagrams/chemistry/some-basic-concepts/sbc-limiting.webp",
+        "alt": "Visual analogy for limiting reagent and excess reactant",
+        "caption": "Limiting reagent dictates maximum product formed."
+      }
+    },
+    {
+      "heading": "Concentration terms",
+      "body": "| Term | Definition | Changes with T? |\n|---|---|---|\n| Mass % | g solute per 100 g solution | No |\n| Mole fraction | moles of part / total moles | No |\n| Molarity (M) | moles solute per L solution | Yes |\n| Molality (m) | moles solute per kg solvent | No |\n\n- Dilution: M₁V₁ = M₂V₂\n- From mass %: M = 10 × d × (mass %) / molar mass, with d in g/mL."
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Moles",
+        "tex": "n = \\frac{\\text{Mass}}{\\text{Molar Mass}} = \\frac{N}{N_A}",
+        "note": "N_A = 6.022 × 10²³"
+      },
+      {
+        "label": "Gas Volume (STP)",
+        "tex": "V = n \\times 22.4\\text{ L}",
+        "note": "Gases only (273 K, 1 atm)"
+      },
+      {
+        "label": "Vapour Density",
+        "tex": "M = 2 \\times \\text{VD}",
+        "note": "Relative to H₂"
+      },
+      {
+        "label": "Molarity",
+        "tex": "M = \\frac{n_{\\text{solute}}}{V_{\\text{solution (L)}}}",
+        "note": "Temp-dependent"
+      },
+      {
+        "label": "Molality",
+        "tex": "m = \\frac{n_{\\text{solute}}}{m_{\\text{solvent (kg)}}}",
+        "note": "Temp-independent"
+      },
+      {
+        "label": "Dilution Law",
+        "tex": "M_1 V_1 = M_2 V_2",
+        "note": "Same solute"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Quantity",
+        "Formula",
+        "Common Trap"
+      ],
+      "rows": [
+        [
+          "Atoms in $n$ mol $\\text{H}_2\\text{O}$",
+          "$3n \\times N_A$",
+          "Count atoms, not molecules"
+        ],
+        [
+          "Molar volume (STP)",
+          "$22.4\\text{ L}$",
+          "Gases ONLY (not liquid water)"
+        ],
+        [
+          "Molality denominator",
+          "kg of **solvent**",
+          "Not solution mass"
+        ],
+        [
+          "Empirical → Molecular",
+          "$n = M / E$",
+          "Scale all subscripts by $n$"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Chemistry Part I — Class 11",
+    "chapterLabel": "Unit 1: Some Basic Concepts of Chemistry",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Mole conversions, Avogadro number, and atom-count traps",
+      "Limiting reagent stoichiometry and % yield",
+      "Molarity, molality, dilution, and empirical formula"
+    ]
+  }
+}

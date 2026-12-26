@@ -1,0 +1,119 @@
+{
+  "subject": "chemistry",
+  "slug": "p-block",
+  "title": "The p-Block Elements",
+  "classLevel": 12,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "General ideas",
+      "body": "- Configuration ns² np¹⁻⁶.\n- **Inert pair effect:** down a group the lower oxidation state (2 less) becomes more stable, e.g. Tl⁺, Pb²⁺, Bi³⁺.\n- **First element differs:** small size, high electronegativity, no d orbitals, strong pπ–pπ bonds."
+    },
+    {
+      "heading": "Group 13 (B, Al, Ga, In, Tl)",
+      "body": "- Boron is a non-metal; its trihalides are electron deficient. Lewis acidity: BF₃ < BCl₃ < BBr₃.\n- AlCl₃ exists as a dimer. Al₂O₃ is amphoteric.",
+      "diagram": {
+        "src": "/diagrams/chemistry/p-block/pb-diborane.webp",
+        "alt": "Bridge bonding structure of diborane B2H6",
+        "caption": "Diborane has two 3c–2e banana bonds."
+      }
+    },
+    {
+      "heading": "Group 14 (C, Si, Ge, Sn, Pb)",
+      "body": "- Catenation: C ≫ Si > Ge ≈ Sn.\n- CO₂ is a molecular gas; SiO₂ is a network solid.\n- SiCl₄ hydrolyses; CCl₄ does not (no d orbitals on C).\n- Allotropes: diamond (sp³), graphite (sp², conducts), fullerene.",
+      "diagram": {
+        "src": "/diagrams/chemistry/p-block/pb-allotropes.webp",
+        "alt": "Carbon allotropes: diamond, graphite, and fullerene",
+        "caption": "Structure of carbon allotropes."
+      }
+    },
+    {
+      "heading": "Group 15 (N, P, As, Sb, Bi)",
+      "body": "- N₂ has a very strong triple bond. N cannot form NCl₅.\n- Hydride basicity: NH₃ > PH₃ > AsH₃ > SbH₃ > BiH₃.\n- Basicity of oxoacids = number of O–H groups.",
+      "diagram": {
+        "src": "/diagrams/chemistry/p-block/pb-oxoacids.webp",
+        "alt": "Oxoacids of phosphorus highlighting P-H bonds",
+        "caption": "P–H bonds confer reducing power."
+      }
+    },
+    {
+      "heading": "Group 16 (O, S, Se, Te, Po)",
+      "body": "- Hydride acidity: H₂O < H₂S < H₂Se < H₂Te.\n- O₃ is bent and a strong oxidising agent. H₂SO₄ is made by the contact process."
+    },
+    {
+      "heading": "Group 17 (F, Cl, Br, I)",
+      "body": "- Bond enthalpy: Cl₂ > Br₂ > F₂ > I₂.\n- Oxidising power: F₂ > Cl₂ > Br₂ > I₂.\n- Acid strength: HF < HCl < HBr < HI; HClO < HClO₂ < HClO₃ < HClO₄.\n- F shows only −1 in compounds."
+    },
+    {
+      "heading": "Group 18",
+      "body": "- Very high ionisation enthalpy. Xenon forms XeF₂, XeF₄, XeF₆ and XeO₃.\n- Shapes: XeF₂ linear, XeF₄ square planar, XeF₆ distorted octahedral, XeO₃ pyramidal."
+    },
+    {
+      "heading": "Hydride boiling points",
+      "body": "NH₃, H₂O and HF are unusually high because of hydrogen bonding.",
+      "diagram": {
+        "src": "/diagrams/chemistry/p-block/pb-boiling.webp",
+        "alt": "Hydride boiling point trends across Groups 15, 16, and 17",
+        "caption": "Anomalous boiling points of NH₃, H₂O, and HF."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Diborane Bonding",
+        "tex": "\\text{Two } 3c\\text{–}2e \\text{ bridge bonds}",
+        "note": "Four terminal 2c–2e B–H bonds"
+      },
+      {
+        "label": "BX₃ Lewis Acidity",
+        "tex": "\\text{BF}_3 < \\text{BCl}_3 < \\text{BBr}_3",
+        "note": "pπ–pπ back-bonding strongest in BF₃"
+      },
+      {
+        "label": "HX Acidity",
+        "tex": "\\text{HF} < \\text{HCl} < \\text{HBr} < \\text{HI}",
+        "note": "Bond dissociation enthalpy drops"
+      },
+      {
+        "label": "X₂ Bond Enthalpy",
+        "tex": "\\text{Cl}_2 > \\text{Br}_2 > \\text{F}_2 > \\text{I}_2",
+        "note": "F–F lone-pair repulsion weakens F₂"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Property",
+        "Correct Order"
+      ],
+      "rows": [
+        [
+          "Group 15 basicity",
+          "$\\text{NH}_3 > \\text{PH}_3 > \\text{AsH}_3 > \\text{SbH}_3 > \\text{BiH}_3$"
+        ],
+        [
+          "Group 15 boiling pt",
+          "$\\text{PH}_3 < \\text{AsH}_3 < \\text{NH}_3 < \\text{SbH}_3 < \\text{BiH}_3$"
+        ],
+        [
+          "Group 16 boiling pt",
+          "$\\text{H}_2\\text{S} < \\text{H}_2\\text{Se} < \\text{H}_2\\text{Te} < \\text{H}_2\\text{O}$"
+        ],
+        [
+          "Group 17 boiling pt",
+          "$\\text{HCl} < \\text{HBr} < \\text{HI} < \\text{HF}$"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Chemistry — Class 11 & 12",
+    "chapterLabel": "p-Block Elements (Groups 13 to 18)",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Diborane 3c–2e bonding and BX₃ Lewis acidity trend",
+      "Anomalous properties of second-period elements and hydride trends",
+      "Halogen bond enthalpy and electron gain enthalpy exceptions (Cl > F)"
+    ]
+  }
+}

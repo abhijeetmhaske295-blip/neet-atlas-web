@@ -1,0 +1,602 @@
+[
+  {
+    "id": "chem-sol-001",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "van't Hoff",
+    "status": "verified",
+    "stem": "Assuming complete dissociation, the van't Hoff factor $i$ of $\\text{CaCl}_2$ is:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 2,
+    "hint": "Count total ions per formula unit.",
+    "solutionSteps": [
+      "$\\text{CaCl}_2 \\to \\text{Ca}^{2+} + 2\\text{Cl}^- \\implies i = 3$."
+    ]
+  },
+  {
+    "id": "chem-sol-002",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "van't Hoff",
+    "status": "verified",
+    "stem": "For a solute that undergoes dimerization (association) in a solvent, the van't Hoff factor $i$ is:",
+    "options": [
+      "$= 1$",
+      "$> 1$",
+      "$< 1$",
+      "$= 0$"
+    ],
+    "correctIndex": 2,
+    "hint": "Fewer total particles than added.",
+    "solutionSteps": [
+      "e.g., acetic acid in benzene dimerizes, giving $i < 1$."
+    ]
+  },
+  {
+    "id": "chem-sol-003",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Medium",
+    "conceptTag": "Raoult's Law",
+    "status": "verified",
+    "stem": "An equimolar ideal mixture of A ($p_A^\\circ = 100\\text{ mmHg}$) and B ($p_B^\\circ = 200\\text{ mmHg}$) has total vapour pressure:",
+    "options": [
+      "$100\\text{ mmHg}$",
+      "$150\\text{ mmHg}$",
+      "$200\\text{ mmHg}$",
+      "$300\\text{ mmHg}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$P = 0.5 p_A^\\circ + 0.5 p_B^\\circ$.",
+    "solutionSteps": [
+      "$0.5(100) + 0.5(200) = 150\\text{ mmHg}$."
+    ]
+  },
+  {
+    "id": "chem-sol-004",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Colligative",
+    "status": "verified",
+    "stem": "Which $0.1\\text{ M}$ aqueous solution has the **highest** boiling point?",
+    "options": [
+      "Glucose",
+      "NaCl",
+      "$\\text{CaCl}_2$",
+      "$\\text{AlCl}_3$"
+    ],
+    "correctIndex": 3,
+    "hint": "Compare $i \\times C$.",
+    "solutionSteps": [
+      "$\\text{AlCl}_3$ yields 4 ions ($i=4$), giving the largest $\\Delta T_b$."
+    ]
+  },
+  {
+    "id": "chem-sol-005",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Colligative",
+    "status": "verified",
+    "stem": "Which $0.1\\text{ M}$ aqueous solution has the **lowest** freezing point?",
+    "options": [
+      "Urea",
+      "KCl",
+      "$\\text{Na}_2\\text{SO}_4$",
+      "$\\text{K}_3[\\text{Fe(CN)}_6]$"
+    ],
+    "correctIndex": 3,
+    "hint": "Largest $i$ gives largest depression.",
+    "solutionSteps": [
+      "$\\text{K}_3[\\text{Fe(CN)}_6]$ dissociates into 4 ions ($i=4$)."
+    ]
+  },
+  {
+    "id": "chem-sol-006",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Henry's Law",
+    "status": "verified",
+    "stem": "At constant pressure, a gas with a **higher** Henry's constant $K_H$ has:",
+    "options": [
+      "Higher solubility",
+      "Lower solubility",
+      "Same solubility",
+      "Zero mass"
+    ],
+    "correctIndex": 1,
+    "hint": "$p = K_H x \\implies x = p/K_H$.",
+    "solutionSteps": [
+      "Solubility is inversely proportional to $K_H$."
+    ]
+  },
+  {
+    "id": "chem-sol-007",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Henry's Law",
+    "status": "verified",
+    "stem": "Solubility of a gas in a liquid generally ______ as temperature rises:",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Remains constant",
+      "Doubles"
+    ],
+    "correctIndex": 1,
+    "hint": "Dissolution of gas is exothermic.",
+    "solutionSteps": [
+      "Cold water holds more dissolved $\\text{O}_2$ than warm water."
+    ]
+  },
+  {
+    "id": "chem-sol-008",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Osmosis",
+    "status": "verified",
+    "stem": "Which colligative property is best suited for finding the molar mass of polymers/proteins?",
+    "options": [
+      "$\\Delta T_b$",
+      "$\\Delta T_f$",
+      "Osmotic pressure ($\\pi$)",
+      "Relative lowering of VP"
+    ],
+    "correctIndex": 2,
+    "hint": "Measurable even at tiny concentrations & room temp.",
+    "solutionSteps": [
+      "$\\pi$ is large enough to measure accurately without denaturing proteins."
+    ]
+  },
+  {
+    "id": "chem-sol-009",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Reverse Osmosis",
+    "status": "verified",
+    "stem": "Reverse osmosis occurs when pressure applied to the solution side is:",
+    "options": [
+      "Less than $\\pi$",
+      "Equal to $\\pi$",
+      "Greater than $\\pi$",
+      "Zero"
+    ],
+    "correctIndex": 2,
+    "hint": "Forces pure solvent back through SPM.",
+    "solutionSteps": [
+      "Used in seawater desalination."
+    ]
+  },
+  {
+    "id": "chem-sol-010",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Temperature Indep.",
+    "status": "verified",
+    "stem": "Which concentration unit is **independent of temperature**?",
+    "options": [
+      "Molarity",
+      "Normality",
+      "Molality",
+      "$w/V\\%$"
+    ],
+    "correctIndex": 2,
+    "hint": "Depends on mass, not volume.",
+    "solutionSteps": [
+      "Molality ($m$) and mole fraction ($x$) do not vary with temperature."
+    ]
+  },
+  {
+    "id": "chem-sol-011",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Isotonic",
+    "status": "verified",
+    "stem": "Two solutions are isotonic when they have the same:",
+    "options": [
+      "Boiling point",
+      "Osmotic pressure",
+      "Density",
+      "Colour"
+    ],
+    "correctIndex": 1,
+    "hint": "Same effective molarity $iC$ at same $T$.",
+    "solutionSteps": [
+      "No net osmosis occurs across an SPM between isotonic solutions."
+    ]
+  },
+  {
+    "id": "chem-sol-012",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Ideal Solutions",
+    "status": "verified",
+    "stem": "For an ideal solution, $\\Delta H_{\\text{mix}}$ and $\\Delta V_{\\text{mix}}$ are:",
+    "options": [
+      "Positive",
+      "Negative",
+      "Both zero",
+      "Infinite"
+    ],
+    "correctIndex": 2,
+    "hint": "A–B interactions equal A–A and B–B.",
+    "solutionSteps": [
+      "No heat or volume change on mixing."
+    ]
+  },
+  {
+    "id": "chem-sol-013",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Medium",
+    "conceptTag": "Non-Ideal",
+    "status": "verified",
+    "stem": "Ethanol + acetone shows ______ deviation from Raoult's law:",
+    "options": [
+      "Zero",
+      "Positive",
+      "Negative",
+      "Unpredictable"
+    ],
+    "correctIndex": 1,
+    "hint": "Acetone breaks ethanol H-bonds.",
+    "solutionSteps": [
+      "Weaker A–B forces increase escaping tendency → positive deviation."
+    ]
+  },
+  {
+    "id": "chem-sol-014",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Medium",
+    "conceptTag": "Non-Ideal",
+    "status": "verified",
+    "stem": "Chloroform + acetone shows ______ deviation from Raoult's law:",
+    "options": [
+      "Zero",
+      "Positive",
+      "Negative",
+      "Infinite"
+    ],
+    "correctIndex": 2,
+    "hint": "Forms new H-bonds between components.",
+    "solutionSteps": [
+      "Stronger A–B attraction lowers vapour pressure → negative deviation."
+    ]
+  },
+  {
+    "id": "chem-sol-015",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Colligative",
+    "status": "verified",
+    "stem": "Colligative properties depend only on the:",
+    "options": [
+      "Nature of solute",
+      "Number of solute particles",
+      "Colour of solution",
+      "Molar mass of solvent"
+    ],
+    "correctIndex": 1,
+    "hint": "Particle count matters.",
+    "solutionSteps": [
+      "Proportional to total concentration of dissolved particles."
+    ]
+  },
+  {
+    "id": "chem-sol-016",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Azeotropes",
+    "status": "verified",
+    "stem": "A minimum-boiling azeotrope is formed by a liquid pair showing:",
+    "options": [
+      "Ideal behavior",
+      "Large positive deviation",
+      "Large negative deviation",
+      "No vapour pressure"
+    ],
+    "correctIndex": 1,
+    "hint": "Higher vapour pressure = lower boiling point.",
+    "solutionSteps": [
+      "Positive deviation peaks in $P$, dipping in boiling point."
+    ]
+  },
+  {
+    "id": "chem-sol-017",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Azeotropes",
+    "status": "verified",
+    "stem": "A maximum-boiling azeotrope corresponds to:",
+    "options": [
+      "Ideal solution",
+      "Large positive deviation",
+      "Large negative deviation",
+      "Zero volume"
+    ],
+    "correctIndex": 2,
+    "hint": "Lower VP needs higher temperature to boil.",
+    "solutionSteps": [
+      "e.g., $\\text{HNO}_3 + \\text{H}_2\\text{O}$."
+    ]
+  },
+  {
+    "id": "chem-sol-018",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Formulas",
+    "status": "verified",
+    "stem": "Which concentration unit is used in $\\Delta T_b = iK_b m$?",
+    "options": [
+      "Molarity",
+      "Molality",
+      "Mole fraction",
+      "ppm"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the symbol $m$.",
+    "solutionSteps": [
+      "Always use molality for $\\Delta T_b$ and $\\Delta T_f$."
+    ]
+  },
+  {
+    "id": "chem-sol-019",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Formulas",
+    "status": "verified",
+    "stem": "Which concentration unit is used in $\\pi = iCRT$?",
+    "options": [
+      "Molarity",
+      "Molality",
+      "Normality",
+      "ppm"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $n/V$.",
+    "solutionSteps": [
+      "Osmotic pressure uses molarity $C$ (mol/L)."
+    ]
+  },
+  {
+    "id": "chem-sol-020",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "RLVP",
+    "status": "verified",
+    "stem": "Relative lowering of vapour pressure $(p^\\circ - p)/p^\\circ$ for an ideal dilute solution equals:",
+    "options": [
+      "Molarity",
+      "Molality",
+      "Mole fraction of solute",
+      "Mole fraction of solvent"
+    ],
+    "correctIndex": 2,
+    "hint": "Raoult's law for non-volatile solute.",
+    "solutionSteps": [
+      "$\\Delta p/p^\\circ = x_{\\text{solute}}$."
+    ]
+  },
+  {
+    "id": "chem-sol-021",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Medium",
+    "conceptTag": "Blood Cells",
+    "status": "verified",
+    "stem": "An RBC placed in a hypertonic salt solution will:",
+    "options": [
+      "Swell and burst",
+      "Shrink (crenate)",
+      "Stay unchanged",
+      "Divide"
+    ],
+    "correctIndex": 1,
+    "hint": "Water exits the cell by osmosis.",
+    "solutionSteps": [
+      "Net solvent flow goes from lower to higher solute concentration."
+    ]
+  },
+  {
+    "id": "chem-sol-022",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Mole Fraction",
+    "status": "verified",
+    "stem": "The sum of mole fractions of all components in a solution is always:",
+    "options": [
+      "0",
+      "0.5",
+      "1",
+      "100"
+    ],
+    "correctIndex": 2,
+    "hint": "$x_A + x_B + \\dots = 1$.",
+    "solutionSteps": [
+      "By definition, fractions sum to unity."
+    ]
+  },
+  {
+    "id": "chem-sol-023",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Ideal Pair",
+    "status": "verified",
+    "stem": "Which pair forms a nearly ideal solution?",
+    "options": [
+      "Benzene + toluene",
+      "Ethanol + water",
+      "Chloroform + acetone",
+      "HCl + water"
+    ],
+    "correctIndex": 0,
+    "hint": "Structurally similar nonpolar liquids.",
+    "solutionSteps": [
+      "Benzene + toluene obey Raoult's law closely."
+    ]
+  },
+  {
+    "id": "chem-sol-024",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Units",
+    "status": "verified",
+    "stem": "Units of ebullioscopic constant $K_b$ are:",
+    "options": [
+      "$\\text{K mol/kg}$",
+      "$\\text{K kg mol}^{-1}$",
+      "$\\text{kg/mol}$",
+      "$\\text{K/L}$"
+    ],
+    "correctIndex": 1,
+    "hint": "From $\\Delta T_b = K_b m$.",
+    "solutionSteps": [
+      "$K_b = \\Delta T_b / m \\implies \\text{K kg mol}^{-1}$."
+    ]
+  },
+  {
+    "id": "chem-sol-025",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Medium",
+    "conceptTag": "Freezing Point",
+    "status": "verified",
+    "stem": "If adding a solute gives $\\Delta T_f = 1.86\\text{ K}$ for water, the freezing point of the solution is:",
+    "options": [
+      "$+1.86^\\circ\\text{C}$",
+      "$0^\\circ\\text{C}$",
+      "$-1.86^\\circ\\text{C}$",
+      "$-3.72^\\circ\\text{C}$"
+    ],
+    "correctIndex": 2,
+    "hint": "$T_f = 0^\\circ\\text{C} - \\Delta T_f$.",
+    "solutionSteps": [
+      "Solutes always depress the freezing point."
+    ]
+  },
+  {
+    "id": "chem-sol-026",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Gas Solubility",
+    "status": "verified",
+    "stem": "Aquatic species prefer cold water over warm water because:",
+    "options": [
+      "$K_H$ increases with $T$",
+      "Cold water dissolves more $\\text{O}_2$",
+      "Warm water has no pressure",
+      "Osmosis stops"
+    ],
+    "correctIndex": 1,
+    "hint": "Lower $T$ = higher gas solubility.",
+    "solutionSteps": [
+      "Gas solubility drops as temperature rises."
+    ]
+  },
+  {
+    "id": "chem-sol-027",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "van't Hoff",
+    "status": "verified",
+    "stem": "For glucose in water, the van't Hoff factor $i$ is:",
+    "options": [
+      "0",
+      "0.5",
+      "1",
+      "2"
+    ],
+    "correctIndex": 2,
+    "hint": "Non-electrolyte neither dissociates nor associates.",
+    "solutionSteps": [
+      "$i = 1$."
+    ]
+  },
+  {
+    "id": "chem-sol-028",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Medium",
+    "conceptTag": "Dissociation",
+    "status": "verified",
+    "stem": "For a weak binary electrolyte ($n=2$) with $\\alpha = 0.5$, $i$ equals:",
+    "options": [
+      "1.0",
+      "1.5",
+      "2.0",
+      "0.5"
+    ],
+    "correctIndex": 1,
+    "hint": "$i = 1 + (n-1)\\alpha$.",
+    "solutionSteps": [
+      "$1 + (2-1)(0.5) = 1.5$."
+    ]
+  },
+  {
+    "id": "chem-sol-029",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "Vapour Phase",
+    "status": "verified",
+    "stem": "In a binary ideal solution, mole fraction of A in the vapour phase $y_A$ equals:",
+    "options": [
+      "$x_A$",
+      "$p_A / P_{\\text{total}}$",
+      "$p_B / P_{\\text{total}}$",
+      "$p_A^\\circ / p_B^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Dalton's law of partial pressures.",
+    "solutionSteps": [
+      "$y_A = p_A / (p_A + p_B)$."
+    ]
+  },
+  {
+    "id": "chem-sol-030",
+    "subject": "chemistry",
+    "chapterSlug": "solutions",
+    "difficulty": "Easy",
+    "conceptTag": "PPM",
+    "status": "verified",
+    "stem": "Concentration in ppm (parts per million) is typically used for:",
+    "options": [
+      "Concentrated acids",
+      "Trace pollutants / hardness",
+      "Pure water",
+      "Alloys only"
+    ],
+    "correctIndex": 1,
+    "hint": "Tiny solute quantities.",
+    "solutionSteps": [
+      "$\text{ppm} = (\\text{mass solute}/\\text{mass solution}) \\times 10^6$."
+    ]
+  }
+]

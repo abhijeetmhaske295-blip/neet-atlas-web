@@ -1,0 +1,602 @@
+[
+  {
+    "id": "chem-df-001",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Transition Definition",
+    "status": "verified",
+    "stem": "Which element belongs to the d-block but is NOT considered a transition element?",
+    "options": [
+      "Sc",
+      "Ti",
+      "Fe",
+      "Zn"
+    ],
+    "correctIndex": 3,
+    "hint": "Completely filled $d^{10}$ in both atom and common ion.",
+    "solutionSteps": [
+      "Zn ($3d^{10}4s^2$, $\\text{Zn}^{2+} 3d^{10}$) has no partially filled d-subshell."
+    ]
+  },
+  {
+    "id": "chem-df-002",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Oxidation State",
+    "status": "verified",
+    "stem": "The highest oxidation state shown by any $3d$ transition element is:",
+    "options": [
+      "+5 (V)",
+      "+6 (Cr)",
+      "+7 (Mn)",
+      "+8 (Fe)"
+    ],
+    "correctIndex": 2,
+    "hint": "Seen in $\\text{KMnO}_4$.",
+    "solutionSteps": [
+      "Manganese exhibits $+7$ in $\\text{MnO}_4^-$."
+    ]
+  },
+  {
+    "id": "chem-df-003",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "KMnO₄",
+    "status": "verified",
+    "stem": "The intense purple colour of $\\text{KMnO}_4$ is due to:",
+    "options": [
+      "$d$–$d$ transition",
+      "Charge transfer",
+      "Flame emission",
+      "Radioactivity"
+    ],
+    "correctIndex": 1,
+    "hint": "Mn(VII) has zero $d$-electrons.",
+    "solutionSteps": [
+      "Ligand-to-metal charge transfer produces the deep purple colour."
+    ]
+  },
+  {
+    "id": "chem-df-004",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Medium",
+    "conceptTag": "n-Factor",
+    "status": "verified",
+    "stem": "In acidic medium, the $n$-factor (electrons gained per molecule) of $\\text{KMnO}_4$ is:",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctIndex": 2,
+    "hint": "$\\text{MnO}_4^- \\to \\text{Mn}^{2+}$.",
+    "solutionSteps": [
+      "Oxidation state drops from $+7$ to $+2$, gaining $5$ electrons."
+    ]
+  },
+  {
+    "id": "chem-df-005",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Medium",
+    "conceptTag": "n-Factor",
+    "status": "verified",
+    "stem": "In acidic medium, the $n$-factor of $\\text{K}_2\\text{Cr}_2\\text{O}_7$ is:",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctIndex": 3,
+    "hint": "Two Cr atoms go from $+6$ to $+3$.",
+    "solutionSteps": [
+      "$2 \\times (6 - 3) = 6$ electrons gained per formula unit."
+    ]
+  },
+  {
+    "id": "chem-df-006",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Configuration",
+    "status": "verified",
+    "stem": "The electronic configuration of Copper ($Z=29$) is:",
+    "options": [
+      "$[Ar]\\,3d^9 4s^2$",
+      "$[Ar]\\,3d^{10} 4s^1$",
+      "$[Ar]\\,3d^8 4s^2$",
+      "$[Ar]\\,3d^{10} 4s^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Full $d^{10}$ stability.",
+    "solutionSteps": [
+      "Cu adopts $[Ar]\\,3d^{10} 4s^1$."
+    ]
+  },
+  {
+    "id": "chem-df-007",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Lanthanoid Contraction",
+    "status": "verified",
+    "stem": "Lanthanoid contraction occurs due to poor shielding by:",
+    "options": [
+      "$4d$ electrons",
+      "$4f$ electrons",
+      "$5d$ electrons",
+      "$6s$ electrons"
+    ],
+    "correctIndex": 1,
+    "hint": "Inner $f$-subshell.",
+    "solutionSteps": [
+      "Poor shielding of $4f$ electrons steadily pulls outer electrons inward across La–Lu."
+    ]
+  },
+  {
+    "id": "chem-df-008",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Medium",
+    "conceptTag": "Lanthanoid Contraction",
+    "status": "verified",
+    "stem": "As a result of lanthanoid contraction, which pair has nearly identical atomic radii?",
+    "options": [
+      "Fe and Co",
+      "Zr and Hf",
+      "Na and K",
+      "Sc and Ti"
+    ],
+    "correctIndex": 1,
+    "hint": "$4d$ and $5d$ elements in Group 4.",
+    "solutionSteps": [
+      "Zr ($4d$) and Hf ($5d$) have almost identical radii ($\\approx 160\\text{ pm}$ vs $159\\text{ pm}$)."
+    ]
+  },
+  {
+    "id": "chem-df-009",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Lanthanoids",
+    "status": "verified",
+    "stem": "The most common oxidation state of lanthanoids is:",
+    "options": [
+      "+2",
+      "+3",
+      "+4",
+      "+5"
+    ],
+    "correctIndex": 1,
+    "hint": "Uniform across the series.",
+    "solutionSteps": [
+      "All lanthanoids commonly exhibit $+3$."
+    ]
+  },
+  {
+    "id": "chem-df-010",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "KMnO₄ Titrations",
+    "status": "verified",
+    "stem": "Why is $\\text{HCl}$ NOT used to acidify $\\text{KMnO}_4$ titrations?",
+    "options": [
+      "It is a weak acid",
+      "It gets oxidized to $\\text{Cl}_2$ by $\\text{KMnO}_4$",
+      "It precipitates $\\text{Mn}^{2+}$",
+      "It decomposes $\\text{H}_2\\text{SO}_4$"
+    ],
+    "correctIndex": 1,
+    "hint": "Side reaction with permanganate.",
+    "solutionSteps": [
+      "$\text{KMnO}_4$ oxidizes $\\text{Cl}^-$ to $\\text{Cl}_2$, spoiling titration accuracy."
+    ]
+  },
+  {
+    "id": "chem-df-011",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Colourless Ions",
+    "status": "verified",
+    "stem": "Which ion is colourless in aqueous solution?",
+    "options": [
+      "$\\text{Cu}^{2+}$",
+      "$\\text{Ti}^{3+}$",
+      "$\\text{Sc}^{3+}$",
+      "$\\text{Fe}^{2+}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Needs $d^0$ or $d^{10}$ configuration.",
+    "solutionSteps": [
+      "$\\text{Sc}^{3+}$ is $3d^0$, so no $d$–$d$ transition is possible."
+    ]
+  },
+  {
+    "id": "chem-df-012",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Medium",
+    "conceptTag": "Magnetic Moment",
+    "status": "verified",
+    "stem": "Which ion has the highest spin-only magnetic moment?",
+    "options": [
+      "$\\text{Mn}^{2+}$",
+      "$\\text{Cr}^{3+}$",
+      "$\\text{Cu}^{2+}$",
+      "$\\text{Zn}^{2+}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Most unpaired $d$-electrons.",
+    "solutionSteps": [
+      "$\\text{Mn}^{2+}$ is $3d^5$ with $5$ unpaired electrons ($\\sqrt{35} \\approx 5.92\\text{ BM}$)."
+    ]
+  },
+  {
+    "id": "chem-df-013",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Dichromate",
+    "status": "verified",
+    "stem": "When orange $\\text{Cr}_2\\text{O}_7^{2-}$ is made alkaline, it turns yellow due to formation of:",
+    "options": [
+      "$\\text{Cr}^{3+}$",
+      "$\\text{CrO}_4^{2-}$",
+      "$\\text{CrO}_3$",
+      "$\\text{Cr(OH)}_3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Chromate–dichromate equilibrium.",
+    "solutionSteps": [
+      "In base, $\\text{Cr}_2\\text{O}_7^{2-} + 2\\text{OH}^- \\to 2\\text{CrO}_4^{2-} + \\text{H}_2\\text{O}$ (yellow)."
+    ]
+  },
+  {
+    "id": "chem-df-014",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Oxidation State",
+    "status": "verified",
+    "stem": "In which ion does $\\text{Ce}$ show stability beyond $+3$?",
+    "options": [
+      "$+2$",
+      "$+4$",
+      "$+5$",
+      "$+6$"
+    ],
+    "correctIndex": 1,
+    "hint": "Achieves noble gas $[Xe]$ configuration.",
+    "solutionSteps": [
+      "$\\text{Ce}^{4+}$ has $[Xe]\\,4f^0$ configuration (strong oxidizer)."
+    ]
+  },
+  {
+    "id": "chem-df-015",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Medium",
+    "conceptTag": "Actinoids",
+    "status": "verified",
+    "stem": "Compared to lanthanoids, actinoids show:",
+    "options": [
+      "Fewer oxidation states",
+      "Greater range of oxidation states",
+      "No contraction",
+      "Smaller atomic sizes only"
+    ],
+    "correctIndex": 1,
+    "hint": "$5f, 6d, 7s$ energies are very close.",
+    "solutionSteps": [
+      "Closer subshell energies allow actinoids to display a wider range of oxidation states."
+    ]
+  },
+  {
+    "id": "chem-df-016",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Oxidation State",
+    "status": "verified",
+    "stem": "In neutral or faintly alkaline medium, $\\text{KMnO}_4$ reduces to:",
+    "options": [
+      "$\\text{Mn}^{2+}$",
+      "$\\text{MnO}_2$",
+      "$\\text{MnO}_4^{2-}$",
+      "$\\text{Mn}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$n$-factor = 3.",
+    "solutionSteps": [
+      "Mn goes from $+7$ to $+4$ in $\\text{MnO}_2$."
+    ]
+  },
+  {
+    "id": "chem-df-017",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Magnetic Moment",
+    "status": "verified",
+    "stem": "The spin-only magnetic moment of $\\text{Cu}^{2+}$ ($3d^9$) is:",
+    "options": [
+      "$0\\text{ BM}$",
+      "$\\sqrt{3}\\text{ BM}$",
+      "$\\sqrt{8}\\text{ BM}$",
+      "$\\sqrt{15}\\text{ BM}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Only 1 unpaired electron.",
+    "solutionSteps": [
+      "$n=1 \\implies \\sqrt{1(3)} = \\sqrt{3} \\approx 1.73\\text{ BM}$."
+    ]
+  },
+  {
+    "id": "chem-df-018",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Magnetic Moment",
+    "status": "verified",
+    "stem": "Which ion is diamagnetic?",
+    "options": [
+      "$\\text{Zn}^{2+}$",
+      "$\\text{Fe}^{2+}$",
+      "$\\text{Co}^{2+}$",
+      "$\\text{Ni}^{2+}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Fully filled $3d^{10}$.",
+    "solutionSteps": [
+      "$\\text{Zn}^{2+}$ has 0 unpaired electrons ($\\mu = 0$)."
+    ]
+  },
+  {
+    "id": "chem-df-019",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Trends",
+    "status": "verified",
+    "stem": "Which element in the $3d$ series shows only **one** common oxidation state ($+3$)?",
+    "options": [
+      "Sc",
+      "Ti",
+      "V",
+      "Mn"
+    ],
+    "correctIndex": 0,
+    "hint": "First member of $3d$ series.",
+    "solutionSteps": [
+      "Scandium loses both $4s$ and one $3d$ electron to give exclusively $\\text{Sc}^{3+}$."
+    ]
+  },
+  {
+    "id": "chem-df-020",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Trends",
+    "status": "verified",
+    "stem": "Which $3d$ element has the lowest melting point?",
+    "options": [
+      "Fe",
+      "Cr",
+      "Zn",
+      "Mn"
+    ],
+    "correctIndex": 2,
+    "hint": "Fully filled $3d^{10}$ weakens metallic bonding.",
+    "solutionSteps": [
+      "Zn has no unpaired $d$ electrons, giving the weakest metallic bond."
+    ]
+  },
+  {
+    "id": "chem-df-021",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Medium",
+    "conceptTag": "Dichromate",
+    "status": "verified",
+    "stem": "What is the colour of potassium dichromate ($\\text{K}_2\\text{Cr}_2\\text{O}_7$)?",
+    "options": [
+      "Yellow",
+      "Orange",
+      "Green",
+      "Purple"
+    ],
+    "correctIndex": 1,
+    "hint": "Yellow is chromate ($\\text{CrO}_4^{2-}$).",
+    "solutionSteps": [
+      "Dichromate is orange; chromate is yellow."
+    ]
+  },
+  {
+    "id": "chem-df-022",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Medium",
+    "conceptTag": "Alloy",
+    "status": "verified",
+    "stem": "Mischmetal is an alloy mainly containing:",
+    "options": [
+      "Transition metals",
+      "Lanthanoid metals",
+      "Alkali metals",
+      "Noble gases"
+    ],
+    "correctIndex": 1,
+    "hint": "Used in lighter flints.",
+    "solutionSteps": [
+      "Mischmetal consists of ~95% lanthanoids (mainly Ce, La) and ~5% Fe."
+    ]
+  },
+  {
+    "id": "chem-df-023",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "f-Block",
+    "status": "verified",
+    "stem": "In lanthanoids, electrons progressively enter the:",
+    "options": [
+      "$4f$ subshell",
+      "$5f$ subshell",
+      "$4d$ subshell",
+      "$5d$ subshell"
+    ],
+    "correctIndex": 0,
+    "hint": "Atomic numbers 58 to 71.",
+    "solutionSteps": [
+      "Lanthanoids fill the $4f$ subshell."
+    ]
+  },
+  {
+    "id": "chem-df-024",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "f-Block",
+    "status": "verified",
+    "stem": "In actinoids, electrons progressively enter the:",
+    "options": [
+      "$4f$ subshell",
+      "$5f$ subshell",
+      "$6d$ subshell",
+      "$6p$ subshell"
+    ],
+    "correctIndex": 1,
+    "hint": "Atomic numbers 90 to 103.",
+    "solutionSteps": [
+      "Actinoids fill the $5f$ subshell."
+    ]
+  },
+  {
+    "id": "chem-df-025",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Medium",
+    "conceptTag": "Catalysts",
+    "status": "verified",
+    "stem": "Transition metals act as good catalysts mainly because of:",
+    "options": [
+      "High density",
+      "Variable oxidation states and large surface area",
+      "Low melting point",
+      "Diamagnetism"
+    ],
+    "correctIndex": 1,
+    "hint": "Form intermediate complexes easily.",
+    "solutionSteps": [
+      "Variable oxidation states let them provide lower-$E_a$ pathways."
+    ]
+  },
+  {
+    "id": "chem-df-026",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Configuration",
+    "status": "verified",
+    "stem": "The outer electronic configuration of $\\text{Fe}^{2+}$ ($Z=26$) is:",
+    "options": [
+      "$3d^6 4s^0$",
+      "$3d^4 4s^2$",
+      "$3d^5 4s^1$",
+      "$3d^5 4s^0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Remove $4s$ electrons first.",
+    "solutionSteps": [
+      "Fe is $3d^6 4s^2 \\implies \\text{Fe}^{2+}$ is $3d^6$."
+    ]
+  },
+  {
+    "id": "chem-df-027",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Medium",
+    "conceptTag": "Lanthanoids",
+    "status": "verified",
+    "stem": "$\\text{Eu}^{2+}$ acts as a strong ______ agent in aqueous solution:",
+    "options": [
+      "Oxidizing",
+      "Reducing",
+      "Dehydrating",
+      "Acidic"
+    ],
+    "correctIndex": 1,
+    "hint": "Prefers to revert to $+3$.",
+    "solutionSteps": [
+      "$\\text{Eu}^{2+}$ readily loses an electron to achieve the common $+3$ state."
+    ]
+  },
+  {
+    "id": "chem-df-028",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Interstitial",
+    "status": "verified",
+    "stem": "Transition metals form interstitial compounds with small atoms like:",
+    "options": [
+      "Na, K",
+      "H, C, N",
+      "Cl, Br",
+      "Fe, Cu"
+    ],
+    "correctIndex": 1,
+    "hint": "Small non-metals fit in lattice voids.",
+    "solutionSteps": [
+      "H, B, C, N trap inside metal crystal interstices."
+    ]
+  },
+  {
+    "id": "chem-df-029",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "KMnO₄",
+    "status": "verified",
+    "stem": "In strongly alkaline medium, $\\text{MnO}_4^-$ reduces to green:",
+    "options": [
+      "$\\text{Mn}^{2+}$",
+      "$\\text{MnO}_2$",
+      "$\\text{MnO}_4^{2-}$",
+      "$\\text{Mn}_2\\text{O}_3$"
+    ],
+    "correctIndex": 2,
+    "hint": "$n$-factor = 1.",
+    "solutionSteps": [
+      "Forms green manganate ion $\\text{MnO}_4^{2-}$ ($+6$ state)."
+    ]
+  },
+  {
+    "id": "chem-df-030",
+    "subject": "chemistry",
+    "chapterSlug": "d-and-f-block",
+    "difficulty": "Easy",
+    "conceptTag": "Magnetic Moment",
+    "status": "verified",
+    "stem": "How many unpaired electrons are in $\\text{Ti}^{3+}$ ($Z=22$)?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 1,
+    "hint": "Ti is $3d^2 4s^2$.",
+    "solutionSteps": [
+      "$\\text{Ti}^{3+}$ is $3d^1$, giving 1 unpaired electron ($1.73\\text{ BM}$)."
+    ]
+  }
+]

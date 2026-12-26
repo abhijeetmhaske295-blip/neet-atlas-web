@@ -1,0 +1,602 @@
+[
+  {
+    "id": "chem-eq-001",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Le Chatelier",
+    "status": "verified",
+    "stem": "Which factor alone changes the value of equilibrium constant $K$?",
+    "options": [
+      "Pressure",
+      "Concentration",
+      "Catalyst",
+      "Temperature"
+    ],
+    "correctIndex": 3,
+    "hint": "$K$ depends only on one variable.",
+    "solutionSteps": [
+      "Only temperature alters the numerical value of $K$."
+    ]
+  },
+  {
+    "id": "chem-eq-002",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Medium",
+    "conceptTag": "pH Trap",
+    "status": "verified",
+    "stem": "The pH of $10^{-8}\\text{ M HCl}$ solution at $298\\text{ K}$ is approximately:",
+    "options": [
+      "8.0",
+      "7.0",
+      "6.98",
+      "6.0"
+    ],
+    "correctIndex": 2,
+    "hint": "Acid cannot have pH > 7; include water's $[H^+] = 10^{-7}$.",
+    "solutionSteps": [
+      "$[H^+] = 10^{-7} + 10^{-8} = 1.1 \\times 10^{-7} \\implies \\text{pH} \\approx 6.96\\text{–}6.98$."
+    ]
+  },
+  {
+    "id": "chem-eq-003",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Weak Acid",
+    "status": "verified",
+    "stem": "For $0.1\\text{ M}$ weak acid with $K_a = 10^{-5}$, the pH is:",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "7"
+    ],
+    "correctIndex": 1,
+    "hint": "$[H^+] = \\sqrt{K_a C}$.",
+    "solutionSteps": [
+      "$[H^+] = \\sqrt{10^{-5} \\times 0.1} = 10^{-3}\\text{ M} \\implies \\text{pH} = 3$."
+    ]
+  },
+  {
+    "id": "chem-eq-004",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Ksp",
+    "status": "verified",
+    "stem": "For a sparingly soluble salt of type $AB_2$ with solubility $s$, $K_{sp}$ equals:",
+    "options": [
+      "$s^2$",
+      "$2s^2$",
+      "$4s^3$",
+      "$27s^4$"
+    ],
+    "correctIndex": 2,
+    "hint": "$[A^{2+}] = s, [B^-] = 2s$.",
+    "solutionSteps": [
+      "$K_{sp} = (s)(2s)^2 = 4s^3$."
+    ]
+  },
+  {
+    "id": "chem-eq-005",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Medium",
+    "conceptTag": "Ksp Numerical",
+    "status": "verified",
+    "stem": "If solubility of $\\text{CaF}_2$ ($AB_2$) is $10^{-4}\\text{ M}$, its $K_{sp}$ is:",
+    "options": [
+      "$10^{-8}$",
+      "$4 \\times 10^{-12}$",
+      "$2 \\times 10^{-12}$",
+      "$10^{-12}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$K_{sp} = 4s^3$.",
+    "solutionSteps": [
+      "$4 \\times (10^{-4})^3 = 4 \\times 10^{-12}$."
+    ]
+  },
+  {
+    "id": "chem-eq-006",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Kp vs Kc",
+    "status": "verified",
+    "stem": "For $\\text{H}_2(g) + \\text{I}_2(g) \\rightleftharpoons 2\\text{HI}(g)$, the relation between $K_p$ and $K_c$ is:",
+    "options": [
+      "$K_p = K_c RT$",
+      "$K_p = K_c$",
+      "$K_p = K_c / RT$",
+      "$K_p = K_c (RT)^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $\\Delta n_g$.",
+    "solutionSteps": [
+      "$\\Delta n_g = 2 - 2 = 0 \\implies K_p = K_c$."
+    ]
+  },
+  {
+    "id": "chem-eq-007",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Conjugates",
+    "status": "verified",
+    "stem": "At $298\\text{ K}$, for a conjugate acid–base pair, $pK_a + pK_b$ equals:",
+    "options": [
+      "0",
+      "7",
+      "14",
+      "1"
+    ],
+    "correctIndex": 2,
+    "hint": "Matches $pK_w$.",
+    "solutionSteps": [
+      "$K_a K_b = K_w = 10^{-14} \\implies pK_a + pK_b = 14$."
+    ]
+  },
+  {
+    "id": "chem-eq-008",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Buffer",
+    "status": "verified",
+    "stem": "An acidic buffer with $[\\text{Salt}] = [\\text{Acid}]$ has pH equal to:",
+    "options": [
+      "7",
+      "$pK_a$",
+      "$pK_b$",
+      "$14 - pK_a$"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\log(1) = 0$.",
+    "solutionSteps": [
+      "$\\text{pH} = pK_a + \\log(1) = pK_a$."
+    ]
+  },
+  {
+    "id": "chem-eq-009",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Salt Hydrolysis",
+    "status": "verified",
+    "stem": "An aqueous solution of $\\text{NH}_4\\text{Cl}$ is:",
+    "options": [
+      "Acidic",
+      "Basic",
+      "Neutral",
+      "Amphoteric"
+    ],
+    "correctIndex": 0,
+    "hint": "Strong acid (HCl) + weak base ($\\text{NH}_4\\text{OH}$).",
+    "solutionSteps": [
+      "Cation hydrolysis produces $\\text{H}^+$, making the solution acidic (pH < 7)."
+    ]
+  },
+  {
+    "id": "chem-eq-010",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Salt Hydrolysis",
+    "status": "verified",
+    "stem": "An aqueous solution of $\\text{CH}_3\\text{COONa}$ is:",
+    "options": [
+      "Acidic",
+      "Basic",
+      "Neutral",
+      "Buffer"
+    ],
+    "correctIndex": 1,
+    "hint": "Weak acid + strong base.",
+    "solutionSteps": [
+      "Acetate hydrolysis releases $\\text{OH}^-$, so pH > 7."
+    ]
+  },
+  {
+    "id": "chem-eq-011",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Medium",
+    "conceptTag": "Common Ion Effect",
+    "status": "verified",
+    "stem": "Adding $\\text{NaCl}$ to a saturated solution of $\\text{AgCl}$ causes solubility of $\\text{AgCl}$ to:",
+    "options": [
+      "Increase",
+      "Decrease",
+      "Stay same",
+      "Double"
+    ],
+    "correctIndex": 1,
+    "hint": "Common $\\text{Cl}^-$ shifts equilibrium backward.",
+    "solutionSteps": [
+      "By Le Chatelier's principle, added $\\text{Cl}^-$ suppresses $\\text{AgCl}$ dissociation."
+    ]
+  },
+  {
+    "id": "chem-eq-012",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Le Chatelier",
+    "status": "verified",
+    "stem": "For an exothermic reaction at equilibrium, increasing temperature shifts equilibrium toward:",
+    "options": [
+      "Products",
+      "Reactants",
+      "No shift",
+      "Depends on catalyst"
+    ],
+    "correctIndex": 1,
+    "hint": "Heat is on the product side.",
+    "solutionSteps": [
+      "Added heat pushes the reaction in the endothermic (backward) direction."
+    ]
+  },
+  {
+    "id": "chem-eq-013",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Medium",
+    "conceptTag": "Conjugates",
+    "status": "verified",
+    "stem": "The conjugate base of $\\text{HSO}_4^-$ is:",
+    "options": [
+      "$\\text{H}_2\\text{SO}_4$",
+      "$\\text{SO}_4^{2-}$",
+      "$\\text{SO}_3$",
+      "$\\text{OH}^-$"
+    ],
+    "correctIndex": 1,
+    "hint": "Remove one $\\text{H}^+$.",
+    "solutionSteps": [
+      "$\text{HSO}_4^- - \\text{H}^+ \\to \\text{SO}_4^{2-}$."
+    ]
+  },
+  {
+    "id": "chem-eq-014",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Equilibrium",
+    "status": "verified",
+    "stem": "When $Q_c < K_c$, the reaction proceeds:",
+    "options": [
+      "Backward",
+      "Forward",
+      "At equilibrium",
+      "Stops"
+    ],
+    "correctIndex": 1,
+    "hint": "Not enough product yet.",
+    "solutionSteps": [
+      "System moves forward to increase $Q_c$ until $Q_c = K_c$."
+    ]
+  },
+  {
+    "id": "chem-eq-015",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Dynamic",
+    "status": "verified",
+    "stem": "At dynamic equilibrium:",
+    "options": [
+      "Reaction stops completely",
+      "Forward rate = Reverse rate",
+      "Reactants = Products always",
+      "Concentration keeps oscillating"
+    ],
+    "correctIndex": 1,
+    "hint": "Rates balance, concentrations remain constant.",
+    "solutionSteps": [
+      "Both opposing reactions continue at equal rates."
+    ]
+  },
+  {
+    "id": "chem-eq-016",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "pH",
+    "status": "verified",
+    "stem": "The pH of a $0.01\\text{ M NaOH}$ solution at $298\\text{ K}$ is:",
+    "options": [
+      "2",
+      "7",
+      "12",
+      "14"
+    ],
+    "correctIndex": 2,
+    "hint": "Find pOH first, then $14 - \\text{pOH}$.",
+    "solutionSteps": [
+      "$[OH^-] = 10^{-2} \\implies \\text{pOH} = 2 \\implies \\text{pH} = 12$."
+    ]
+  },
+  {
+    "id": "chem-eq-017",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "pH",
+    "status": "verified",
+    "stem": "The pH of pure water at $298\\text{ K}$ is:",
+    "options": [
+      "0",
+      "6",
+      "7",
+      "14"
+    ],
+    "correctIndex": 2,
+    "hint": "$[H^+] = 10^{-7}\\text{ M}$.",
+    "solutionSteps": [
+      "$-\\log(10^{-7}) = 7$."
+    ]
+  },
+  {
+    "id": "chem-eq-018",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Medium",
+    "conceptTag": "Kp vs Kc",
+    "status": "verified",
+    "stem": "For $\\text{PCl}_5(g) \\rightleftharpoons \\text{PCl}_3(g) + \\text{Cl}_2(g)$, $K_p$ equals:",
+    "options": [
+      "$K_c$",
+      "$K_c RT$",
+      "$K_c / RT$",
+      "$K_c (RT)^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\Delta n_g = 2 - 1 = 1$.",
+    "solutionSteps": [
+      "$K_p = K_c (RT)^1 = K_c RT$."
+    ]
+  },
+  {
+    "id": "chem-eq-019",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Le Chatelier",
+    "status": "verified",
+    "stem": "Increasing pressure on $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$ shifts equilibrium toward:",
+    "options": [
+      "Reactants",
+      "Products ($\\text{NH}_3$)",
+      "No shift",
+      "Solid"
+    ],
+    "correctIndex": 1,
+    "hint": "Fewer moles of gas.",
+    "solutionSteps": [
+      "4 gas moles $\\to$ 2 gas moles; higher pressure favours $\\text{NH}_3$ formation."
+    ]
+  },
+  {
+    "id": "chem-eq-020",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Acids",
+    "status": "verified",
+    "stem": "Which of the following is a Lewis acid?",
+    "options": [
+      "$\\text{NH}_3$",
+      "$\\text{H}_2\\text{O}$",
+      "$\\text{BF}_3$",
+      "$\\text{OH}^-$"
+    ],
+    "correctIndex": 2,
+    "hint": "Electron-pair acceptor.",
+    "solutionSteps": [
+      "$\\text{BF}_3$ has an incomplete octet and accepts an electron pair."
+    ]
+  },
+  {
+    "id": "chem-eq-021",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Conjugates",
+    "status": "verified",
+    "stem": "The conjugate acid of $\\text{NH}_3$ is:",
+    "options": [
+      "$\\text{NH}_2^-$",
+      "$\\text{NH}_4^+$",
+      "$\\text{N}_2$",
+      "$\\text{OH}^-$"
+    ],
+    "correctIndex": 1,
+    "hint": "Gain one $\\text{H}^+$.",
+    "solutionSteps": [
+      "$\\text{NH}_3 + \\text{H}^+ \\to \\text{NH}_4^+$."
+    ]
+  },
+  {
+    "id": "chem-eq-022",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Ksp",
+    "status": "verified",
+    "stem": "For a binary salt $AB$ (like $\\text{AgCl}$) with solubility $s$, $K_{sp}$ equals:",
+    "options": [
+      "$s$",
+      "$s^2$",
+      "$4s^3$",
+      "$27s^4$"
+    ],
+    "correctIndex": 1,
+    "hint": "$[A^+][B^-] = s \\cdot s$.",
+    "solutionSteps": [
+      "$K_{sp} = s^2$."
+    ]
+  },
+  {
+    "id": "chem-eq-023",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Medium",
+    "conceptTag": "Precipitation",
+    "status": "verified",
+    "stem": "A precipitate forms in solution when ionic product $Q_{sp}$ satisfies:",
+    "options": [
+      "$Q_{sp} < K_{sp}$",
+      "$Q_{sp} = K_{sp}$",
+      "$Q_{sp} > K_{sp}$",
+      "$Q_{sp} = 0$"
+    ],
+    "correctIndex": 2,
+    "hint": "Supersaturated condition.",
+    "solutionSteps": [
+      "Precipitation occurs only when $Q_{sp} > K_{sp}$."
+    ]
+  },
+  {
+    "id": "chem-eq-024",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Catalyst",
+    "status": "verified",
+    "stem": "Adding a catalyst to a reversible reaction at equilibrium:",
+    "options": [
+      "Increases $K_c$",
+      "Decreases $K_c$",
+      "Speeds both forward & reverse equally",
+      "Shifts equilibrium right"
+    ],
+    "correctIndex": 2,
+    "hint": "Does not alter equilibrium composition.",
+    "solutionSteps": [
+      "Helps reach equilibrium faster without shifting it."
+    ]
+  },
+  {
+    "id": "chem-eq-025",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Medium",
+    "conceptTag": "Heterogeneous",
+    "status": "verified",
+    "stem": "In the equilibrium expression for $\\text{CaCO}_3(s) \\rightleftharpoons \\text{CaO}(s) + \\text{CO}_2(g)$, $K_p$ equals:",
+    "options": [
+      "$P_{\\text{CO}_2}$",
+      "$P_{\\text{CaO}} P_{\\text{CO}_2}$",
+      "$1/P_{\\text{CO}_2}$",
+      "$P_{\\text{CO}_2}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Pure solids have unit activity.",
+    "solutionSteps": [
+      "Omit pure solids: $K_p = P_{\\text{CO}_2}$."
+    ]
+  },
+  {
+    "id": "chem-eq-026",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Buffers",
+    "status": "verified",
+    "stem": "Which pair acts as an **acidic buffer**?",
+    "options": [
+      "$\\text{HCl} + \\text{NaCl}$",
+      "$\\text{CH}_3\\text{COOH} + \\text{CH}_3\\text{COONa}$",
+      "$\\text{NH}_4\\text{OH} + \\text{NH}_4\\text{Cl}$",
+      "$\\text{NaOH} + \\text{NaCl}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Weak acid + its salt with strong base.",
+    "solutionSteps": [
+      "Acetic acid and sodium acetate resist pH change around pH 4.7."
+    ]
+  },
+  {
+    "id": "chem-eq-027",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Ostwald",
+    "status": "verified",
+    "stem": "For a weak electrolyte, degree of dissociation $\\alpha$ varies with concentration $C$ as:",
+    "options": [
+      "$\\alpha \\propto C$",
+      "$\\alpha \\propto 1/\\sqrt{C}$",
+      "$\\alpha \\propto \\sqrt{C}$",
+      "Constant"
+    ],
+    "correctIndex": 1,
+    "hint": "From $K_a \\approx C\\alpha^2$.",
+    "solutionSteps": [
+      "$\\alpha = \\sqrt{K_a/C} \\propto 1/\\sqrt{C}$ (increases on dilution)."
+    ]
+  },
+  {
+    "id": "chem-eq-028",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Medium",
+    "conceptTag": "Temperature",
+    "status": "verified",
+    "stem": "When water is heated above $25^\\circ\\text{C}$, the value of $K_w$:",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Stays $10^{-14}$",
+      "Becomes zero"
+    ],
+    "correctIndex": 0,
+    "hint": "Auto-ionization of water is endothermic.",
+    "solutionSteps": [
+      "Higher $T$ raises $K_w$ (so neutral pH drops slightly below 7)."
+    ]
+  },
+  {
+    "id": "chem-eq-029",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "Salt Hydrolysis",
+    "status": "verified",
+    "stem": "An aqueous solution of $\\text{NaCl}$ is:",
+    "options": [
+      "Acidic",
+      "Basic",
+      "Neutral",
+      "Amphoteric"
+    ],
+    "correctIndex": 2,
+    "hint": "Strong acid + strong base.",
+    "solutionSteps": [
+      "Neither ion hydrolyses; pH remains 7."
+    ]
+  },
+  {
+    "id": "chem-eq-030",
+    "subject": "chemistry",
+    "chapterSlug": "equilibrium",
+    "difficulty": "Easy",
+    "conceptTag": "pH Scale",
+    "status": "verified",
+    "stem": "A decrease of 1 unit in pH means $[\\text{H}^+]$ increases by a factor of:",
+    "options": [
+      "2",
+      "5",
+      "10",
+      "100"
+    ],
+    "correctIndex": 2,
+    "hint": "Logarithmic base-10 scale.",
+    "solutionSteps": [
+      "$\\text{pH} = -\\log_{10}[H^+]$; $\\Delta\\text{pH} = -1$ multiplies $[H^+]$ by 10."
+    ]
+  }
+]

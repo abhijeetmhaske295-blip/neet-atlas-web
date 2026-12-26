@@ -1,0 +1,126 @@
+{
+  "subject": "chemistry",
+  "slug": "chemical-thermodynamics",
+  "title": "Chemical Thermodynamics",
+  "classLevel": 11,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Basics",
+      "body": "| System | Exchanges |\n|---|---|\n| Open | matter and energy |\n| Closed | energy only |\n| Isolated | neither |\n\n- **Extensive** (depends on amount): mass, volume, U, H, S, G, heat capacity.\n- **Intensive:** T, P, density, molar properties.\n- **State functions:** U, H, S, G. **Path functions:** q, w."
+    },
+    {
+      "heading": "First law",
+      "body": "**ΔU = q + w** (w = work done ON the system; physics uses the opposite sign for work)\n\n- Irreversible against constant pressure: w = −P_ext ΔV\n- Reversible isothermal: w = −2.303 nRT log(V₂/V₁)\n- Free expansion: w = 0",
+      "diagram": {
+        "src": "/diagrams/chemistry/chemical-thermodynamics/ct-work.webp",
+        "alt": "P-V diagram comparing reversible and irreversible expansion work",
+        "caption": "Work in reversible vs irreversible paths."
+      }
+    },
+    {
+      "heading": "Enthalpy",
+      "body": "- H = U + PV. q_p = ΔH, q_v = ΔU.\n- ΔH = ΔU + Δn_g RT (Δn_g counts gas moles only)\n- C_p − C_v = R per mole of ideal gas.",
+      "diagram": {
+        "src": "/diagrams/chemistry/chemical-thermodynamics/ct-profile.webp",
+        "alt": "Exothermic and endothermic reaction enthalpy profiles",
+        "caption": "Exothermic (ΔH < 0) vs endothermic (ΔH > 0)."
+      }
+    },
+    {
+      "heading": "Important enthalpies",
+      "body": "| Enthalpy | Meaning |\n|---|---|\n| Formation | 1 mol compound from elements in standard states |\n| Combustion | 1 mol burnt completely (always negative) |\n| Atomisation | to give gaseous atoms |\n| Bond dissociation | to break 1 mol bonds in a gas |\n| Sublimation | fusion + vaporisation |\n\n- Elements in standard states have ΔH_f° = 0.\n- ΔH° = ΣΔH_f°(products) − ΣΔH_f°(reactants)\n- ΔH = Σ bond enthalpies broken − Σ formed (gas phase)\n- Strong acid + strong base: about −57.1 kJ per mole of water."
+    },
+    {
+      "heading": "Hess's law",
+      "body": "The enthalpy change is the same whatever the route.",
+      "diagram": {
+        "src": "/diagrams/chemistry/chemical-thermodynamics/ct-hess.webp",
+        "alt": "Hess's law enthalpy cycle schematic",
+        "caption": "Enthalpy is a state function independent of path."
+      }
+    },
+    {
+      "heading": "Entropy and Gibbs energy",
+      "body": "- ΔS = q_rev/T. Entropy generally rises: solid < liquid < gas.\n- Second law: a spontaneous process has ΔS_total > 0.\n- ΔG = ΔH − TΔS. Spontaneous if ΔG < 0 (constant T, P); equilibrium if ΔG = 0.\n- ΔG° = −2.303 RT log K = −nFE°\n\n| ΔH | ΔS | Spontaneous |\n|---|---|---|\n| − | + | at all temperatures |\n| + | − | never |\n| − | − | at low T |\n| + | + | at high T |",
+      "diagram": {
+        "src": "/diagrams/chemistry/chemical-thermodynamics/ct-gibbs.webp",
+        "alt": "Spontaneity matrix based on signs of ΔH and ΔS",
+        "caption": "Spontaneity conditions from ΔG = ΔH − TΔS."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "First Law (Chem)",
+        "tex": "\\Delta U = q + w",
+        "note": "Work ON system is +"
+      },
+      {
+        "label": "Enthalpy–Internal Energy",
+        "tex": "\\Delta H = \\Delta U + \\Delta n_g RT",
+        "note": "Count ONLY gases in Δn_g"
+      },
+      {
+        "label": "Reversible Isothermal",
+        "tex": "w = -2.303\\,nRT\\log\\frac{V_2}{V_1}",
+        "note": "1 L·atm = 101.3 J"
+      },
+      {
+        "label": "Gibbs Energy",
+        "tex": "\\Delta G = \\Delta H - T\\Delta S",
+        "note": "ΔG < 0 spontaneous"
+      },
+      {
+        "label": "Gibbs–Equilibrium",
+        "tex": "\\Delta G^\\circ = -RT\\ln K",
+        "note": "At equilibrium, ΔG = 0"
+      },
+      {
+        "label": "Crossover Temp",
+        "tex": "T = \\frac{\\Delta H}{\\Delta S}",
+        "note": "Match kJ with J!"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "$\\Delta H$",
+        "$\\Delta S$",
+        "Spontaneity ($\\Delta G = \\Delta H - T\\Delta S$)"
+      ],
+      "rows": [
+        [
+          "Negative ($-$)",
+          "Positive ($+$)",
+          "Always spontaneous (all $T$)"
+        ],
+        [
+          "Positive ($+$)",
+          "Negative ($-$)",
+          "Never spontaneous (all $T$)"
+        ],
+        [
+          "Negative ($-$)",
+          "Negative ($-$)",
+          "Spontaneous at **low $T$**"
+        ],
+        [
+          "Positive ($+$)",
+          "Positive ($+$)",
+          "Spontaneous at **high $T$**"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Chemistry Part I — Class 11",
+    "chapterLabel": "Unit 5: Chemical Thermodynamics",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Chemistry sign convention (ΔU = q + w) vs Physics",
+      "ΔH = ΔU + Δn_g RT and bond enthalpy calculations",
+      "Gibbs energy spontaneity table and crossover temperature"
+    ]
+  }
+}

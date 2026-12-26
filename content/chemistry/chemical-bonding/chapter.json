@@ -1,0 +1,139 @@
+{
+  "subject": "chemistry",
+  "slug": "chemical-bonding",
+  "title": "Chemical Bonding and Molecular Structure",
+  "classLevel": 11,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Lewis and ionic bonding",
+      "body": "- Octet rule. Exceptions: incomplete (BF₃), expanded (PCl₅, SF₆), odd electron (NO).\n- Formal charge = valence e⁻ − lone pair e⁻ − ½ bonding e⁻.\n- Lattice enthalpy rises with higher charge and smaller ions.\n- **Fajans' rules:** covalent character rises with a small cation, large anion and high charge."
+    },
+    {
+      "heading": "Bond parameters",
+      "body": "- Higher bond order: shorter and stronger bond.\n- Dipole moment μ = q × d (debye), a vector. BF₃, CO₂, CCl₄ have μ = 0. NH₃ > NF₃.\n- **Resonance:** the real molecule is a hybrid of the structures, e.g. O₃, CO₃²⁻."
+    },
+    {
+      "heading": "VSEPR theory",
+      "body": "Repulsion: lp–lp > lp–bp > bp–bp. Steric number = σ bonds + lone pairs.\n\n| Steric number | Hybridisation | Electron geometry |\n|---|---|---|\n| 2 | sp | linear |\n| 3 | sp² | trigonal planar |\n| 4 | sp³ | tetrahedral |\n| 5 | sp³d | trigonal bipyramidal |\n| 6 | sp³d² | octahedral |",
+      "diagram": {
+        "src": "/diagrams/chemistry/chemical-bonding/cb-shapes.webp",
+        "alt": "VSEPR molecular geometries from linear to octahedral",
+        "caption": "Common VSEPR shapes and lone-pair distortions."
+      }
+    },
+    {
+      "heading": "Valence bond theory",
+      "body": "A single bond is σ; a double bond is σ + π; a triple bond is σ + 2π.",
+      "diagram": {
+        "src": "/diagrams/chemistry/chemical-bonding/cb-overlap.webp",
+        "alt": "Sigma and pi orbital overlap schematics",
+        "caption": "Head-on sigma vs lateral pi overlap."
+      }
+    },
+    {
+      "heading": "Molecular orbital theory",
+      "body": "Bond order = (N_b − N_a)/2. Unpaired electrons make a species paramagnetic.\n\n| Species | Bond order | Magnetism |\n|---|---|---|\n| H₂ | 1 | diamagnetic |\n| He₂ | 0 | does not exist |\n| B₂ | 1 | paramagnetic |\n| C₂ | 2 | diamagnetic |\n| N₂ | 3 | diamagnetic |\n| O₂⁺ | 2.5 | paramagnetic |\n| O₂ | 2 | paramagnetic |\n| O₂⁻ | 1.5 | paramagnetic |\n| O₂²⁻ | 1 | diamagnetic |",
+      "diagram": {
+        "src": "/diagrams/chemistry/chemical-bonding/cb-mo.webp",
+        "alt": "Molecular orbital energy level diagrams for diatomic molecules",
+        "caption": "MO energy ordering changes after N₂."
+      }
+    },
+    {
+      "heading": "Hydrogen bonding",
+      "body": "H bonded to F, O or N attracts another F, O or N.\n\n- Intermolecular: raises boiling point (H₂O, HF).\n- Intramolecular: o-nitrophenol, which is more volatile than p-nitrophenol.",
+      "diagram": {
+        "src": "/diagrams/chemistry/chemical-bonding/cb-hbond.webp",
+        "alt": "Hydrogen bonding schematic in water and HF",
+        "caption": "Intermolecular vs intramolecular H-bonding."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Bond Order (MO)",
+        "tex": "\\text{BO} = \\frac{N_b - N_a}{2}",
+        "note": "Higher BO = shorter, stronger bond"
+      },
+      {
+        "label": "Dipole Moment",
+        "tex": "\\mu = q \\times d",
+        "note": "Unit: Debye (D)"
+      },
+      {
+        "label": "Formal Charge",
+        "tex": "\\text{FC} = V - L - \\frac{S}{2}",
+        "note": "Valence − lone − shared/2"
+      },
+      {
+        "label": "Steric Number",
+        "tex": "\\text{SN} = \\text{BP} + \\text{LP}",
+        "note": "Sets hybridization & geometry"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Molecule",
+        "Lone Pairs",
+        "Shape",
+        "Bond Angle / Note"
+      ],
+      "rows": [
+        [
+          "$\\text{CH}_4$",
+          "0",
+          "Tetrahedral",
+          "$109.5^\\circ$"
+        ],
+        [
+          "$\\text{NH}_3$",
+          "1",
+          "Trigonal pyramidal",
+          "$107^\\circ$"
+        ],
+        [
+          "$\\text{H}_2\\text{O}$",
+          "2",
+          "Bent",
+          "$104.5^\\circ$"
+        ],
+        [
+          "$\\text{SF}_4$",
+          "1",
+          "See-saw",
+          "LP equatorial"
+        ],
+        [
+          "$\\text{ClF}_3$",
+          "2",
+          "T-shaped",
+          "Both LPs equatorial"
+        ],
+        [
+          "$\\text{XeF}_2$",
+          "3",
+          "Linear",
+          "3 LPs equatorial"
+        ],
+        [
+          "$\\text{XeF}_4$",
+          "2",
+          "Square planar",
+          "Octahedral electron geom."
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Chemistry Part I — Class 11",
+    "chapterLabel": "Unit 4: Chemical Bonding and Molecular Structure",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "VSEPR shapes with lone pairs on trigonal bipyramidal and octahedral centers",
+      "MO theory bond order, magnetism of O₂, and ordering switch after N₂",
+      "Hydrogen bonding and dipole moment cancellations"
+    ]
+  }
+}

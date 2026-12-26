@@ -1,0 +1,116 @@
+{
+  "subject": "chemistry",
+  "slug": "d-and-f-block",
+  "title": "The d- and f-Block Elements",
+  "classLevel": 12,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Transition elements",
+      "body": "A transition element has a partly filled d subshell in its atom or a common ion. Zn, Cd and Hg are not counted. General configuration (n−1)d¹⁻¹⁰ ns⁰⁻²."
+    },
+    {
+      "heading": "Trends in the 3d series",
+      "body": "- **Oxidation states** vary because 3d and 4s energies are close. Mn shows the most (+2 to +7).\n- Atomic radius falls, then stays nearly constant, then rises slightly.\n- E°(M²⁺/M) is positive only for Cu.\n- **Colour:** d–d transitions. Sc³⁺, Ti⁴⁺, Cu⁺ and Zn²⁺ are colourless.\n- **Magnetism:** μ = √[n(n + 2)] BM.\n- They form complexes, act as catalysts (V₂O₅, Fe, Ni), and form interstitial compounds and alloys.",
+      "diagram": {
+        "src": "/diagrams/chemistry/d-and-f-block/df-melting.webp",
+        "alt": "Melting point trends across 3d transition series",
+        "caption": "Melting points peak near half-filled d subshells."
+      }
+    },
+    {
+      "heading": "Potassium dichromate",
+      "body": "1. 4FeCr₂O₄ + 8Na₂CO₃ + 7O₂ → 8Na₂CrO₄ + 2Fe₂O₃ + 8CO₂\n2. 2Na₂CrO₄ + 2H⁺ → Na₂Cr₂O₇ + 2Na⁺ + H₂O\n3. Na₂Cr₂O₇ + 2KCl → K₂Cr₂O₇ + 2NaCl\n\n- Chromate (yellow) ⇌ dichromate (orange) as pH falls.\n- Acidic: Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O",
+      "diagram": {
+        "src": "/diagrams/chemistry/d-and-f-block/df-oxidation.webp",
+        "alt": "Oxidation states across the 3d transition series",
+        "caption": "Mn shows the highest oxidation state (+7)."
+      }
+    },
+    {
+      "heading": "Potassium permanganate",
+      "body": "1. 2MnO₂ + 4KOH + O₂ → 2K₂MnO₄ + 2H₂O\n2. 3MnO₄²⁻ + 4H⁺ → 2MnO₄⁻ + MnO₂ + 2H₂O\n\n| Medium | Product | Electrons |\n|---|---|---|\n| Acidic | Mn²⁺ | 5 |\n| Neutral or weakly alkaline | MnO₂ | 3 |\n| Strongly alkaline | MnO₄²⁻ | 1 |",
+      "diagram": {
+        "src": "/diagrams/chemistry/d-and-f-block/df-colours.webp",
+        "alt": "Characteristic colours of transition metal ions",
+        "caption": "Colour from d–d transitions (except KMnO₄ charge transfer)."
+      }
+    },
+    {
+      "heading": "Lanthanoids",
+      "body": "4f filling; +3 is the common state. Ce⁴⁺ and Eu²⁺ are also important.\n\n**Lanthanoid contraction** is caused by poor shielding by 4f electrons. Result: Zr and Hf have nearly the same size.",
+      "diagram": {
+        "src": "/diagrams/chemistry/d-and-f-block/df-contraction.webp",
+        "alt": "Lanthanoid contraction showing steady decrease in atomic radius",
+        "caption": "Poor 4f shielding drives lanthanoid contraction."
+      }
+    },
+    {
+      "heading": "Actinoids",
+      "body": "5f filling, all radioactive, and more oxidation states than lanthanoids because 5f, 6d and 7s are close in energy."
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Magnetic Moment",
+        "tex": "\\mu = \\sqrt{n(n+2)}\\text{ BM}",
+        "note": "n = unpaired d electrons"
+      },
+      {
+        "label": "KMnO₄ n-factor",
+        "tex": "\\text{Acid: } 5,\\quad \\text{Neutral: } 3,\\quad \\text{Base: } 1",
+        "note": "Mn⁷⁺ → Mn²⁺ / MnO₂ / MnO₄²⁻"
+      },
+      {
+        "label": "K₂Cr₂O₇ n-factor",
+        "tex": "\\text{Acid: } 6",
+        "note": "Cr₂O₇²⁻ → 2Cr³⁺"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Key Fact",
+        "Value / Rule",
+        "NEET Trap"
+      ],
+      "rows": [
+        [
+          "Cr configuration",
+          "$[Ar]\\,3d^5 4s^1$",
+          "Half-filled stability"
+        ],
+        [
+          "Cu configuration",
+          "$[Ar]\\,3d^{10} 4s^1$",
+          "Fully-filled stability"
+        ],
+        [
+          "Zn, Cd, Hg",
+          "$d^{10}$ ions & atoms",
+          "d-block, NOT transition"
+        ],
+        [
+          "KMnO₄ colour",
+          "Deep purple",
+          "Charge transfer, not d–d"
+        ],
+        [
+          "Common Ln state",
+          "$+3$",
+          "Eu²⁺ & Ce⁴⁺ are exceptions"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Chemistry Part I — Class 12",
+    "chapterLabel": "Unit 4: The d- and f-Block Elements",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "3d series trends: melting points, oxidation states, magnetic moments",
+      "KMnO₄ and K₂Cr₂O₇ oxidizing reactions & n-factors",
+      "Lanthanoid contraction consequences (Zr ≈ Hf radii)"
+    ]
+  }
+}

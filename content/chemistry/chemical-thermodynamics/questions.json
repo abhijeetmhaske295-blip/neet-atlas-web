@@ -1,0 +1,602 @@
+[
+  {
+    "id": "chem-ct-001",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Spontaneity",
+    "status": "verified",
+    "stem": "A reaction with $\\Delta H < 0$ and $\\Delta S > 0$ is:",
+    "options": [
+      "Non-spontaneous at all $T$",
+      "Spontaneous at all $T$",
+      "Spontaneous only at low $T$",
+      "Spontaneous only at high $T$"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the sign of $\\Delta H - T\\Delta S$.",
+    "solutionSteps": [
+      "Both terms are negative, so $\\Delta G < 0$ at every temperature."
+    ]
+  },
+  {
+    "id": "chem-ct-002",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Equilibrium",
+    "status": "verified",
+    "stem": "At chemical equilibrium, the value of $\\Delta G$ is:",
+    "options": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Equal to $\\Delta H$"
+    ],
+    "correctIndex": 2,
+    "hint": "Not to be confused with $\\Delta G^\\circ$.",
+    "solutionSteps": [
+      "At equilibrium $\\Delta G = 0$, though $\\Delta G^\\circ$ is usually non-zero."
+    ]
+  },
+  {
+    "id": "chem-ct-003",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "ΔH vs ΔU",
+    "status": "verified",
+    "stem": "For $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$, $\\Delta n_g$ equals:",
+    "options": [
+      "$+2$",
+      "$-2$",
+      "$+4$",
+      "$0$"
+    ],
+    "correctIndex": 1,
+    "hint": "Gaseous moles of products minus reactants.",
+    "solutionSteps": [
+      "$\\Delta n_g = 2 - (1 + 3) = -2$."
+    ]
+  },
+  {
+    "id": "chem-ct-004",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "First Law",
+    "status": "verified",
+    "stem": "A system absorbs $200\\text{ J}$ of heat and does $50\\text{ J}$ of work on its surroundings. In chemistry convention, $\\Delta U$ is:",
+    "options": [
+      "$+250\\text{ J}$",
+      "$+150\\text{ J}$",
+      "$-150\\text{ J}$",
+      "$-250\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Work done BY system means $w = -50\\text{ J}$.",
+    "solutionSteps": [
+      "$\\Delta U = q + w = 200 + (-50) = +150\\text{ J}$."
+    ]
+  },
+  {
+    "id": "chem-ct-005",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "State Function",
+    "status": "verified",
+    "stem": "Which of the following is NOT a state function?",
+    "options": [
+      "Enthalpy ($H$)",
+      "Entropy ($S$)",
+      "Internal energy ($U$)",
+      "Work ($w$)"
+    ],
+    "correctIndex": 3,
+    "hint": "Path functions depend on how the change occurred.",
+    "solutionSteps": [
+      "Both $q$ and $w$ are path functions."
+    ]
+  },
+  {
+    "id": "chem-ct-006",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Crossover Temp",
+    "status": "verified",
+    "stem": "A reaction has $\\Delta H = +30\\text{ kJ/mol}$ and $\\Delta S = +100\\text{ J/(K mol)}$. Above what temperature is it spontaneous?",
+    "options": [
+      "$30\\text{ K}$",
+      "$100\\text{ K}$",
+      "$300\\text{ K}$",
+      "$3000\\text{ K}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Convert $\\Delta H$ to Joules first!",
+    "solutionSteps": [
+      "$T = \\Delta H/\\Delta S = 30{,}000 / 100 = 300\\text{ K}$."
+    ]
+  },
+  {
+    "id": "chem-ct-007",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Enthalpy",
+    "status": "verified",
+    "stem": "For an exothermic reaction:",
+    "options": [
+      "$\\Delta H > 0$",
+      "$\\Delta H < 0$",
+      "$\\Delta H = 0$",
+      "$q > 0$"
+    ],
+    "correctIndex": 1,
+    "hint": "Heat is released by the system.",
+    "solutionSteps": [
+      "Exothermic means enthalpy drops: $\\Delta H < 0$."
+    ]
+  },
+  {
+    "id": "chem-ct-008",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Units",
+    "status": "verified",
+    "stem": "One litre-atmosphere ($1\\text{ L}\\cdot\\text{atm}$) equals approximately:",
+    "options": [
+      "$8.314\\text{ J}$",
+      "$101.3\\text{ J}$",
+      "$1000\\text{ J}$",
+      "$4.18\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Standard conversion for P–V work.",
+    "solutionSteps": [
+      "$1\\text{ L}\\cdot\\text{atm} \\approx 101.3\\text{ J}$."
+    ]
+  },
+  {
+    "id": "chem-ct-009",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Bond Enthalpy",
+    "status": "verified",
+    "stem": "Reaction enthalpy from bond enthalpies equals:",
+    "options": [
+      "Formed − broken",
+      "Broken − formed",
+      "Products − reactants",
+      "Zero"
+    ],
+    "correctIndex": 1,
+    "hint": "Breaking bonds absorbs energy (+).",
+    "solutionSteps": [
+      "$\\Delta H = \\sum BE_{\\text{broken}} - \\sum BE_{\\text{formed}}$."
+    ]
+  },
+  {
+    "id": "chem-ct-010",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Intensive vs Extensive",
+    "status": "verified",
+    "stem": "Which property is intensive?",
+    "options": [
+      "Volume",
+      "Mass",
+      "Temperature",
+      "Enthalpy"
+    ],
+    "correctIndex": 2,
+    "hint": "Independent of amount of matter.",
+    "solutionSteps": [
+      "Temperature does not scale with sample size."
+    ]
+  },
+  {
+    "id": "chem-ct-011",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Spontaneity",
+    "status": "verified",
+    "stem": "A reaction with $\\Delta H > 0$ and $\\Delta S > 0$ is spontaneous at:",
+    "options": [
+      "All temperatures",
+      "Low temperatures",
+      "High temperatures",
+      "No temperature"
+    ],
+    "correctIndex": 2,
+    "hint": "Needs $T\\Delta S > \\Delta H$.",
+    "solutionSteps": [
+      "At high $T$, the $-T\\Delta S$ term dominates and makes $\\Delta G < 0$."
+    ]
+  },
+  {
+    "id": "chem-ct-012",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Standard Enthalpy",
+    "status": "verified",
+    "stem": "The standard enthalpy of formation $\\Delta_f H^\\circ$ of $\\text{O}_2(g)$ is:",
+    "options": [
+      "$-286\\text{ kJ/mol}$",
+      "$0$",
+      "$+100\\text{ kJ/mol}$",
+      "$-393.5\\text{ kJ/mol}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Element in its standard reference state.",
+    "solutionSteps": [
+      "By definition, $\\Delta_f H^\\circ$ of any element in its standard state is zero."
+    ]
+  },
+  {
+    "id": "chem-ct-013",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Hess's Law",
+    "status": "verified",
+    "stem": "Hess's law is a consequence of the fact that enthalpy is a:",
+    "options": [
+      "Path function",
+      "State function",
+      "Intensive property",
+      "Dimensionless quantity"
+    ],
+    "correctIndex": 1,
+    "hint": "Depends only on initial and final states.",
+    "solutionSteps": [
+      "Total $\\Delta H$ is identical regardless of intermediate steps."
+    ]
+  },
+  {
+    "id": "chem-ct-014",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Entropy",
+    "status": "verified",
+    "stem": "When ice melts into liquid water at $0^\\circ\\text{C}$, the entropy change $\\Delta S$ is:",
+    "options": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Infinite"
+    ],
+    "correctIndex": 0,
+    "hint": "Disorder increases.",
+    "solutionSteps": [
+      "Molecules gain translational freedom, so $\\Delta S > 0$."
+    ]
+  },
+  {
+    "id": "chem-ct-015",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Second Law",
+    "status": "verified",
+    "stem": "For any irreversible spontaneous process in an isolated system:",
+    "options": [
+      "$\\Delta S_{\\text{total}} < 0$",
+      "$\\Delta S_{\\text{total}} = 0$",
+      "$\\Delta S_{\\text{total}} > 0$",
+      "$\\Delta U > 0$"
+    ],
+    "correctIndex": 2,
+    "hint": "Total entropy increases.",
+    "solutionSteps": [
+      "Second Law: $\\Delta S_{\\text{sys}} + \\Delta S_{\\text{surr}} > 0$."
+    ]
+  },
+  {
+    "id": "chem-ct-016",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Spontaneity",
+    "status": "verified",
+    "stem": "A reaction with $\\Delta H > 0$ and $\\Delta S < 0$ is:",
+    "options": [
+      "Spontaneous at all $T$",
+      "Non-spontaneous at all $T$",
+      "Spontaneous at low $T$",
+      "Spontaneous at high $T$"
+    ],
+    "correctIndex": 1,
+    "hint": "Both terms make $\\Delta G > 0$.",
+    "solutionSteps": [
+      "$\\Delta H > 0$ and $-T\\Delta S > 0 \\implies \\Delta G > 0$ at every temperature."
+    ]
+  },
+  {
+    "id": "chem-ct-017",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Spontaneity",
+    "status": "verified",
+    "stem": "A reaction with $\\Delta H < 0$ and $\\Delta S < 0$ is spontaneous at:",
+    "options": [
+      "High temperature",
+      "Low temperature",
+      "All temperatures",
+      "No temperature"
+    ],
+    "correctIndex": 1,
+    "hint": "Needs $|\\Delta H| > |T\\Delta S|$.",
+    "solutionSteps": [
+      "Small $T$ keeps $\\Delta G = \\Delta H - T\\Delta S < 0$."
+    ]
+  },
+  {
+    "id": "chem-ct-018",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "System Types",
+    "status": "verified",
+    "stem": "A thermos flask approximates which type of thermodynamic system?",
+    "options": [
+      "Open",
+      "Closed",
+      "Isolated",
+      "Isothermal"
+    ],
+    "correctIndex": 2,
+    "hint": "Neither heat nor matter crosses.",
+    "solutionSteps": [
+      "An ideal isolated system exchanges neither mass nor energy."
+    ]
+  },
+  {
+    "id": "chem-ct-019",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Adiabatic",
+    "status": "verified",
+    "stem": "In an adiabatic process:",
+    "options": [
+      "$\\Delta T = 0$",
+      "$\\Delta P = 0$",
+      "$q = 0$",
+      "$w = 0$"
+    ],
+    "correctIndex": 2,
+    "hint": "No heat exchange with surroundings.",
+    "solutionSteps": [
+      "By definition, $q = 0$, so $\\Delta U = w$."
+    ]
+  },
+  {
+    "id": "chem-ct-020",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Isothermal Free",
+    "status": "verified",
+    "stem": "In an isothermal free expansion of an ideal gas into vacuum, the work done $w$ is:",
+    "options": [
+      "$-P\\Delta V$",
+      "$+P\\Delta V$",
+      "$0$",
+      "$-nRT\\ln(V_2/V_1)$"
+    ],
+    "correctIndex": 2,
+    "hint": "$P_{\\text{ext}} = 0$.",
+    "solutionSteps": [
+      "Since $P_{\\text{ext}} = 0$, $w = -P_{\\text{ext}}\\Delta V = 0$."
+    ]
+  },
+  {
+    "id": "chem-ct-021",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "ΔH vs ΔU",
+    "status": "verified",
+    "stem": "For which reaction does $\\Delta H = \\Delta U$?",
+    "options": [
+      "$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$",
+      "$\\text{H}_2(g) + \\text{I}_2(g) \\rightleftharpoons 2\\text{HI}(g)$",
+      "$\\text{PCl}_5(g) \\rightleftharpoons \\text{PCl}_3(g) + \\text{Cl}_2(g)$",
+      "$2\\text{SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{SO}_3(g)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Check where $\\Delta n_g = 0$.",
+    "solutionSteps": [
+      "For $\\text{H}_2 + \\text{I}_2 \\rightleftharpoons 2\\text{HI}$, $\\Delta n_g = 2 - 2 = 0$, so $\\Delta H = \\Delta U$."
+    ]
+  },
+  {
+    "id": "chem-ct-022",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Entropy",
+    "status": "verified",
+    "stem": "The SI unit of molar entropy is:",
+    "options": [
+      "$\\text{J/mol}$",
+      "$\\text{J/(K mol)}$",
+      "$\\text{kJ/mol}$",
+      "$\\text{K/J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "From $\\Delta S = q_{\\text{rev}}/T$.",
+    "solutionSteps": [
+      "Entropy has units of energy per temperature (per mole): $\\text{J K}^{-1}\\text{mol}^{-1}$."
+    ]
+  },
+  {
+    "id": "chem-ct-023",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Gibbs–K",
+    "status": "verified",
+    "stem": "If $\\Delta G^\\circ < 0$ for a reaction, then the equilibrium constant $K$ is:",
+    "options": [
+      "$K < 1$",
+      "$K = 1$",
+      "$K > 1$",
+      "$K = 0$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\Delta G^\\circ = -RT\\ln K$.",
+    "solutionSteps": [
+      "Negative $\\Delta G^\\circ$ gives $\\ln K > 0 \\implies K > 1$."
+    ]
+  },
+  {
+    "id": "chem-ct-024",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Extensive",
+    "status": "verified",
+    "stem": "Which of the following is an **extensive** property?",
+    "options": [
+      "Density",
+      "Temperature",
+      "Enthalpy",
+      "Refractive index"
+    ],
+    "correctIndex": 2,
+    "hint": "Depends on sample size.",
+    "solutionSteps": [
+      "Enthalpy scales directly with the amount of substance."
+    ]
+  },
+  {
+    "id": "chem-ct-025",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Combustion",
+    "status": "verified",
+    "stem": "The enthalpy of combustion $\\Delta_c H^\\circ$ is always:",
+    "options": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Depends on pressure"
+    ],
+    "correctIndex": 1,
+    "hint": "Combustion releases heat.",
+    "solutionSteps": [
+      "All combustion reactions are exothermic ($\\Delta_c H^\\circ < 0$)."
+    ]
+  },
+  {
+    "id": "chem-ct-026",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Neutralization",
+    "status": "verified",
+    "stem": "The enthalpy of neutralization of a strong acid with a strong base is close to:",
+    "options": [
+      "$+57.1\\text{ kJ/mol}$",
+      "$-57.1\\text{ kJ/mol}$",
+      "$0\\text{ kJ/mol}$",
+      "$-100\\text{ kJ/mol}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Heat released per mole of water formed.",
+    "solutionSteps": [
+      "$\\text{H}^+(aq) + \\text{OH}^-(aq) \\to \\text{H}_2\\text{O}(l)$, $\\Delta H \\approx -57.1\\text{ kJ/mol}$."
+    ]
+  },
+  {
+    "id": "chem-ct-027",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Third Law",
+    "status": "verified",
+    "stem": "According to the Third Law of Thermodynamics, the entropy of a perfectly crystalline solid at $0\\text{ K}$ is:",
+    "options": [
+      "Maximum",
+      "Infinite",
+      "Zero",
+      "Negative"
+    ],
+    "correctIndex": 2,
+    "hint": "Perfect order at absolute zero.",
+    "solutionSteps": [
+      "$S = 0$ at $T = 0\\text{ K}$ for a perfect crystal."
+    ]
+  },
+  {
+    "id": "chem-ct-028",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Medium",
+    "conceptTag": "Work",
+    "status": "verified",
+    "stem": "In irreversible expansion against constant external pressure $P_{\\text{ext}}$, work done on the gas is:",
+    "options": [
+      "$-P_{\\text{ext}}\\Delta V$",
+      "$+P_{\\text{ext}}\\Delta V$",
+      "$0$",
+      "$-nRT\\ln(V_2/V_1)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Chemistry sign convention.",
+    "solutionSteps": [
+      "Expansion ($\\Delta V > 0$) means gas does work on surroundings, so $w = -P_{\\text{ext}}\\Delta V < 0$."
+    ]
+  },
+  {
+    "id": "chem-ct-029",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Easy",
+    "conceptTag": "Spontaneity",
+    "status": "verified",
+    "stem": "A thermodynamically spontaneous reaction is always:",
+    "options": [
+      "Very fast",
+      "Exothermic",
+      "Proceeds with $\\Delta G < 0$",
+      "Reversible"
+    ],
+    "correctIndex": 2,
+    "hint": "Spontaneous does not imply fast.",
+    "solutionSteps": [
+      "Diamond→graphite is spontaneous ($\\Delta G < 0$) yet infinitely slow."
+    ]
+  },
+  {
+    "id": "chem-ct-030",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-thermodynamics",
+    "difficulty": "Hard",
+    "conceptTag": "ΔH vs ΔU",
+    "status": "verified",
+    "stem": "In $\\text{CaCO}_3(s) \\to \\text{CaO}(s) + \\text{CO}_2(g)$, $\\Delta n_g$ equals:",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "−1"
+    ],
+    "correctIndex": 1,
+    "hint": "Ignore solids!",
+    "solutionSteps": [
+      "Count only gas: $\\Delta n_g = 1 - 0 = 1$."
+    ]
+  }
+]

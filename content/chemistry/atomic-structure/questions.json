@@ -1,0 +1,602 @@
+[
+  {
+    "id": "chem-as-001",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Bohr Radius",
+    "status": "verified",
+    "stem": "The radius of the 2nd Bohr orbit of hydrogen ($Z=1$) is:",
+    "options": [
+      "$52.9\\text{ pm}$",
+      "$105.8\\text{ pm}$",
+      "$211.6\\text{ pm}$",
+      "$476.1\\text{ pm}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $r_n = 52.9 n^2/Z$.",
+    "solutionSteps": [
+      "$r_2 = 52.9 \\times 2^2 / 1 = 211.6\\text{ pm}$."
+    ]
+  },
+  {
+    "id": "chem-as-002",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Bohr Energy",
+    "status": "verified",
+    "stem": "The ground-state energy of $\\text{He}^+$ ($Z=2, n=1$) is:",
+    "options": [
+      "$-13.6\\text{ eV}$",
+      "$-27.2\\text{ eV}$",
+      "$-54.4\\text{ eV}$",
+      "$-3.4\\text{ eV}$"
+    ],
+    "correctIndex": 2,
+    "hint": "$E_n = -13.6 Z^2/n^2$.",
+    "solutionSteps": [
+      "$E_1 = -13.6 \\times 4 / 1 = -54.4\\text{ eV}$."
+    ]
+  },
+  {
+    "id": "chem-as-003",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Nodes",
+    "status": "verified",
+    "stem": "The number of radial nodes in a $3p$ orbital is:",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 1,
+    "hint": "Radial nodes $= n - l - 1$.",
+    "solutionSteps": [
+      "For $3p$: $n=3, l=1 \\implies 3 - 1 - 1 = 1$."
+    ]
+  },
+  {
+    "id": "chem-as-004",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Nodes",
+    "status": "verified",
+    "stem": "The number of angular nodes in a $3d$ orbital is:",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 2,
+    "hint": "Angular nodes $= l$.",
+    "solutionSteps": [
+      "For $d$-orbitals, $l=2$, so 2 angular nodes."
+    ]
+  },
+  {
+    "id": "chem-as-005",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Medium",
+    "conceptTag": "Quantum Numbers",
+    "status": "verified",
+    "stem": "Which set of quantum numbers $(n, l, m_l, m_s)$ is NOT possible?",
+    "options": [
+      "$(3, 2, -2, +1/2)$",
+      "$(2, 2, 0, -1/2)$",
+      "$(4, 0, 0, +1/2)$",
+      "$(3, 1, +1, -1/2)$"
+    ],
+    "correctIndex": 1,
+    "hint": "$l$ must be strictly less than $n$.",
+    "solutionSteps": [
+      "$n=2, l=2$ violates $0 \\le l \\le n-1$."
+    ]
+  },
+  {
+    "id": "chem-as-006",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Medium",
+    "conceptTag": "Magnetic Moment",
+    "status": "verified",
+    "stem": "The spin-only magnetic moment of $\\text{Fe}^{3+}$ (5 unpaired electrons) is:",
+    "options": [
+      "$\\sqrt{15}\\text{ BM}$",
+      "$\\sqrt{24}\\text{ BM}$",
+      "$\\sqrt{35}\\text{ BM}$",
+      "$\\sqrt{8}\\text{ BM}$"
+    ],
+    "correctIndex": 2,
+    "hint": "$\\mu = \\sqrt{n(n+2)}$.",
+    "solutionSteps": [
+      "For $n=5$: $\\sqrt{5 \\times 7} = \\sqrt{35}\\text{ BM} \\approx 5.92\\text{ BM}$."
+    ]
+  },
+  {
+    "id": "chem-as-007",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Aufbau",
+    "status": "verified",
+    "stem": "When forming a cation of a $3d$ transition metal, electrons are removed first from:",
+    "options": [
+      "$3d$",
+      "$4s$",
+      "$3p$",
+      "$4p$"
+    ],
+    "correctIndex": 1,
+    "hint": "Outermost shell loses electrons first.",
+    "solutionSteps": [
+      "$4s$ fills before $3d$ but lies farther out, so $4s$ electrons are removed first."
+    ]
+  },
+  {
+    "id": "chem-as-008",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Capacity",
+    "status": "verified",
+    "stem": "Maximum number of electrons that can occupy a subshell with $l = 3$ is:",
+    "options": [
+      "6",
+      "10",
+      "14",
+      "18"
+    ],
+    "correctIndex": 2,
+    "hint": "Capacity $= 4l + 2$.",
+    "solutionSteps": [
+      "$4(3) + 2 = 14$ electrons ($f$-subshell)."
+    ]
+  },
+  {
+    "id": "chem-as-009",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Medium",
+    "conceptTag": "Aufbau",
+    "status": "verified",
+    "stem": "The ground-state configuration of Chromium ($Z=24$) is:",
+    "options": [
+      "$[Ar]\\,3d^4 4s^2$",
+      "$[Ar]\\,3d^5 4s^1$",
+      "$[Ar]\\,3d^6 4s^0$",
+      "$[Ar]\\,3d^3 4s^2 4p^1$"
+    ],
+    "correctIndex": 1,
+    "hint": "Half-filled $3d^5$ gains extra stability.",
+    "solutionSteps": [
+      "Cr adopts $[Ar]\\,3d^5 4s^1$ due to exchange energy and symmetry."
+    ]
+  },
+  {
+    "id": "chem-as-010",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Uncertainty",
+    "status": "verified",
+    "stem": "According to Heisenberg's uncertainty principle, $\\Delta x \\cdot \\Delta p \\ge$:",
+    "options": [
+      "$h/2\\pi$",
+      "$h/4\\pi$",
+      "$h$",
+      "$2\\pi h$"
+    ],
+    "correctIndex": 1,
+    "hint": "Standard Heisenberg bound.",
+    "solutionSteps": [
+      "$\\Delta x \\cdot \\Delta p \\ge h/(4\\pi)$."
+    ]
+  },
+  {
+    "id": "chem-as-011",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Total Nodes",
+    "status": "verified",
+    "stem": "Total number of nodes in a $4s$ orbital is:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 2,
+    "hint": "Total nodes $= n - 1$.",
+    "solutionSteps": [
+      "For $n=4$, total nodes $= 4 - 1 = 3$ (all radial)."
+    ]
+  },
+  {
+    "id": "chem-as-012",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Medium",
+    "conceptTag": "Hydrogen Energy",
+    "status": "verified",
+    "stem": "In a hydrogen atom, which two orbitals are degenerate (equal energy)?",
+    "options": [
+      "$1s$ and $2s$",
+      "$2s$ and $2p$",
+      "$2p$ and $3s$",
+      "$3s$ and $4s$"
+    ],
+    "correctIndex": 1,
+    "hint": "For single-electron atoms, energy depends only on $n$.",
+    "solutionSteps": [
+      "$2s$ and $2p$ share $n=2$, so they have identical energy in H."
+    ]
+  },
+  {
+    "id": "chem-as-013",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "de Broglie",
+    "status": "verified",
+    "stem": "The de Broglie wavelength of a particle of mass $m$ and velocity $v$ is:",
+    "options": [
+      "$mv/h$",
+      "$h/(mv)$",
+      "$h mv$",
+      "$h/(mv^2)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Inversely proportional to momentum.",
+    "solutionSteps": [
+      "$\\lambda = h/p = h/(mv)$."
+    ]
+  },
+  {
+    "id": "chem-as-014",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Medium",
+    "conceptTag": "(n+l) Rule",
+    "status": "verified",
+    "stem": "Which subshell fills immediately after $4s$?",
+    "options": [
+      "$4p$",
+      "$3d$",
+      "$4d$",
+      "$5s$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare $(n+l)$ values.",
+    "solutionSteps": [
+      "$4s$ has $n+l=4$; $3d$ has $n+l=5$ (lower $n$ than $4p$)."
+    ]
+  },
+  {
+    "id": "chem-as-015",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Orbital Shapes",
+    "status": "verified",
+    "stem": "Which orbital has a dumbbell shape?",
+    "options": [
+      "$s$",
+      "$p$",
+      "$d$",
+      "$f$"
+    ],
+    "correctIndex": 1,
+    "hint": "$l = 1$ orbital.",
+    "solutionSteps": [
+      "$p$-orbitals are dumbbell-shaped with 1 nodal plane."
+    ]
+  },
+  {
+    "id": "chem-as-016",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Medium",
+    "conceptTag": "Hydrogen Spectrum",
+    "status": "verified",
+    "stem": "Which spectral series of hydrogen lies in the visible region?",
+    "options": [
+      "Lyman",
+      "Balmer",
+      "Paschen",
+      "Brackett"
+    ],
+    "correctIndex": 1,
+    "hint": "Transitions ending at $n_1 = 2$.",
+    "solutionSteps": [
+      "The Balmer series ($n_2 \\ge 3 \\to n_1 = 2$) falls in the visible region."
+    ]
+  },
+  {
+    "id": "chem-as-017",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Bohr Energy",
+    "status": "verified",
+    "stem": "The energy required to excite a hydrogen atom from $n=1$ to $n=2$ is:",
+    "options": [
+      "$1.89\\text{ eV}$",
+      "$10.2\\text{ eV}$",
+      "$12.09\\text{ eV}$",
+      "$13.6\\text{ eV}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\Delta E = -3.4 - (-13.6)$.",
+    "solutionSteps": [
+      "$E_2 - E_1 = -3.4 - (-13.6) = 10.2\\text{ eV}$."
+    ]
+  },
+  {
+    "id": "chem-as-018",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Isotopes",
+    "status": "verified",
+    "stem": "Two atoms with the same atomic number but different mass numbers are called:",
+    "options": [
+      "Isobars",
+      "Isotones",
+      "Isotopes",
+      "Isoelectronic"
+    ],
+    "correctIndex": 2,
+    "hint": "Same $Z$, different $A$.",
+    "solutionSteps": [
+      "Isotopes share the same number of protons ($Z$) but differ in neutrons."
+    ]
+  },
+  {
+    "id": "chem-as-019",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Isoelectronic",
+    "status": "verified",
+    "stem": "Which pair of species is isoelectronic?",
+    "options": [
+      "$\\text{Na}^+$ and $\\text{Cl}^-$",
+      "$\\text{Na}^+$ and $\\text{Mg}^{2+}$",
+      "$\\text{O}^{2-}$ and $\\text{S}^{2-}$",
+      "$\\text{Li}^+$ and $\\text{F}^-$"
+    ],
+    "correctIndex": 1,
+    "hint": "Count total electrons.",
+    "solutionSteps": [
+      "Both $\\text{Na}^+$ ($11-1$) and $\\text{Mg}^{2+}$ ($12-2$) have 10 electrons."
+    ]
+  },
+  {
+    "id": "chem-as-020",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Medium",
+    "conceptTag": "Quantum Numbers",
+    "status": "verified",
+    "stem": "The orbital angular momentum of an electron in a $p$-orbital ($l=1$) is:",
+    "options": [
+      "$0$",
+      "$\\sqrt{2}\\,\\frac{h}{2\\pi}$",
+      "$\\sqrt{6}\\,\\frac{h}{2\\pi}$",
+      "$\\frac{h}{2\\pi}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\sqrt{l(l+1)}\\,\\hbar$.",
+    "solutionSteps": [
+      "For $l=1$: $\\sqrt{1(2)}\\,\\frac{h}{2\\pi} = \\sqrt{2}\\,\\frac{h}{2\\pi}$."
+    ]
+  },
+  {
+    "id": "chem-as-021",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Pauli Principle",
+    "status": "verified",
+    "stem": "The maximum number of electrons in any single orbital is:",
+    "options": [
+      "1",
+      "2",
+      "6",
+      "8"
+    ],
+    "correctIndex": 1,
+    "hint": "Opposite spins only.",
+    "solutionSteps": [
+      "Pauli's exclusion principle allows at most 2 electrons with opposite spins per orbital."
+    ]
+  },
+  {
+    "id": "chem-as-022",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Medium",
+    "conceptTag": "Hund's Rule",
+    "status": "verified",
+    "stem": "How many unpaired electrons are present in a ground-state nitrogen atom ($Z=7$)?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correctIndex": 2,
+    "hint": "Fill $2p^3$ singly first.",
+    "solutionSteps": [
+      "Configuration is $1s^2 2s^2 2p_x^1 2p_y^1 2p_z^1 \\implies 3$ unpaired electrons."
+    ]
+  },
+  {
+    "id": "chem-as-023",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Nodes",
+    "status": "verified",
+    "stem": "How many angular nodes does a $3s$ orbital have?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 0,
+    "hint": "Angular nodes $= l$.",
+    "solutionSteps": [
+      "For any $s$-orbital, $l = 0$, so zero angular nodes."
+    ]
+  },
+  {
+    "id": "chem-as-024",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Photon Energy",
+    "status": "verified",
+    "stem": "According to Planck's quantum theory, photon energy is given by:",
+    "options": [
+      "$E = h/\\nu$",
+      "$E = h\\nu$",
+      "$E = h\\lambda/c$",
+      "$E = \\nu/h$"
+    ],
+    "correctIndex": 1,
+    "hint": "Direct proportion to frequency.",
+    "solutionSteps": [
+      "$E = h\\nu = hc/\\lambda$."
+    ]
+  },
+  {
+    "id": "chem-as-025",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Medium",
+    "conceptTag": "Bohr Radius",
+    "status": "verified",
+    "stem": "The ratio of radii of the 1st and 3rd Bohr orbits of hydrogen is:",
+    "options": [
+      "$1:3$",
+      "$1:9$",
+      "$3:1$",
+      "$9:1$"
+    ],
+    "correctIndex": 1,
+    "hint": "$r_n \\propto n^2$.",
+    "solutionSteps": [
+      "$r_1 : r_3 = 1^2 : 3^2 = 1 : 9$."
+    ]
+  },
+  {
+    "id": "chem-as-026",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Shell Capacity",
+    "status": "verified",
+    "stem": "Maximum number of electrons in the $M$-shell ($n=3$) is:",
+    "options": [
+      "8",
+      "18",
+      "32",
+      "2"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $2n^2$.",
+    "solutionSteps": [
+      "$2(3)^2 = 18$ electrons."
+    ]
+  },
+  {
+    "id": "chem-as-027",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Hard",
+    "conceptTag": "de Broglie",
+    "status": "verified",
+    "stem": "If the kinetic energy of a particle is quadrupled, its de Broglie wavelength becomes:",
+    "options": [
+      "Double",
+      "Half",
+      "One-fourth",
+      "Four times"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\lambda = h/\\sqrt{2mK}$.",
+    "solutionSteps": [
+      "$\\lambda \\propto 1/\\sqrt{K}$; $\\sqrt{4} = 2$, so $\\lambda$ becomes half."
+    ]
+  },
+  {
+    "id": "chem-as-028",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Medium",
+    "conceptTag": "Spectral Series",
+    "status": "verified",
+    "stem": "The Lyman series of hydrogen lies in which region of the electromagnetic spectrum?",
+    "options": [
+      "Infrared",
+      "Visible",
+      "Ultraviolet",
+      "Microwave"
+    ],
+    "correctIndex": 2,
+    "hint": "Highest energy transitions ($n_1 = 1$).",
+    "solutionSteps": [
+      "Transitions ending at $n=1$ emit high-energy UV radiation."
+    ]
+  },
+  {
+    "id": "chem-as-029",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Subshells",
+    "status": "verified",
+    "stem": "Which orbital has the lowest energy among $4s, 3d, 4p, 5s$?",
+    "options": [
+      "$3d$",
+      "$4s$",
+      "$4p$",
+      "$5s$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the $(n+l)$ rule.",
+    "solutionSteps": [
+      "$4s$ has $n+l = 4$, smaller than $3d (5), 4p (5), 5s (5)$."
+    ]
+  },
+  {
+    "id": "chem-as-030",
+    "subject": "chemistry",
+    "chapterSlug": "atomic-structure",
+    "difficulty": "Easy",
+    "conceptTag": "Bohr Model",
+    "status": "verified",
+    "stem": "In the Bohr model, angular momentum of an electron is quantized as:",
+    "options": [
+      "$nh/\\pi$",
+      "$nh/(2\\pi)$",
+      "$nh/(4\\pi)$",
+      "$2\\pi nh$"
+    ],
+    "correctIndex": 1,
+    "hint": "Integral multiple of $\\hbar$.",
+    "solutionSteps": [
+      "$mvr = nh/(2\\pi)$ for $n = 1, 2, 3, \\dots$"
+    ]
+  }
+]

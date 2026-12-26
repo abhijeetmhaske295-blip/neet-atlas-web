@@ -1,0 +1,121 @@
+{
+  "subject": "chemistry",
+  "slug": "atomic-structure",
+  "title": "Structure of Atom",
+  "classLevel": 11,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Particles and early models",
+      "body": "- Electron (Thomson), proton, neutron (Chadwick). Atomic number Z = protons; mass number A = protons + neutrons.\n- Isotopes: same Z. Isobars: same A. Isoelectronic: same number of electrons.\n- Thomson: plum pudding. Rutherford: tiny nucleus, but could not explain stability or spectra.",
+      "diagram": {
+        "src": "/diagrams/chemistry/atomic-structure/as-shapes.webp",
+        "alt": "Shapes of s, p, and d atomic orbitals",
+        "caption": "Atomic orbital shapes and nodal planes."
+      }
+    },
+    {
+      "heading": "Radiation and quantum theory",
+      "body": "- c = νλ, wavenumber = 1/λ, E = hν.\n- Photoelectric effect: hν = hν₀ + ½mv².",
+      "diagram": {
+        "src": "/diagrams/chemistry/atomic-structure/as-radial.webp",
+        "alt": "Radial probability distribution curves for 1s, 2s, and 2p orbitals",
+        "caption": "Radial distribution curves showing radial nodes."
+      }
+    },
+    {
+      "heading": "Bohr model (one-electron species)",
+      "body": "- rₙ = 52.9 n²/Z pm, Eₙ = −2.18 × 10⁻¹⁸ Z²/n² J = −13.6 Z²/n² eV\n- Spectrum: wavenumber = 109677 Z²(1/n₁² − 1/n₂²) cm⁻¹\n- Lyman (UV), Balmer (visible), Paschen, Brackett, Pfund (IR)."
+    },
+    {
+      "heading": "Dual nature and uncertainty",
+      "body": "- de Broglie: λ = h/mv.\n- Heisenberg: Δx·Δp ≥ h/4π."
+    },
+    {
+      "heading": "Quantum numbers",
+      "body": "| Number | Values | Tells |\n|---|---|---|\n| n | 1, 2, 3... | size and energy of shell |\n| l | 0 to n − 1 | shape (s, p, d, f) |\n| mₗ | −l to +l | orientation |\n| mₛ | +½, −½ | spin |\n\n- Orbitals in a shell n², electrons 2n². In a subshell 2l + 1 orbitals.\n- Orbital angular momentum = √[l(l + 1)] h/2π.\n- Radial nodes n − l − 1, angular nodes l, total n − 1."
+    },
+    {
+      "heading": "Filling electrons",
+      "body": "- **Aufbau:** lower (n + l) first; if equal, lower n first.\n- **Pauli:** no two electrons have all four quantum numbers the same.\n- **Hund:** fill degenerate orbitals singly, with parallel spins, before pairing.\n- Cr = [Ar] 3d⁵ 4s¹, Cu = [Ar] 3d¹⁰ 4s¹ (extra stability of half and fully filled subshells).\n- When forming cations, remove ns electrons before (n − 1)d.",
+      "diagram": {
+        "src": "/diagrams/chemistry/atomic-structure/as-order.webp",
+        "alt": "Aufbau filling order diagram of atomic subshells",
+        "caption": "Aufbau (n + l) diagonal filling order."
+      }
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Bohr Radius",
+        "tex": "r_n = 52.9\\,\\frac{n^2}{Z}\\text{ pm}",
+        "note": "One-electron species"
+      },
+      {
+        "label": "Bohr Energy",
+        "tex": "E_n = -13.6\\,\\frac{Z^2}{n^2}\\text{ eV}",
+        "note": "Ground state H = −13.6 eV"
+      },
+      {
+        "label": "de Broglie Wavelength",
+        "tex": "\\lambda = \\frac{h}{mv}",
+        "note": "Matter wave relation"
+      },
+      {
+        "label": "Uncertainty Principle",
+        "tex": "\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}",
+        "note": "Heisenberg bound"
+      },
+      {
+        "label": "Radial & Angular Nodes",
+        "tex": "\\text{Radial} = n - l - 1,\\quad \\text{Angular} = l",
+        "note": "Total nodes = n − 1"
+      },
+      {
+        "label": "Magnetic Moment",
+        "tex": "\\mu = \\sqrt{n(n+2)}\\text{ BM}",
+        "note": "n = unpaired electrons"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Property",
+        "Formula",
+        "NEET Trap"
+      ],
+      "rows": [
+        [
+          "Shell capacity",
+          "$2n^2$",
+          "n = 1→2, 2→8, 3→18"
+        ],
+        [
+          "Subshell capacity",
+          "$4l + 2$",
+          "s→2, p→6, d→10, f→14"
+        ],
+        [
+          "4s vs 3d",
+          "Aufbau order",
+          "4s fills first, removed first"
+        ],
+        [
+          "s-orbital nodes",
+          "$l = 0$",
+          "Zero angular nodes"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Chemistry Part I — Class 11",
+    "chapterLabel": "Unit 2: Structure of Atom",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Bohr radius, energy, and hydrogen spectral lines",
+      "Quantum numbers, radial/angular nodes, and orbital shapes",
+      "Aufbau rule and Cr/Cu electronic configuration exceptions"
+    ]
+  }
+}

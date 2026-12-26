@@ -1,0 +1,116 @@
+{
+  "subject": "chemistry",
+  "slug": "periodicity",
+  "title": "Classification of Elements and Periodicity",
+  "classLevel": 11,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Development",
+      "body": "Döbereiner's triads, Newlands' octaves, Mendeleev (by atomic mass), then Moseley: the **modern periodic law** says properties are periodic functions of **atomic number**."
+    },
+    {
+      "heading": "The long form table",
+      "body": "- 7 periods, 18 groups. Period number = highest n.\n- s-block: ns¹⁻² · p-block: ns² np¹⁻⁶ · d-block: (n−1)d¹⁻¹⁰ ns⁰⁻² · f-block: (n−2)f¹⁻¹⁴ (n−1)d⁰⁻¹ ns²\n- Group: s-block = ns electrons; p-block = 10 + valence electrons.\n- Names for Z > 100 use digit roots: 0 nil, 1 un, 2 bi, 3 tri, 4 quad, 5 pent, 6 hex, 7 sept, 8 oct, 9 enn. Z = 120 is unbinilium (Ubn).",
+      "diagram": {
+        "src": "/diagrams/chemistry/periodicity/pt-table.webp",
+        "alt": "Long form periodic table blocks s, p, d, and f",
+        "caption": "s-, p-, d-, and f-block layout."
+      }
+    },
+    {
+      "heading": "Trends",
+      "body": "| Property | Across a period | Down a group |\n|---|---|---|\n| Atomic radius | decreases | increases |\n| Ionisation enthalpy | generally increases | decreases |\n| Electron gain enthalpy | generally more negative | generally less negative |\n| Electronegativity | increases | decreases |\n| Metallic character | decreases | increases |\n\n- Cation < parent atom < anion.\n- **Isoelectronic:** N³⁻ > O²⁻ > F⁻ > Na⁺ > Mg²⁺ > Al³⁺.",
+      "diagram": {
+        "src": "/diagrams/chemistry/periodicity/pt-radius.webp",
+        "alt": "Atomic and ionic radius trends across periods and down groups",
+        "caption": "Atomic radius decreases across a period, increases down a group."
+      }
+    },
+    {
+      "heading": "Ionisation enthalpy",
+      "body": "- Exceptions: B < Be and Al < Mg (p electron is easier to remove); O < N and S < P (half-filled stability).\n- A very large jump in successive values shows that a noble gas core has been reached.",
+      "diagram": {
+        "src": "/diagrams/chemistry/periodicity/pt-ie.webp",
+        "alt": "First ionisation enthalpy anomalies in Periods 2 and 3",
+        "caption": "Be > B and N > O peaks due to stable subshells."
+      }
+    },
+    {
+      "heading": "Electron gain enthalpy and electronegativity",
+      "body": "- Cl is more negative than F, and S than O, because the small 2p atoms have more repulsion.\n- Noble gases have positive values.\n- Pauling scale: F = 4.0 is the highest."
+    },
+    {
+      "heading": "Valence, oxidation state and reactivity",
+      "body": "- Oxides go from basic to amphoteric to acidic across a period: Na₂O, Al₂O₃, Cl₂O₇. CO, NO and N₂O are neutral.\n- **Diagonal relationship:** Li with Mg, Be with Al.\n- Second period elements differ from their groups: small size, high electronegativity, no d orbitals."
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Period 2 IE₁ Order",
+        "tex": "\\text{Li}<\\text{B}<\\text{Be}<\\text{C}<\\text{O}<\\text{N}<\\text{F}<\\text{Ne}",
+        "note": "Half-filled & full subshell peaks"
+      },
+      {
+        "label": "Period 3 IE₁ Order",
+        "tex": "\\text{Na}<\\text{Al}<\\text{Mg}<\\text{Si}<\\text{S}<\\text{P}<\\text{Cl}<\\text{Ar}",
+        "note": "Mg > Al and P > S"
+      },
+      {
+        "label": "Electron Gain (Halogens)",
+        "tex": "\\text{Cl} > \\text{F} > \\text{Br} > \\text{I}",
+        "note": "Most negative first"
+      },
+      {
+        "label": "Electronegativity",
+        "tex": "\\text{F} > \\text{O} > \\text{N} \\approx \\text{Cl}",
+        "note": "Pauling scale"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Trend",
+        "Across a Period (L → R)",
+        "Down a Group (T → B)"
+      ],
+      "rows": [
+        [
+          "Atomic radius",
+          "Decreases",
+          "Increases"
+        ],
+        [
+          "Ionisation enthalpy",
+          "Increases (Be>B, N>O)",
+          "Decreases"
+        ],
+        [
+          "Electronegativity",
+          "Increases",
+          "Decreases"
+        ],
+        [
+          "Metallic character",
+          "Decreases",
+          "Increases"
+        ],
+        [
+          "Acidic nature of oxides",
+          "Increases",
+          "Decreases"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Chemistry Part I — Class 11",
+    "chapterLabel": "Unit 3: Classification of Elements and Periodicity in Properties",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Periodic trends and IE₁ anomalies (Be/B, N/O, Mg/Al, P/S)",
+      "Electron gain enthalpy exception (Cl > F)",
+      "Isoelectronic ionic size order and diagonal relationships"
+    ]
+  }
+}

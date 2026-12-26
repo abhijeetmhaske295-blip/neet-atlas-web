@@ -1,0 +1,602 @@
+[
+  {
+    "id": "chem-cb-001",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "VSEPR",
+    "status": "verified",
+    "stem": "What is the shape of $\\text{SF}_4$?",
+    "options": [
+      "Tetrahedral",
+      "Square planar",
+      "See-saw",
+      "T-shaped"
+    ],
+    "correctIndex": 2,
+    "hint": "4 bond pairs + 1 lone pair.",
+    "solutionSteps": [
+      "Steric number 5 (TBP) with 1 equatorial lone pair gives a see-saw shape."
+    ]
+  },
+  {
+    "id": "chem-cb-002",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "VSEPR",
+    "status": "verified",
+    "stem": "The shape of $\\text{XeF}_2$ (2 bond pairs, 3 lone pairs) is:",
+    "options": [
+      "Bent",
+      "Trigonal planar",
+      "Linear",
+      "T-shaped"
+    ],
+    "correctIndex": 2,
+    "hint": "All 3 lone pairs occupy equatorial positions.",
+    "solutionSteps": [
+      "The two F atoms sit axially opposite each other → linear."
+    ]
+  },
+  {
+    "id": "chem-cb-003",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "VSEPR",
+    "status": "verified",
+    "stem": "The bond angle order among $\\text{CH}_4, \\text{NH}_3, \\text{H}_2\\text{O}$ is:",
+    "options": [
+      "$\\text{H}_2\\text{O} > \\text{NH}_3 > \\text{CH}_4$",
+      "$\\text{CH}_4 > \\text{NH}_3 > \\text{H}_2\\text{O}$",
+      "$\\text{NH}_3 > \\text{CH}_4 > \\text{H}_2\\text{O}$",
+      "All equal"
+    ],
+    "correctIndex": 1,
+    "hint": "More lone pairs cause stronger repulsion.",
+    "solutionSteps": [
+      "$109.5^\\circ > 107^\\circ > 104.5^\\circ$ due to LP–LP > LP–BP > BP–BP repulsion."
+    ]
+  },
+  {
+    "id": "chem-cb-004",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Medium",
+    "conceptTag": "MO Theory",
+    "status": "verified",
+    "stem": "Which molecule is paramagnetic according to Molecular Orbital Theory?",
+    "options": [
+      "$\\text{N}_2$",
+      "$\\text{O}_2$",
+      "$\\text{F}_2$",
+      "$\\text{C}_2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Check unpaired electrons in $\\pi^*$ orbitals.",
+    "solutionSteps": [
+      "$\\text{O}_2$ has 2 unpaired electrons in $\\pi^*2p_x$ and $\\pi^*2p_y$, making it paramagnetic."
+    ]
+  },
+  {
+    "id": "chem-cb-005",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "MO Theory",
+    "status": "verified",
+    "stem": "The bond order of $\\text{N}_2$ is:",
+    "options": [
+      "1",
+      "2",
+      "2.5",
+      "3"
+    ],
+    "correctIndex": 3,
+    "hint": "$\\text{BO} = (N_b - N_a)/2$.",
+    "solutionSteps": [
+      "$N_b = 10, N_a = 4 \\implies (10 - 4)/2 = 3$."
+    ]
+  },
+  {
+    "id": "chem-cb-006",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Medium",
+    "conceptTag": "MO Theory",
+    "status": "verified",
+    "stem": "The bond order of $\\text{O}_2^+$ is:",
+    "options": [
+      "2",
+      "2.5",
+      "3",
+      "1.5"
+    ],
+    "correctIndex": 1,
+    "hint": "Removing one electron from $\\pi^*$ raises BO by 0.5.",
+    "solutionSteps": [
+      "$\\text{BO}(\\text{O}_2) = 2$; removing an antibonding electron gives $2.5$."
+    ]
+  },
+  {
+    "id": "chem-cb-007",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "Dipole Moment",
+    "status": "verified",
+    "stem": "Which molecule has zero net dipole moment despite polar bonds?",
+    "options": [
+      "$\\text{NH}_3$",
+      "$\\text{H}_2\\text{O}$",
+      "$\\text{CO}_2$",
+      "$\\text{SO}_2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Check symmetry.",
+    "solutionSteps": [
+      "Linear $\\text{CO}_2$ cancels both equal and opposite C=O bond dipoles."
+    ]
+  },
+  {
+    "id": "chem-cb-008",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "VSEPR",
+    "status": "verified",
+    "stem": "The geometry of $\\text{XeF}_4$ is:",
+    "options": [
+      "Tetrahedral",
+      "See-saw",
+      "Square planar",
+      "Octahedral"
+    ],
+    "correctIndex": 2,
+    "hint": "4 BP + 2 LP around Xe.",
+    "solutionSteps": [
+      "The 2 lone pairs occupy opposite axial positions → square planar."
+    ]
+  },
+  {
+    "id": "chem-cb-009",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "VSEPR",
+    "status": "verified",
+    "stem": "Which molecule is T-shaped?",
+    "options": [
+      "$\\text{BF}_3$",
+      "$\\text{ClF}_3$",
+      "$\\text{NH}_3$",
+      "$\\text{PCl}_3$"
+    ],
+    "correctIndex": 1,
+    "hint": "3 bond pairs + 2 lone pairs.",
+    "solutionSteps": [
+      "Both lone pairs sit equatorially in TBP geometry → T-shaped."
+    ]
+  },
+  {
+    "id": "chem-cb-010",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Medium",
+    "conceptTag": "Hybridization",
+    "status": "verified",
+    "stem": "The hybridization of the central atom in $\\text{SF}_6$ is:",
+    "options": [
+      "$sp^3$",
+      "$sp^3d$",
+      "$sp^3d^2$",
+      "$sp^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "6 bond pairs, 0 lone pairs.",
+    "solutionSteps": [
+      "Steric number 6 corresponds to $sp^3d^2$ (octahedral)."
+    ]
+  },
+  {
+    "id": "chem-cb-011",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "Bond Types",
+    "status": "verified",
+    "stem": "A double bond consists of:",
+    "options": [
+      "Two $\\sigma$ bonds",
+      "One $\\sigma$ and one $\\pi$ bond",
+      "Two $\\pi$ bonds",
+      "Three $\\sigma$ bonds"
+    ],
+    "correctIndex": 1,
+    "hint": "First bond is always head-on.",
+    "solutionSteps": [
+      "A double bond always has $1\\sigma + 1\\pi$ bond."
+    ]
+  },
+  {
+    "id": "chem-cb-012",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "H-Bonding",
+    "status": "verified",
+    "stem": "Why is the boiling point of $\\text{H}_2\\text{O}$ much higher than $\\text{H}_2\\text{S}$?",
+    "options": [
+      "Higher molar mass",
+      "Intermolecular hydrogen bonding",
+      "Ionic bonding",
+      "Linear shape"
+    ],
+    "correctIndex": 1,
+    "hint": "Oxygen is strongly electronegative and small.",
+    "solutionSteps": [
+      "Strong intermolecular H-bonds in $\\text{H}_2\\text{O}$ raise its boiling point sharply."
+    ]
+  },
+  {
+    "id": "chem-cb-013",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Medium",
+    "conceptTag": "MO Theory",
+    "status": "verified",
+    "stem": "In which species does the MO energy ordering place $\\sigma 2p_z$ BELOW $\\pi 2p_x, \\pi 2p_y$?",
+    "options": [
+      "$\\text{B}_2$",
+      "$\\text{C}_2$",
+      "$\\text{N}_2$",
+      "$\\text{O}_2$"
+    ],
+    "correctIndex": 3,
+    "hint": "Ordering switches after $\\text{N}_2$.",
+    "solutionSteps": [
+      "For $\\text{O}_2, \\text{F}_2, \\text{Ne}_2$, $\\sigma 2p_z$ lies lower than $\\pi 2p$."
+    ]
+  },
+  {
+    "id": "chem-cb-014",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "VSEPR",
+    "status": "verified",
+    "stem": "The shape of $\\text{BF}_3$ is:",
+    "options": [
+      "Linear",
+      "Trigonal planar",
+      "Tetrahedral",
+      "Pyramidal"
+    ],
+    "correctIndex": 1,
+    "hint": "3 BP, 0 LP.",
+    "solutionSteps": [
+      "$sp^2$ hybridized boron gives trigonal planar geometry ($120^\\circ$)."
+    ]
+  },
+  {
+    "id": "chem-cb-015",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Medium",
+    "conceptTag": "Fajans' Rule",
+    "status": "verified",
+    "stem": "Among the following, which halide has maximum covalent character?",
+    "options": [
+      "$\\text{LiF}$",
+      "$\\text{LiCl}$",
+      "$\\text{LiBr}$",
+      "$\\text{LiI}$"
+    ],
+    "correctIndex": 3,
+    "hint": "Larger, more polarizable anion increases covalency.",
+    "solutionSteps": [
+      "$\\text{I}^-$ is largest and most easily polarized by $\\text{Li}^+$."
+    ]
+  },
+  {
+    "id": "chem-cb-016",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "VSEPR",
+    "status": "verified",
+    "stem": "The shape of $\\text{PCl}_5$ in the gas phase is:",
+    "options": [
+      "Square pyramidal",
+      "Trigonal bipyramidal",
+      "Octahedral",
+      "See-saw"
+    ],
+    "correctIndex": 1,
+    "hint": "5 bond pairs, 0 lone pairs.",
+    "solutionSteps": [
+      "$sp^3d$ hybridization gives trigonal bipyramidal geometry."
+    ]
+  },
+  {
+    "id": "chem-cb-017",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "VSEPR",
+    "status": "verified",
+    "stem": "The shape of $\\text{BrF}_5$ is:",
+    "options": [
+      "Trigonal bipyramidal",
+      "Square planar",
+      "Square pyramidal",
+      "Pentagonal planar"
+    ],
+    "correctIndex": 2,
+    "hint": "5 bond pairs + 1 lone pair.",
+    "solutionSteps": [
+      "Steric number 6 with 1 lone pair yields square pyramidal geometry."
+    ]
+  },
+  {
+    "id": "chem-cb-018",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "VSEPR",
+    "status": "verified",
+    "stem": "The geometry of $\\text{BeCl}_2$ in the vapour state is:",
+    "options": [
+      "Bent",
+      "Linear",
+      "Trigonal planar",
+      "Tetrahedral"
+    ],
+    "correctIndex": 1,
+    "hint": "2 bond pairs, 0 lone pairs.",
+    "solutionSteps": [
+      "$sp$ hybridization gives linear shape ($180^\\circ$)."
+    ]
+  },
+  {
+    "id": "chem-cb-019",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Medium",
+    "conceptTag": "MO Theory",
+    "status": "verified",
+    "stem": "The bond order of $\\text{O}_2^-$ (superoxide ion) is:",
+    "options": [
+      "1",
+      "1.5",
+      "2",
+      "2.5"
+    ],
+    "correctIndex": 1,
+    "hint": "Add 1 antibonding electron to $\\text{O}_2$.",
+    "solutionSteps": [
+      "$\\text{BO} = (10 - 7)/2 = 1.5$."
+    ]
+  },
+  {
+    "id": "chem-cb-020",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Medium",
+    "conceptTag": "MO Theory",
+    "status": "verified",
+    "stem": "Which diatomic species has the shortest bond length?",
+    "options": [
+      "$\\text{O}_2$",
+      "$\\text{O}_2^+$",
+      "$\\text{O}_2^-$",
+      "$\\text{O}_2^{2-}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Highest bond order = shortest bond.",
+    "solutionSteps": [
+      "$\\text{O}_2^+$ has $\\text{BO} = 2.5$, highest among the four."
+    ]
+  },
+  {
+    "id": "chem-cb-021",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "Hybridization",
+    "status": "verified",
+    "stem": "The hybridization of carbon in ethyne ($\\text{C}_2\\text{H}_2$) is:",
+    "options": [
+      "$sp$",
+      "$sp^2$",
+      "$sp^3$",
+      "$sp^3d$"
+    ],
+    "correctIndex": 0,
+    "hint": "Linear triple-bonded carbon.",
+    "solutionSteps": [
+      "Each C has 2 $\\sigma$ bonds and 2 $\\pi$ bonds → $sp$."
+    ]
+  },
+  {
+    "id": "chem-cb-022",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "Hybridization",
+    "status": "verified",
+    "stem": "The hybridization of carbon in ethene ($\\text{C}_2\\text{H}_4$) is:",
+    "options": [
+      "$sp$",
+      "$sp^2$",
+      "$sp^3$",
+      "$dsp^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Trigonal planar carbon.",
+    "solutionSteps": [
+      "Each C forms 3 $\\sigma$ bonds + 1 $\\pi$ bond → $sp^2$."
+    ]
+  },
+  {
+    "id": "chem-cb-023",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "Bond Types",
+    "status": "verified",
+    "stem": "A triple bond consists of:",
+    "options": [
+      "Three $\\sigma$ bonds",
+      "Two $\\sigma$ and one $\\pi$ bond",
+      "One $\\sigma$ and two $\\pi$ bonds",
+      "Three $\\pi$ bonds"
+    ],
+    "correctIndex": 2,
+    "hint": "Only one head-on overlap possible.",
+    "solutionSteps": [
+      "Triple bond $= 1\\sigma + 2\\pi$."
+    ]
+  },
+  {
+    "id": "chem-cb-024",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Medium",
+    "conceptTag": "Dipole Moment",
+    "status": "verified",
+    "stem": "Which molecule has a net non-zero dipole moment?",
+    "options": [
+      "$\\text{BF}_3$",
+      "$\\text{CCl}_4$",
+      "$\\text{CH}_4$",
+      "$\\text{NH}_3$"
+    ],
+    "correctIndex": 3,
+    "hint": "Lone pair breaks symmetry.",
+    "solutionSteps": [
+      "Pyramidal $\\text{NH}_3$ has a net dipole moment ($\\approx 1.47\\text{ D}$)."
+    ]
+  },
+  {
+    "id": "chem-cb-025",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Medium",
+    "conceptTag": "Formal Charge",
+    "status": "verified",
+    "stem": "In the ozone ($\text{O}_3$) Lewis structure, the central oxygen carries a formal charge of:",
+    "options": [
+      "$-1$",
+      "$0$",
+      "$+1$",
+      "$+2$"
+    ],
+    "correctIndex": 2,
+    "hint": "$\\text{FC} = 6 - 2 - 6/2$.",
+    "solutionSteps": [
+      "Central O has 1 lone pair and 3 shared pairs → $6 - 2 - 3 = +1$."
+    ]
+  },
+  {
+    "id": "chem-cb-026",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "H-Bonding",
+    "status": "verified",
+    "stem": "Which compound exhibits **intramolecular** hydrogen bonding?",
+    "options": [
+      "$p$-nitrophenol",
+      "$o$-nitrophenol",
+      "Water",
+      "Ethanol"
+    ],
+    "correctIndex": 1,
+    "hint": "Adjacent functional groups on the same ring.",
+    "solutionSteps": [
+      "In $o$-nitrophenol, $-OH$ and $-NO_2$ are ortho, enabling intramolecular H-bonding."
+    ]
+  },
+  {
+    "id": "chem-cb-027",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "MO Theory",
+    "status": "verified",
+    "stem": "A species with bond order $= 0$ (such as $\\text{He}_2$):",
+    "options": [
+      "Is very stable",
+      "Does not exist as a stable molecule",
+      "Is strongly paramagnetic",
+      "Has a triple bond"
+    ],
+    "correctIndex": 1,
+    "hint": "Bonding and antibonding electrons cancel.",
+    "solutionSteps": [
+      "Zero bond order indicates no net bonding stabilization."
+    ]
+  },
+  {
+    "id": "chem-cb-028",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Medium",
+    "conceptTag": "Lattice Energy",
+    "status": "verified",
+    "stem": "Which ionic compound has the highest lattice energy?",
+    "options": [
+      "$\\text{NaCl}$",
+      "$\\text{KCl}$",
+      "$\\text{LiF}$",
+      "$\\text{CsI}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Smallest ions with highest charge density.",
+    "solutionSteps": [
+      "Small $\\text{Li}^+$ and $\\text{F}^-$ minimize $r$, maximizing lattice enthalpy."
+    ]
+  },
+  {
+    "id": "chem-cb-029",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "Octet Rule",
+    "status": "verified",
+    "stem": "Which molecule is an example of an electron-deficient (incomplete octet) species?",
+    "options": [
+      "$\\text{CH}_4$",
+      "$\\text{BF}_3$",
+      "$\\text{NH}_3$",
+      "$\\text{PCl}_5$"
+    ],
+    "correctIndex": 1,
+    "hint": "Count valence electrons around B.",
+    "solutionSteps": [
+      "Boron in $\\text{BF}_3$ has only 6 valence electrons around it."
+    ]
+  },
+  {
+    "id": "chem-cb-030",
+    "subject": "chemistry",
+    "chapterSlug": "chemical-bonding",
+    "difficulty": "Easy",
+    "conceptTag": "Bond Order",
+    "status": "verified",
+    "stem": "The bond order of $\\text{NO}^+$ is:",
+    "options": [
+      "2",
+      "2.5",
+      "3",
+      "1.5"
+    ],
+    "correctIndex": 2,
+    "hint": "Isoelectronic with $\\text{N}_2$ (14 electrons).",
+    "solutionSteps": [
+      "14-electron species share $\\text{BO} = 3$."
+    ]
+  }
+]

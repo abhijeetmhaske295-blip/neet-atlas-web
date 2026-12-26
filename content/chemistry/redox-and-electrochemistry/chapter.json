@@ -1,0 +1,114 @@
+{
+  "subject": "chemistry",
+  "slug": "redox-and-electrochemistry",
+  "title": "Redox Reactions and Electrochemistry",
+  "classLevel": 12,
+  "isHighYield": true,
+  "shortNotes": [
+    {
+      "heading": "Redox basics",
+      "body": "- **Oxidation:** loss of electrons, oxidation number rises. **Reduction:** gain of electrons.\n- The oxidising agent is reduced; the reducing agent is oxidised.\n- Oxidation numbers: free element 0; O usually −2 (peroxide −1); H usually +1 (metal hydride −1); F always −1 in compounds.\n- **Disproportionation:** one element is both oxidised and reduced, as in 2H₂O₂ → 2H₂O + O₂.\n\n**Balancing (ion-electron method):** split into half reactions, balance atoms (O with H₂O, H with H⁺), balance charge with electrons, then add.\n- MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O\n- Cr₂O₇²⁻ + 6Fe²⁺ + 14H⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O"
+    },
+    {
+      "heading": "Galvanic cell",
+      "body": "- Anode: oxidation (negative). Cathode: reduction (positive).\n- E°cell = E°cathode − E°anode (both reduction potentials).\n- Notation: Zn | Zn²⁺ || Cu²⁺ | Cu\n\n| Couple | E° (V) |\n|---|---|\n| Li⁺/Li | −3.05 |\n| Zn²⁺/Zn | −0.76 |\n| Fe²⁺/Fe | −0.44 |\n| H⁺/H₂ | 0.00 |\n| Cu²⁺/Cu | +0.34 |\n| Ag⁺/Ag | +0.80 |\n| F₂/F⁻ | +2.87 |\n\nMore negative E° means a stronger reducing agent.",
+      "diagram": {
+        "src": "/diagrams/chemistry/redox-and-electrochemistry/re-daniell.webp",
+        "alt": "Daniell galvanic cell with Zn anode, Cu cathode, and salt bridge",
+        "caption": "Electrons flow anode → cathode through external wire."
+      }
+    },
+    {
+      "heading": "Nernst equation",
+      "body": "E = E° − (0.059/n) log Q at 298 K\n- ΔG° = −nFE°cell\n- At equilibrium E = 0, so E°cell = (0.059/n) log K."
+    },
+    {
+      "heading": "Conductance",
+      "body": "- G = 1/R, conductivity κ = G × (l/A).\n- Molar conductivity Λm = 1000κ/M (S cm²/mol, κ in S/cm).\n- On dilution κ decreases and Λm increases.\n\n**Kohlrausch's law:** Λ°m = sum of the ionic contributions. For a weak electrolyte, α = Λm/Λ°m.",
+      "diagram": {
+        "src": "/diagrams/chemistry/redox-and-electrochemistry/re-conductivity.webp",
+        "alt": "Molar conductivity vs sqrt(C) for strong and weak electrolytes",
+        "caption": "Kohlrausch law: weak electrolytes rise steeply on dilution."
+      }
+    },
+    {
+      "heading": "Electrolysis",
+      "body": "- Faraday: mass = MIt/(nF), F ≈ 96500 C/mol.\n- Aqueous NaCl: H₂ at cathode, Cl₂ at anode. CuSO₄ with inert electrodes: Cu and O₂.",
+      "diagram": {
+        "src": "/diagrams/chemistry/redox-and-electrochemistry/re-electrolysis.webp",
+        "alt": "Electrolytic cell schematic illustrating Faraday's laws",
+        "caption": "Anode is positive in electrolytic cells."
+      }
+    },
+    {
+      "heading": "Batteries and fuel cells",
+      "body": "- Dry cell: primary, about 1.5 V.\n- Lead storage: Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O (discharge), rechargeable.\n- H₂-O₂ fuel cell: 2H₂ + O₂ → 2H₂O."
+    }
+  ],
+  "cheatSheet": {
+    "formulas": [
+      {
+        "label": "Cell Potential",
+        "tex": "E^\\circ_{\\text{cell}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}",
+        "note": "Never multiply E°!"
+      },
+      {
+        "label": "Nernst Equation (298 K)",
+        "tex": "E = E^\\circ - \\frac{0.059}{n}\\log Q",
+        "note": "Omit pure solids from Q"
+      },
+      {
+        "label": "Gibbs–Cell Potential",
+        "tex": "\\Delta G^\\circ = -nFE^\\circ_{\\text{cell}}",
+        "note": "F ≈ 96500 C/mol"
+      },
+      {
+        "label": "Equilibrium Constant",
+        "tex": "\\log K = \\frac{nE^\\circ_{\\text{cell}}}{0.059}",
+        "note": "At 298 K"
+      },
+      {
+        "label": "Molar Conductivity",
+        "tex": "\\Lambda_m = \\frac{1000\\,\\kappa}{M}",
+        "note": "Unit: S cm² mol⁻¹"
+      },
+      {
+        "label": "Faraday's First Law",
+        "tex": "m = \\frac{M I t}{n F}",
+        "note": "Charge Q = I × t"
+      }
+    ],
+    "quickTable": {
+      "headers": [
+        "Cell Type",
+        "Anode Sign",
+        "Cathode Sign",
+        "Reaction"
+      ],
+      "rows": [
+        [
+          "Galvanic (voltaic)",
+          "Negative ($-$)",
+          "Positive ($+$)",
+          "Spontaneous ($\\Delta G < 0$)"
+        ],
+        [
+          "Electrolytic",
+          "Positive ($+$)",
+          "Negative ($-$)",
+          "Non-spontaneous (needs battery)"
+        ]
+      ]
+    }
+  },
+  "ncertRef": {
+    "bookTitle": "NCERT Chemistry — Class 11 & 12",
+    "chapterLabel": "Redox Reactions & Electrochemistry",
+    "officialUrl": "https://ncert.nic.in/textbook.php",
+    "focusPoints": [
+      "Daniell cell, E°cell, Nernst equation, and ΔG° = −nFE°",
+      "Molar conductivity trends and Kohlrausch's law",
+      "Faraday's laws of electrolysis and fuel cells"
+    ]
+  }
+}

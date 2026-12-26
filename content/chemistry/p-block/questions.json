@@ -1,0 +1,602 @@
+[
+  {
+    "id": "chem-pb-001",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 13",
+    "status": "verified",
+    "stem": "The correct order of Lewis acidity of boron trihalides is:",
+    "options": [
+      "$\\text{BF}_3 > \\text{BCl}_3 > \\text{BBr}_3$",
+      "$\\text{BF}_3 < \\text{BCl}_3 < \\text{BBr}_3$",
+      "$\\text{BCl}_3 < \\text{BF}_3 < \\text{BBr}_3$",
+      "All equal"
+    ],
+    "correctIndex": 1,
+    "hint": "Back-bonding is strongest in $\\text{BF}_3$.",
+    "solutionSteps": [
+      "Better $2p\\pi$–$2p\\pi$ back-donation in $\\text{BF}_3$ satisfies boron's octet, making it the weakest Lewis acid."
+    ]
+  },
+  {
+    "id": "chem-pb-002",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Diborane",
+    "status": "verified",
+    "stem": "How many 3-centre 2-electron (banana) bonds are present in diborane ($\\text{B}_2\\text{H}_6$)?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1,
+    "hint": "Two bridging hydrogens.",
+    "solutionSteps": [
+      "$\\text{B}_2\\text{H}_6$ has 4 terminal $2c$–$2e$ bonds and 2 bridging $3c$–$2e$ bonds."
+    ]
+  },
+  {
+    "id": "chem-pb-003",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 17",
+    "status": "verified",
+    "stem": "Which halogen has the most negative electron gain enthalpy?",
+    "options": [
+      "F",
+      "Cl",
+      "Br",
+      "I"
+    ],
+    "correctIndex": 1,
+    "hint": "Famous NEET exception!",
+    "solutionSteps": [
+      "Small $2p$ subshell of F causes inter-electronic repulsion, so **Cl** is more negative than F."
+    ]
+  },
+  {
+    "id": "chem-pb-004",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 17",
+    "status": "verified",
+    "stem": "The correct order of bond dissociation enthalpy of halogens is:",
+    "options": [
+      "$\\text{F}_2 > \\text{Cl}_2 > \\text{Br}_2 > \\text{I}_2$",
+      "$\\text{Cl}_2 > \\text{Br}_2 > \\text{F}_2 > \\text{I}_2$",
+      "$\\text{I}_2 > \\text{Br}_2 > \\text{Cl}_2 > \\text{F}_2$",
+      "$\\text{Cl}_2 > \\text{F}_2 > \\text{Br}_2 > \\text{I}_2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Lone-pair repulsion weakens F–F.",
+    "solutionSteps": [
+      "$\\text{Cl}_2 > \\text{Br}_2 > \\text{F}_2 > \\text{I}_2$."
+    ]
+  },
+  {
+    "id": "chem-pb-005",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 17",
+    "status": "verified",
+    "stem": "Which hydrogen halide is the strongest acid in aqueous solution?",
+    "options": [
+      "HF",
+      "HCl",
+      "HBr",
+      "HI"
+    ],
+    "correctIndex": 3,
+    "hint": "Weakest H–X bond dissociates easiest.",
+    "solutionSteps": [
+      "Acidity increases down the group: $\\text{HF} < \\text{HCl} < \\text{HBr} < \\text{HI}$."
+    ]
+  },
+  {
+    "id": "chem-pb-006",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 15",
+    "status": "verified",
+    "stem": "Which Group 15 hydride is the strongest base?",
+    "options": [
+      "$\\text{NH}_3$",
+      "$\\text{PH}_3$",
+      "$\\text{AsH}_3$",
+      "$\\text{SbH}_3$"
+    ],
+    "correctIndex": 0,
+    "hint": "Highest electron density on central atom.",
+    "solutionSteps": [
+      "Small N atom holds the lone pair tightly → $\\text{NH}_3$ is most basic."
+    ]
+  },
+  {
+    "id": "chem-pb-007",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Medium",
+    "conceptTag": "Oxoacids",
+    "status": "verified",
+    "stem": "The presence of P–H bonds in an oxoacid of phosphorus makes it a:",
+    "options": [
+      "Strong oxidizer",
+      "Reducing agent",
+      "Basic oxide",
+      "Neutral salt"
+    ],
+    "correctIndex": 1,
+    "hint": "P–H bonds cannot ionize as $\\text{H}^+$.",
+    "solutionSteps": [
+      "P–H bonds do not contribute to basicity; they confer reducing character (e.g., $\\text{H}_3\\text{PO}_2$)."
+    ]
+  },
+  {
+    "id": "chem-pb-008",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Medium",
+    "conceptTag": "Oxoacids",
+    "status": "verified",
+    "stem": "The basicity of hypophosphorous acid ($\\text{H}_3\\text{PO}_2$) is:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 0,
+    "hint": "Count only O–H groups.",
+    "solutionSteps": [
+      "Structure has 1 P–OH, 1 P=O, and 2 P–H bonds → monobasic (basicity = 1)."
+    ]
+  },
+  {
+    "id": "chem-pb-009",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 16",
+    "status": "verified",
+    "stem": "Which Group 16 hydride has the highest boiling point?",
+    "options": [
+      "$\\text{H}_2\\text{O}$",
+      "$\\text{H}_2\\text{S}$",
+      "$\\text{H}_2\\text{Se}$",
+      "$\\text{H}_2\\text{Te}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Intermolecular H-bonding.",
+    "solutionSteps": [
+      "$\text{H}_2\\text{O}$ boils far higher than the heavier hydrides."
+    ]
+  },
+  {
+    "id": "chem-pb-010",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 15",
+    "status": "verified",
+    "stem": "Which allotrope of phosphorus is most reactive and glows in the dark?",
+    "options": [
+      "Red phosphorus",
+      "White phosphorus",
+      "Black phosphorus",
+      "Violet phosphorus"
+    ],
+    "correctIndex": 1,
+    "hint": "Strained $P_4$ tetrahedron ($60^\\circ$).",
+    "solutionSteps": [
+      "White phosphorus has high angular strain and ignites easily in air."
+    ]
+  },
+  {
+    "id": "chem-pb-011",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 14",
+    "status": "verified",
+    "stem": "Which allotrope of carbon is a good conductor of electricity?",
+    "options": [
+      "Diamond",
+      "Graphite",
+      "Both",
+      "Neither"
+    ],
+    "correctIndex": 1,
+    "hint": "Delocalized $\\pi$ electrons.",
+    "solutionSteps": [
+      "Each C in graphite is $sp^2$ with one mobile $p$-electron per atom."
+    ]
+  },
+  {
+    "id": "chem-pb-012",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Medium",
+    "conceptTag": "Group 13",
+    "status": "verified",
+    "stem": "The inert-pair effect causes the stability of the $+1$ oxidation state in Group 13 to:",
+    "options": [
+      "Decrease down the group",
+      "Increase down the group",
+      "Stay constant",
+      "Peak at Al"
+    ],
+    "correctIndex": 1,
+    "hint": "Favors lower oxidation state for heavy elements.",
+    "solutionSteps": [
+      "$\text{Tl}^+$ is more stable than $\\text{Tl}^{3+}$ due to inert $6s^2$ electrons."
+    ]
+  },
+  {
+    "id": "chem-pb-013",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 18",
+    "status": "verified",
+    "stem": "Why does Xe form compounds with F and O more readily than He or Ne?",
+    "options": [
+      "Smaller size",
+      "Lower ionization enthalpy",
+      "More electrons only",
+      "High electronegativity"
+    ],
+    "correctIndex": 1,
+    "hint": "Outer electrons are less tightly held.",
+    "solutionSteps": [
+      "Xe has a relatively low first ionization enthalpy comparable to $\\text{O}_2$."
+    ]
+  },
+  {
+    "id": "chem-pb-014",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Medium",
+    "conceptTag": "Group 15",
+    "status": "verified",
+    "stem": "The correct boiling point order of Group 15 hydrides is:",
+    "options": [
+      "$\\text{NH}_3 < \\text{PH}_3 < \\text{AsH}_3 < \\text{SbH}_3$",
+      "$\\text{PH}_3 < \\text{AsH}_3 < \\text{NH}_3 < \\text{SbH}_3 < \\text{BiH}_3$",
+      "$\\text{BiH}_3 < \\text{SbH}_3 < \\text{AsH}_3 < \\text{PH}_3 < \\text{NH}_3$",
+      "All equal"
+    ],
+    "correctIndex": 1,
+    "hint": "$\text{NH}_3$ jumps above $\\text{PH}_3$ and $\\text{AsH}_3$, but stays below $\\text{SbH}_3$.",
+    "solutionSteps": [
+      "H-bonding lifts $\\text{NH}_3$, yet heavy $\\text{SbH}_3$ and $\\text{BiH}_3$ exceed it via dispersion forces."
+    ]
+  },
+  {
+    "id": "chem-pb-015",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 14",
+    "status": "verified",
+    "stem": "Hybridization of carbon in diamond is:",
+    "options": [
+      "$sp$",
+      "$sp^2$",
+      "$sp^3$",
+      "$sp^3d$"
+    ],
+    "correctIndex": 2,
+    "hint": "3D tetrahedral network.",
+    "solutionSteps": [
+      "Every carbon forms 4 single C–C $\\sigma$ bonds ($sp^3$)."
+    ]
+  },
+  {
+    "id": "chem-pb-016",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 13",
+    "status": "verified",
+    "stem": "Which Group 13 element has the highest tendency to stay in the $+1$ state?",
+    "options": [
+      "B",
+      "Al",
+      "Ga",
+      "Tl"
+    ],
+    "correctIndex": 3,
+    "hint": "Inert-pair effect.",
+    "solutionSteps": [
+      "Thallium ($+1$) is far more stable than $\\text{Tl}^{3+}$."
+    ]
+  },
+  {
+    "id": "chem-pb-017",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 13",
+    "status": "verified",
+    "stem": "Amphoteric oxide among the following is:",
+    "options": [
+      "$\\text{B}_2\\text{O}_3$",
+      "$\\text{Al}_2\\text{O}_3$",
+      "$\\text{CO}_2$",
+      "$\\text{SO}_3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Reacts with both acids and bases.",
+    "solutionSteps": [
+      "$\\text{Al}_2\\text{O}_3$ is classic amphoteric."
+    ]
+  },
+  {
+    "id": "chem-pb-018",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 14",
+    "status": "verified",
+    "stem": "Which Group 14 element shows the strongest tendency for catenation?",
+    "options": [
+      "C",
+      "Si",
+      "Ge",
+      "Pb"
+    ],
+    "correctIndex": 0,
+    "hint": "Strongest self-bond (C–C).",
+    "solutionSteps": [
+      "Small size gives strong C–C bonds and extensive chains/rings."
+    ]
+  },
+  {
+    "id": "chem-pb-019",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 14",
+    "status": "verified",
+    "stem": "Dry ice is solid:",
+    "options": [
+      "$\\text{H}_2\\text{O}$",
+      "$\\text{CO}_2$",
+      "$\\text{SO}_2$",
+      "$\\text{N}_2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Sublimes directly to gas.",
+    "solutionSteps": [
+      "Solid carbon dioxide is dry ice."
+    ]
+  },
+  {
+    "id": "chem-pb-020",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 15",
+    "status": "verified",
+    "stem": "Which Group 15 element forms stable $p\\pi$–$p\\pi$ multiple bonds with itself?",
+    "options": [
+      "N",
+      "P",
+      "As",
+      "Sb"
+    ],
+    "correctIndex": 0,
+    "hint": "Small $2p$ orbitals overlap effectively.",
+    "solutionSteps": [
+      "$\\text{N}_2$ has a strong $\\text{N}\\equiv\\text{N}$ triple bond."
+    ]
+  },
+  {
+    "id": "chem-pb-021",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 15",
+    "status": "verified",
+    "stem": "Which oxide of nitrogen is known as laughing gas?",
+    "options": [
+      "$\\text{NO}$",
+      "$\\text{NO}_2$",
+      "$\\text{N}_2\\text{O}$",
+      "$\\text{N}_2\\text{O}_5$"
+    ],
+    "correctIndex": 2,
+    "hint": "Neutral colourless gas.",
+    "solutionSteps": [
+      "Nitrous oxide ($\\text{N}_2\\text{O}$) is laughing gas."
+    ]
+  },
+  {
+    "id": "chem-pb-022",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 16",
+    "status": "verified",
+    "stem": "Which allotrope of sulfur is most stable at room temperature?",
+    "options": [
+      "Rhombic ($\\alpha$)",
+      "Monoclinic ($\\beta$)",
+      "Plastic",
+      "Colloidal"
+    ],
+    "correctIndex": 0,
+    "hint": "Transition temp = 369 K.",
+    "solutionSteps": [
+      "Rhombic sulfur is stable below $369\\text{ K}$."
+    ]
+  },
+  {
+    "id": "chem-pb-023",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 16",
+    "status": "verified",
+    "stem": "The shape of ozone ($\\text{O}_3$) is:",
+    "options": [
+      "Linear",
+      "Bent (angular)",
+      "Trigonal planar",
+      "Tetrahedral"
+    ],
+    "correctIndex": 1,
+    "hint": "Central O has 1 lone pair.",
+    "solutionSteps": [
+      "Resonance hybrid with bond angle $\\approx 117^\\circ$."
+    ]
+  },
+  {
+    "id": "chem-pb-024",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 17",
+    "status": "verified",
+    "stem": "The most electronegative element in the periodic table is:",
+    "options": [
+      "O",
+      "Cl",
+      "F",
+      "N"
+    ],
+    "correctIndex": 2,
+    "hint": "Pauling value $\\approx 3.98$.",
+    "solutionSteps": [
+      "Fluorine has the highest electronegativity."
+    ]
+  },
+  {
+    "id": "chem-pb-025",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 17",
+    "status": "verified",
+    "stem": "Which hydrogen halide has the highest boiling point?",
+    "options": [
+      "HF",
+      "HCl",
+      "HBr",
+      "HI"
+    ],
+    "correctIndex": 0,
+    "hint": "Strong intermolecular H-bonding.",
+    "solutionSteps": [
+      "HF boils at ~19.5°C, far above HCl, HBr, HI."
+    ]
+  },
+  {
+    "id": "chem-pb-026",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 17",
+    "status": "verified",
+    "stem": "Which halogen is a liquid at room temperature?",
+    "options": [
+      "Fluorine",
+      "Chlorine",
+      "Bromine",
+      "Iodine"
+    ],
+    "correctIndex": 2,
+    "hint": "Reddish-brown fuming liquid.",
+    "solutionSteps": [
+      "Bromine ($\\text{Br}_2$) is the only liquid non-metal at room temperature."
+    ]
+  },
+  {
+    "id": "chem-pb-027",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 18",
+    "status": "verified",
+    "stem": "The shape of $\\text{XeF}_2$ is:",
+    "options": [
+      "Bent",
+      "Linear",
+      "T-shaped",
+      "Tetrahedral"
+    ],
+    "correctIndex": 1,
+    "hint": "3 equatorial lone pairs.",
+    "solutionSteps": [
+      "Two axial F atoms give a linear molecule."
+    ]
+  },
+  {
+    "id": "chem-pb-028",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Medium",
+    "conceptTag": "Group 18",
+    "status": "verified",
+    "stem": "The shape of $\\text{XeOF}_4$ is:",
+    "options": [
+      "Square planar",
+      "Square pyramidal",
+      "Octahedral",
+      "See-saw"
+    ],
+    "correctIndex": 1,
+    "hint": "1 O (double bond) + 4 F + 1 lone pair.",
+    "solutionSteps": [
+      "Steric number 6 with 1 lone pair gives square pyramidal geometry."
+    ]
+  },
+  {
+    "id": "chem-pb-029",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 13",
+    "status": "verified",
+    "stem": "Borax bead test is classically used to detect:",
+    "options": [
+      "Alkali metals",
+      "Coloured transition metal ions",
+      "Halogens",
+      "Noble gases"
+    ],
+    "correctIndex": 1,
+    "hint": "Forms coloured metaborate beads.",
+    "solutionSteps": [
+      "Transition ions yield diagnostic colours in the oxidizing/reducing flame."
+    ]
+  },
+  {
+    "id": "chem-pb-030",
+    "subject": "chemistry",
+    "chapterSlug": "p-block",
+    "difficulty": "Easy",
+    "conceptTag": "Group 15",
+    "status": "verified",
+    "stem": "Phosphine ($\\text{PH}_3$) is a ______ base than ammonia ($\\text{NH}_3$):",
+    "options": [
+      "Stronger",
+      "Weaker",
+      "Equal",
+      "Neutral"
+    ],
+    "correctIndex": 1,
+    "hint": "Lone pair sits in a larger, more diffuse $3s$-dominated orbital.",
+    "solutionSteps": [
+      "$\text{PH}_3$ is a much weaker base than $\\text{NH}_3$."
+    ]
+  }
+]
